@@ -1,0 +1,1001 @@
+Sentence,True_Labels,Predicted_Labels,Predicted_Entities,Quantity,Unit,Ingredient,State,Size,Dry/Fresh,Temperature,Other
+Agave 0.5 oz,B-NAME B-QUANTITY B-UNIT,B-NAME B-QUANTITY B-UNIT,Agave | 0.5 | oz,0.5,oz,Agave,,,,,
+Banana liqueur 1 tsp,B-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME B-QUANTITY B-UNIT,Banana liqueur | 1 | tsp,1,tsp,Banana liqueur,,,,,
+45 ml Ketel One Citroen,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,45 | ml | Ketel One Citroen,45,ml,Ketel One Citroen,,,,,
+50 ml Cardhu 12,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,50 | ml | Cardhu 12,50,ml,Cardhu 12,,,,,
+0.75 cup half and half,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,0.75 | cup | half and half,0.75,cup,half and half,,,,,
+1 disc Grapefruit peel/zest,B-QUANTITY B-UNIT B-NAME O,B-QUANTITY B-UNIT B-NAME O,1 | disc | Grapefruit,1,disc,Grapefruit,,,,,peel/zest
+2 Dash Lime Juice,B-QUANTITY B-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE,2 | Dash | Lime | Juice,2,Dash,Lime,Juice,,,,
+2-3 Pineapple Juice,B-QUANTITY B-NAME B-STATE,B-QUANTITY B-NAME B-STATE,2-3 | Pineapple | Juice,2-3,,Pineapple,Juice,,,,
+"1 dash absinthe , preferably Letherbee",B-QUANTITY B-UNIT B-NAME O O B-NAME,B-QUANTITY B-UNIT B-NAME O O B-NAME,1 | dash | absinthe | Letherbee,1,dash,absinthe|Letherbee,,,,,", preferably"
+Hot chocolate mix 4 packs,B-TEMPERATURE B-NAME I-NAME B-QUANTITY B-UNIT,B-TEMPERATURE B-NAME I-NAME B-QUANTITY B-UNIT,Hot | chocolate mix | 4 | packs,4,packs,chocolate mix,,,,Hot,
+0.17 oz Vodka,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,0.17 | oz | Vodka,0.17,oz,Vodka,,,,,
+0.75 oz orange juice LRB squeeze of 0.5 orange RRB,B-QUANTITY B-UNIT B-NAME B-STATE O B-STATE O B-QUANTITY B-NAME O,B-QUANTITY B-UNIT B-NAME B-STATE O B-STATE O B-QUANTITY B-NAME O,0.75 | oz | orange | juice | squeeze | 0.5 | orange,0.75|0.5,oz,orange|orange,juice|squeeze,,,,(|of|)
+Garnish : 5 drops Peychauds bitters,O O B-QUANTITY B-UNIT B-NAME I-NAME,O O B-QUANTITY B-UNIT B-NAME I-NAME,5 | drops | Peychauds bitters,5,drops,Peychauds bitters,,,,,Garnish :
+Apple Slice,B-NAME B-STATE,B-NAME B-STATE,Apple | Slice,,,Apple,Slice,,,,
+15 ml Hibiscus syrup,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,15 | ml | Hibiscus syrup,15,ml,Hibiscus syrup,,,,,
+0.8 oz Bols Kiwi,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.8 | oz | Bols Kiwi,0.8,oz,Bols Kiwi,,,,,
+0.75 fluid ounce Pink grapefruit LRB pamplemousse rose RRB syrup,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME O O O O B-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME O B-NAME I-NAME O B-NAME,0.75 | fluid ounce | Pink grapefruit | pamplemousse rose | syrup,0.75,fluid ounce,Pink grapefruit|pamplemousse rose|syrup,,,,,(|)
+Tonic water 5 oz,B-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME B-QUANTITY B-UNIT,Tonic water | 5 | oz,5,oz,Tonic water,,,,,
+Snow cone cups,O O O,B-NAME I-NAME B-UNIT,Snow cone | cups,,cups,Snow cone,,,,,
+20 ml Green Creme de Menthe,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,20 | ml | Green Creme de Menthe,20,ml,Green Creme de Menthe,,,,,
+1 Dash Cherry Brandy,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1 | Dash | Cherry Brandy,1,Dash,Cherry Brandy,,,,,
+Midori 0.5 oz,B-NAME B-QUANTITY B-UNIT,B-NAME B-QUANTITY B-UNIT,Midori | 0.5 | oz,0.5,oz,Midori,,,,,
+3 ounces mango lassi mix,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,3 | ounces | mango lassi mix,3,ounces,mango lassi mix,,,,,
+50 g Ground coffee,B-QUANTITY B-UNIT B-STATE B-NAME,B-QUANTITY B-UNIT B-STATE B-NAME,50 | g | Ground | coffee,50,g,coffee,Ground,,,,
+1 fluid ounce milk,B-QUANTITY B-UNIT I-UNIT B-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME,1 | fluid ounce | milk,1,fluid ounce,milk,,,,,
+"8 ounces orange juice , freshly squeezed",B-QUANTITY B-UNIT B-NAME B-STATE O B-D/F B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE O B-D/F B-STATE,8 | ounces | orange | juice | freshly | squeezed,8,ounces,orange,juice|squeezed,,freshly,,","
+0.5 fluid ounce Anisette liqueur,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,0.5 | fluid ounce | Anisette liqueur,0.5,fluid ounce,Anisette liqueur,,,,,
+1 Chocolate Shavings LRB Garnish RRB,B-QUANTITY B-NAME I-NAME O O O,B-QUANTITY B-NAME I-NAME O O O,1 | Chocolate Shavings,1,,Chocolate Shavings,,,,,( Garnish )
+1 tsp. unsalted butter at room temperature,B-QUANTITY B-UNIT B-NAME I-NAME O B-TEMPERATURE I-TEMPERATURE,B-QUANTITY B-UNIT B-NAME I-NAME O B-TEMPERATURE I-TEMPERATURE,1 | tsp. | unsalted butter | room temperature,1,tsp.,unsalted butter,,,,room temperature,at
+1.5 tsp Rice Wine Sake,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,1.5 | tsp | Rice Wine Sake,1.5,tsp,Rice Wine Sake,,,,,
+50 ml Pampero Blanco,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,50 | ml | Pampero Blanco,50,ml,Pampero Blanco,,,,,
+1.5 ounces London Dry gin,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,1.5 | ounces | London Dry gin,1.5,ounces,London Dry gin,,,,,
+Strawberries in syrup 1 frozen,B-NAME O O B-QUANTITY B-STATE,B-NAME O B-STATE B-QUANTITY B-STATE,Strawberries | syrup | 1 | frozen,1,,Strawberries,syrup|frozen,,,,in
+2 oz Peach Papaya Juice,B-QUANTITY B-UNIT B-NAME I-NAME B-STATE,B-QUANTITY B-UNIT B-NAME I-NAME B-STATE,2 | oz | Peach Papaya | Juice,2,oz,Peach Papaya,Juice,,,,
+Garnish : Amarena Cherry,O O B-NAME I-NAME,O O B-NAME I-NAME,Amarena Cherry,,,Amarena Cherry,,,,,Garnish :
+100 ml Tonic Water,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,100 | ml | Tonic Water,100,ml,Tonic Water,,,,,
+2 wedge Lime LRB fresh RRB,B-QUANTITY B-UNIT B-NAME O B-D/F O,B-QUANTITY B-UNIT B-NAME O B-D/F O,2 | wedge | Lime | fresh,2,wedge,Lime,,,fresh,,(|)
+1.67 fluid ounce Light white rum LRB charcoal-filtered 1-4 years old RRB LRB cinnamon infused RRB,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME O O O O O O O O O O,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME O O O O O O O O O O,1.67 | fluid ounce | Light white rum,1.67,fluid ounce,Light white rum,,,,,( charcoal-filtered 1-4 years old ) ( cinnamon infused )
+1.25 fluid ounce La Fée Parisienne absinthe,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME,1.25 | fluid ounce | La Fée Parisienne absinthe,1.25,fluid ounce,La Fée Parisienne absinthe,,,,,
+1 ounce pine needle syrup,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,1 | ounce | pine needle syrup,1,ounce,pine needle syrup,,,,,
+1 fluid ounce Freshly squeezed lemon or lime juice,B-QUANTITY B-UNIT I-UNIT B-D/F B-STATE B-NAME O B-NAME B-STATE,B-QUANTITY B-UNIT I-UNIT B-D/F B-STATE B-NAME O B-NAME B-STATE,1 | fluid ounce | Freshly | squeezed | lemon | lime | juice,1,fluid ounce,lemon|lime,squeezed|juice,,Freshly,,or
+10 ml Black raspberry liqueur,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,10 | ml | Black raspberry liqueur,10,ml,Black raspberry liqueur,,,,,
+"2 fluid ounces Champagne , or more to taste",B-QUANTITY B-UNIT I-UNIT B-NAME O O O O O,B-QUANTITY B-UNIT I-UNIT B-NAME O O O O O,2 | fluid ounces | Champagne,2,fluid ounces,Champagne,,,,,", or more to taste"
+12 parts LRB Pinot Grigio or Sauvignon Blanc RRB White Wine,B-QUANTITY B-UNIT O B-NAME I-NAME O B-NAME I-NAME O B-NAME I-NAME,B-QUANTITY B-UNIT O B-NAME I-NAME O B-NAME I-NAME O B-NAME I-NAME,12 | parts | Pinot Grigio | Sauvignon Blanc | White Wine,12,parts,Pinot Grigio|Sauvignon Blanc|White Wine,,,,,(|or|)
+0.33 fluid ounce Sambuca,B-QUANTITY B-UNIT I-UNIT B-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME,0.33 | fluid ounce | Sambuca,0.33,fluid ounce,Sambuca,,,,,
+1 tsp. Brancamenta,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,1 | tsp. | Brancamenta,1,tsp.,Brancamenta,,,,,
+1 Part Grape Schnapps,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1 | Part | Grape Schnapps,1,Part,Grape Schnapps,,,,,
+10 ml Fresh lemon juice,B-QUANTITY B-UNIT B-D/F B-NAME B-STATE,B-QUANTITY B-UNIT B-D/F B-NAME B-STATE,10 | ml | Fresh | lemon | juice,10,ml,lemon,juice,,Fresh,,
+4 oz Grenadine Syrup,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,4 | oz | Grenadine Syrup,4,oz,Grenadine Syrup,,,,,
+1 part Blood Orange juice,B-QUANTITY B-UNIT B-NAME I-NAME B-STATE,B-QUANTITY B-UNIT B-NAME I-NAME B-STATE,1 | part | Blood Orange | juice,1,part,Blood Orange,juice,,,,
+1 dash Egg white LRB pasteurised RRB or 3 dashes Fee Brothers Fee Foam cocktail foamer LRB optional RRB,B-QUANTITY B-UNIT B-NAME I-NAME O B-STATE O O B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME I-NAME O O O,B-QUANTITY B-UNIT B-NAME I-NAME O B-STATE O O B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME I-NAME O O O,1 | dash | Egg white | pasteurised | 3 | dashes | Fee Brothers Fee Foam cocktail foamer,1|3,dash|dashes,Egg white|Fee Brothers Fee Foam cocktail foamer,pasteurised,,,,(|) or|( optional )
+1 Fresh Rosemary sprig and apple for garnish,B-QUANTITY B-D/F B-NAME B-UNIT O B-NAME O O,B-QUANTITY B-D/F B-NAME B-UNIT O B-NAME O O,1 | Fresh | Rosemary | sprig | apple,1,sprig,Rosemary|apple,,,Fresh,,and|for garnish
+"1-750 ml bottle dry sparkling wine , chilled",O B-UNIT I-UNIT B-NAME I-NAME I-NAME O B-TEMPERATURE,O B-UNIT I-UNIT B-NAME I-NAME I-NAME O B-TEMPERATURE,ml bottle | dry sparkling wine | chilled,,ml bottle,dry sparkling wine,,,,chilled,"1-750|,"
+Creme de cacao 2 oz,B-NAME I-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME I-NAME B-QUANTITY B-UNIT,Creme de cacao | 2 | oz,2,oz,Creme de cacao,,,,,
+1.75 ounces pineapple juice,B-QUANTITY B-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE,1.75 | ounces | pineapple | juice,1.75,ounces,pineapple,juice,,,,
+20 milliliters cranberry wine,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,20 | milliliters | cranberry wine,20,milliliters,cranberry wine,,,,,
+0.5 part Sweet herbal liqueur,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,0.5 | part | Sweet herbal liqueur,0.5,part,Sweet herbal liqueur,,,,,
+"Club soda , to top",B-NAME I-NAME O O O,B-NAME I-NAME O O O,Club soda,,,Club soda,,,,,", to top"
+1 barspoon White balsamic vinegar,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,1 | barspoon | White balsamic vinegar,1,barspoon,White balsamic vinegar,,,,,
+1 dash angostura bitters,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1 | dash | angostura bitters,1,dash,angostura bitters,,,,,
+12.5 ml Dark Jamican Rum,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,12.5 | ml | Dark Jamican Rum,12.5,ml,Dark Jamican Rum,,,,,
+2 Cup Rum,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,2 | Cup | Rum,2,Cup,Rum,,,,,
+2 oz finely chopped dark Chocolate,B-QUANTITY B-UNIT B-STATE I-STATE B-NAME I-NAME,B-QUANTITY B-UNIT B-STATE I-STATE B-NAME I-NAME,2 | oz | finely chopped | dark Chocolate,2,oz,dark Chocolate,finely chopped,,,,
+0.5 oz Pineapple Rum,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.5 | oz | Pineapple Rum,0.5,oz,Pineapple Rum,,,,,
+1.5 oz limoncello,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,1.5 | oz | limoncello,1.5,oz,limoncello,,,,,
+6 dashes Regans' orange bitters,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT O B-NAME I-NAME,6 | dashes | orange bitters,6,dashes,orange bitters,,,,,Regans'
+0.17 fluid ounce Monin Vanilla Syrup,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,0.17 | fluid ounce | Monin Vanilla Syrup,0.17,fluid ounce,Monin Vanilla Syrup,,,,,
+1.25 fluid ounce Light gold rum LRB 1-3 year old molasses column RRB,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME O O O O O O O,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME O O B-NAME I-NAME I-NAME I-NAME O,1.25 | fluid ounce | Light gold rum | year old molasses column,1.25,fluid ounce,Light gold rum|year old molasses column,,,,,( 1-3|)
+15 ml Aecorn dry,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,15 | ml | Aecorn dry,15,ml,Aecorn dry,,,,,
+Top Lemon-lime soda,O B-NAME I-NAME,O B-NAME I-NAME,Lemon-lime soda,,,Lemon-lime soda,,,,,Top
+1 dash barrel-aged soy sauce,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,1 | dash | barrel-aged soy sauce,1,dash,barrel-aged soy sauce,,,,,
+4 part of Orange Juice,B-QUANTITY B-UNIT O B-NAME B-STATE,B-QUANTITY B-UNIT O B-NAME B-STATE,4 | part | Orange | Juice,4,part,Orange,Juice,,,,of
+"1 bunch grapes , separated and rinsed",B-QUANTITY O B-NAME O O O O,B-QUANTITY B-UNIT B-NAME O O O B-STATE,1 | bunch | grapes | rinsed,1,bunch,grapes,rinsed,,,,", separated and"
+1 fifth Vodka,O O B-NAME,O O B-NAME,Vodka,,,Vodka,,,,,1 fifth
+25 ml White Grape Juice,B-QUANTITY B-UNIT B-NAME I-NAME B-STATE,B-QUANTITY B-UNIT B-NAME I-NAME B-STATE,25 | ml | White Grape | Juice,25,ml,White Grape,Juice,,,,
+1 cup bourbon whiskey,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1 | cup | bourbon whiskey,1,cup,bourbon whiskey,,,,,
+10 ml Dark creme de cacao,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,10 | ml | Dark creme de cacao,10,ml,Dark creme de cacao,,,,,
+60 ml Lemon Soda,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,60 | ml | Lemon Soda,60,ml,Lemon Soda,,,,,
+37.5 ml Vodka,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,37.5 | ml | Vodka,37.5,ml,Vodka,,,,,
+"1 teaspoon brandy-based orange liqueur , or to taste",B-QUANTITY B-UNIT B-NAME I-NAME I-NAME O O O O,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME O O O O,1 | teaspoon | brandy-based orange liqueur,1,teaspoon,brandy-based orange liqueur,,,,,", or to taste"
+2 tsp Cayenne Pepper,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,2 | tsp | Cayenne Pepper,2,tsp,Cayenne Pepper,,,,,
+4 Part Champagne,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,4 | Part | Champagne,4,Part,Champagne,,,,,
+0.5 oz Averna,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,0.5 | oz | Averna,0.5,oz,Averna,,,,,
+1 Wedge LRB s RRB pineapple,B-QUANTITY B-STATE O O O B-NAME,B-QUANTITY B-UNIT O O O B-NAME,1 | Wedge | pineapple,1,Wedge,pineapple,,,,,( s )
+250 ml Homemade Salted Caramel Liqueur LRB To Batch 900 ml RRB,B-QUANTITY B-UNIT O B-NAME I-NAME I-NAME O O O O B-UNIT O,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME O O O O O O,250 | ml | Homemade Salted Caramel Liqueur,250,ml,Homemade Salted Caramel Liqueur,,,,,( To Batch 900 ml )
+3 pieces Orange peel,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,3 | pieces | Orange peel,3,pieces,Orange peel,,,,,
+0.5 oz Creme De Bananes,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,0.5 | oz | Creme De Bananes,0.5,oz,Creme De Bananes,,,,,
+6 oolong tea bags,B-QUANTITY B-NAME I-NAME B-UNIT,B-QUANTITY B-NAME I-NAME I-NAME,6 | oolong tea bags,6,,oolong tea bags,,,,,
+Garnish : sugar rim LRB optional RRB,O O B-NAME O O O O,O O B-NAME O O O O,sugar,,,sugar,,,,,Garnish :|rim ( optional )
+1 ounce cream of coconut LRB such as Coco Lopez RRB,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME O O O B-NAME I-NAME O,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME O O O B-NAME I-NAME O,1 | ounce | cream of coconut | Coco Lopez,1,ounce,cream of coconut|Coco Lopez,,,,,( such as|)
+35 ml J&B Rare Blended Scotch Whisky,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME,35 | ml | J&B Rare Blended Scotch Whisky,35,ml,J&B Rare Blended Scotch Whisky,,,,,
+4-5 ounces tonic water,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,4-5 | ounces | tonic water,4-5,ounces,tonic water,,,,,
+1 tbsp Vanilla Syrup,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1 | tbsp | Vanilla Syrup,1,tbsp,Vanilla Syrup,,,,,
+1 gallon unsweetened apple cider,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,1 | gallon | unsweetened apple cider,1,gallon,unsweetened apple cider,,,,,
+3 oz Peach Vodka,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,3 | oz | Peach Vodka,3,oz,Peach Vodka,,,,,
+Crushed candy cane for garnish LRB optional RRB,B-STATE B-NAME I-NAME O O O O O,B-STATE B-NAME I-NAME O O O O O,Crushed | candy cane,,,candy cane,Crushed,,,,for garnish ( optional )
+2 Triple Sec,B-QUANTITY B-NAME I-NAME,B-QUANTITY B-NAME I-NAME,2 | Triple Sec,2,,Triple Sec,,,,,
+5-6 Fresh Mint Leaves,B-QUANTITY B-D/F B-NAME I-NAME,B-QUANTITY B-D/F B-NAME I-NAME,5-6 | Fresh | Mint Leaves,5-6,,Mint Leaves,,,Fresh,,
+Apple vodka 4 oz,B-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME B-QUANTITY B-UNIT,Apple vodka | 4 | oz,4,oz,Apple vodka,,,,,
+1 Slice Apple,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,1 | Slice | Apple,1,Slice,Apple,,,,,
+0.5 part Oleo saccharum,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.5 | part | Oleo saccharum,0.5,part,Oleo saccharum,,,,,
+1 tsp of Triple Sec,B-QUANTITY B-UNIT O B-NAME I-NAME,B-QUANTITY B-UNIT O B-NAME I-NAME,1 | tsp | Triple Sec,1,tsp,Triple Sec,,,,,of
+0.5 fluid ounce Giffard Menthe Pastille white crème de menthe,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME I-NAME I-NAME,0.5 | fluid ounce | Giffard Menthe Pastille white crème de menthe,0.5,fluid ounce,Giffard Menthe Pastille white crème de menthe,,,,,
+2 fluid ounce Canadian blended whisky,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,2 | fluid ounce | Canadian blended whisky,2,fluid ounce,Canadian blended whisky,,,,,
+0.25 oz Bitters,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,0.25 | oz | Bitters,0.25,oz,Bitters,,,,,
+"10 ounces Aquavit , preferably Ahus",B-QUANTITY B-UNIT B-NAME O O B-NAME,B-QUANTITY B-UNIT B-NAME O O B-NAME,10 | ounces | Aquavit | Ahus,10,ounces,Aquavit|Ahus,,,,,", preferably"
+Garnish : cocktail umbrella,O O B-NAME I-NAME,O O B-NAME I-NAME,cocktail umbrella,,,cocktail umbrella,,,,,Garnish :
+1 oz Japanese Gin,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1 | oz | Japanese Gin,1,oz,Japanese Gin,,,,,
+Orange vodka 2 oz,B-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME B-QUANTITY B-UNIT,Orange vodka | 2 | oz,2,oz,Orange vodka,,,,,
+25 ml Ginger ale,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,25 | ml | Ginger ale,25,ml,Ginger ale,,,,,
+700 ml Sparkling water,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,700 | ml | Sparkling water,700,ml,Sparkling water,,,,,
+2 oz Lapsang Souchong-infused rye,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,2 | oz | Lapsang Souchong-infused rye,2,oz,Lapsang Souchong-infused rye,,,,,
+1.5 fluid ounce Mandarine Napoleon liqueur,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,1.5 | fluid ounce | Mandarine Napoleon liqueur,1.5,fluid ounce,Mandarine Napoleon liqueur,,,,,
+Cake platter,B-NAME I-NAME,B-NAME I-NAME,Cake platter,,,Cake platter,,,,,
+0.67 fluid ounce Ginger liqueur,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,0.67 | fluid ounce | Ginger liqueur,0.67,fluid ounce,Ginger liqueur,,,,,
+"0.75 fluid ounce Mixed berry LRB blackberry , blackcurrant , strawberry RRB flavoured vod",B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME O B-NAME O B-NAME O B-NAME O O O,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME O B-NAME O B-NAME O B-NAME O O I-NAME,0.75 | fluid ounce | Mixed berry | blackberry | blackcurrant | strawberry | vod,0.75,fluid ounce,Mixed berry|blackberry|blackcurrant|strawberry|vod,,,,,"(|,|,|) flavoured"
+top-up of Orange Juice,O O B-NAME B-STATE,O O B-NAME B-STATE,Orange | Juice,,,Orange,Juice,,,,top-up of
+1.67 fluid ounce Italian red bitter liqueur,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME,1.67 | fluid ounce | Italian red bitter liqueur,1.67,fluid ounce,Italian red bitter liqueur,,,,,
+0.67 fluid ounce Pandan sugar syrup,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,0.67 | fluid ounce | Pandan sugar syrup,0.67,fluid ounce,Pandan sugar syrup,,,,,
+1 Dash Vanilla Liqueur,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1 | Dash | Vanilla Liqueur,1,Dash,Vanilla Liqueur,,,,,
+"0.5 ounce egg white , whisked",B-QUANTITY B-UNIT B-NAME I-NAME O B-STATE,B-QUANTITY B-UNIT B-NAME I-NAME O B-STATE,0.5 | ounce | egg white | whisked,0.5,ounce,egg white,whisked,,,,","
+2 fluid ounce Whipping cream,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,2 | fluid ounce | Whipping cream,2,fluid ounce,Whipping cream,,,,,
+1 dash of Scrappy's Firewater Bitters,B-QUANTITY B-UNIT O B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT O B-NAME I-NAME I-NAME,1 | dash | Scrappy's Firewater Bitters,1,dash,Scrappy's Firewater Bitters,,,,,of
+25 ml Pear Puree,B-QUANTITY B-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE,25 | ml | Pear | Puree,25,ml,Pear,Puree,,,,
+"3 ounces Victory Prima Pils pilsner , to top",B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME O O O,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME O O O,3 | ounces | Victory Prima Pils pilsner,3,ounces,Victory Prima Pils pilsner,,,,,", to top"
+2 parts Cider Whiskey,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,2 | parts | Cider Whiskey,2,parts,Cider Whiskey,,,,,
+150 ml Blue Curacao Liqueur,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,150 | ml | Blue Curacao Liqueur,150,ml,Blue Curacao Liqueur,,,,,
+3 fluid ounce Medium dry apple cider,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME,3 | fluid ounce | Medium dry apple cider,3,fluid ounce,Medium dry apple cider,,,,,
+Blackcurrant Soda,B-NAME I-NAME,B-NAME I-NAME,Blackcurrant Soda,,,Blackcurrant Soda,,,,,
+0.5 cup of Simple Syrup,B-QUANTITY B-UNIT O B-NAME I-NAME,B-QUANTITY B-UNIT O B-NAME I-NAME,0.5 | cup | Simple Syrup,0.5,cup,Simple Syrup,,,,,of
+2 Part Butterscotch Schnapps,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,2 | Part | Butterscotch Schnapps,2,Part,Butterscotch Schnapps,,,,,
+0.04 fluid ounce La Fée Absinthe Blanche,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME,0.04 | fluid ounce | La Fée Absinthe Blanche,0.04,fluid ounce,La Fée Absinthe Blanche,,,,,
+4 fluid ounces chilled Champagne,B-QUANTITY B-UNIT I-UNIT B-TEMPERATURE B-NAME,B-QUANTITY B-UNIT I-UNIT B-TEMPERATURE B-NAME,4 | fluid ounces | chilled | Champagne,4,fluid ounces,Champagne,,,,chilled,
+1 tsp Cream,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,1 | tsp | Cream,1,tsp,Cream,,,,,
+1 Dashes Chocolate Sauce,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1 | Dashes | Chocolate Sauce,1,Dashes,Chocolate Sauce,,,,,
+1.5 cups tequila,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,1.5 | cups | tequila,1.5,cups,tequila,,,,,
+"0.5 lemon , sliced into rounds",B-QUANTITY B-NAME O B-STATE O O,B-QUANTITY B-NAME O B-STATE O O,0.5 | lemon | sliced,0.5,,lemon,sliced,,,,",|into rounds"
+"chilled soda water , to top",B-TEMPERATURE B-NAME I-NAME O O O,B-TEMPERATURE B-NAME I-NAME O O O,chilled | soda water,,,soda water,,,,chilled,", to top"
+1 wedge fresh pineapple,B-QUANTITY B-UNIT B-D/F B-NAME,B-QUANTITY B-UNIT B-D/F B-NAME,1 | wedge | fresh | pineapple,1,wedge,pineapple,,,fresh,,
+0.75 fluid ounce Hazelnut liqueur LRB chilled RRB,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME O B-TEMPERATURE O,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME O B-TEMPERATURE O,0.75 | fluid ounce | Hazelnut liqueur | chilled,0.75,fluid ounce,Hazelnut liqueur,,,,chilled,(|)
+Caramel syrup 1 tbsp,B-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME B-QUANTITY B-UNIT,Caramel syrup | 1 | tbsp,1,tbsp,Caramel syrup,,,,,
+Sweetened condensed milk 3 oz,B-NAME I-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME I-NAME B-QUANTITY B-UNIT,Sweetened condensed milk | 3 | oz,3,oz,Sweetened condensed milk,,,,,
+2 inch Lemongrass stem,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY I-SIZE B-NAME I-NAME,2 inch | Lemongrass stem,2,,Lemongrass stem,,inch,,,
+1 tsp Prepared horseradish,B-QUANTITY B-UNIT O B-NAME,B-QUANTITY B-UNIT O B-NAME,1 | tsp | horseradish,1,tsp,horseradish,,,,,Prepared
+0.08 fluid ounce Pandan sugar syrup,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,0.08 | fluid ounce | Pandan sugar syrup,0.08,fluid ounce,Pandan sugar syrup,,,,,
+0.5 fluid ounce Thomas Henry Tonic Water,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME,0.5 | fluid ounce | Thomas Henry Tonic Water,0.5,fluid ounce,Thomas Henry Tonic Water,,,,,
+50 ml Scotch Whisky,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,50 | ml | Scotch Whisky,50,ml,Scotch Whisky,,,,,
+1 part Aged rum or Spiced rum,B-QUANTITY B-UNIT B-NAME I-NAME O B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME O B-NAME I-NAME,1 | part | Aged rum | Spiced rum,1,part,Aged rum|Spiced rum,,,,,or
+1.5 parts Jim Beam Devil's Cut,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,1.5 | parts | Jim Beam Devil's Cut,1.5,parts,Jim Beam Devil's Cut,,,,,
+30 mL Coffee Liqueur,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,30 | mL | Coffee Liqueur,30,mL,Coffee Liqueur,,,,,
+10 ml Raspberry liqueur,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,10 | ml | Raspberry liqueur,10,ml,Raspberry liqueur,,,,,
+1 ounce Gran Classico,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1 | ounce | Gran Classico,1,ounce,Gran Classico,,,,,
+3 oz Lurisia Chinotto Soda,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,3 | oz | Lurisia Chinotto Soda,3,oz,Lurisia Chinotto Soda,,,,,
+10.5 parts Unaged rhum agricole or Aged rhum agricole,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME O B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME O B-NAME I-NAME I-NAME,10.5 | parts | Unaged rhum agricole | Aged rhum agricole,10.5,parts,Unaged rhum agricole|Aged rhum agricole,,,,,or
+50 mL Cola,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,50 | mL | Cola,50,mL,Cola,,,,,
+1 Simple Syrup,B-QUANTITY B-NAME I-NAME,B-QUANTITY B-NAME I-NAME,1 | Simple Syrup,1,,Simple Syrup,,,,,
+1.5 oz of coffee liqueur,B-QUANTITY B-UNIT O B-NAME I-NAME,B-QUANTITY B-UNIT O B-NAME I-NAME,1.5 | oz | coffee liqueur,1.5,oz,coffee liqueur,,,,,of
+Sour apple pucker 4 oz,B-NAME I-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME I-NAME B-QUANTITY B-UNIT,Sour apple pucker | 4 | oz,4,oz,Sour apple pucker,,,,,
+34 oz fresh lemon juice,B-QUANTITY B-UNIT B-D/F B-NAME B-STATE,B-QUANTITY B-UNIT B-D/F B-NAME B-STATE,34 | oz | fresh | lemon | juice,34,oz,lemon,juice,,fresh,,
+Tomato juice 4 oz,B-NAME B-STATE B-QUANTITY B-UNIT,B-NAME B-STATE B-QUANTITY B-UNIT,Tomato | juice | 4 | oz,4,oz,Tomato,juice,,,,
+Ginger ale 4 oz,B-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME B-QUANTITY B-UNIT,Ginger ale | 4 | oz,4,oz,Ginger ale,,,,,
+1-2 oz Whipped Cream,B-QUANTITY B-UNIT B-STATE B-NAME,B-QUANTITY B-UNIT B-STATE B-NAME,1-2 | oz | Whipped | Cream,1-2,oz,Cream,Whipped,,,,
+22.5 ml Passionfruit Syrup,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,22.5 | ml | Passionfruit Syrup,22.5,ml,Passionfruit Syrup,,,,,
+0.33 fluid ounce Tobacco liqueur LRB not homemade! RRB,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME O O O O,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME O O O O,0.33 | fluid ounce | Tobacco liqueur,0.33,fluid ounce,Tobacco liqueur,,,,,( not homemade! )
+1 cup ice,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,1 | cup | ice,1,cup,ice,,,,,
+1.5 oz Jager Herbal Liqueur,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,1.5 | oz | Jager Herbal Liqueur,1.5,oz,Jager Herbal Liqueur,,,,,
+6-12 oz Coconut Rum,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,6-12 | oz | Coconut Rum,6-12,oz,Coconut Rum,,,,,
+4 dashes yuzu extract,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,4 | dashes | yuzu extract,4,dashes,yuzu extract,,,,,
+2 lb Plums,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,2 | lb | Plums,2,lb,Plums,,,,,
+50 ml Ginger Beer,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,50 | ml | Ginger Beer,50,ml,Ginger Beer,,,,,
+Banana pudding pie filling 1 pack,B-NAME I-NAME I-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME I-NAME I-NAME B-QUANTITY B-UNIT,Banana pudding pie filling | 1 | pack,1,pack,Banana pudding pie filling,,,,,
+1.5 fluid ounce Armagnac brandy,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,1.5 | fluid ounce | Armagnac brandy,1.5,fluid ounce,Armagnac brandy,,,,,
+3 wheels jalapeno,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,3 | wheels | jalapeno,3,wheels,jalapeno,,,,,
+0.33 fluid ounce Cognac LRB brandy RRB,B-QUANTITY B-UNIT I-UNIT B-NAME O O O,B-QUANTITY B-UNIT I-UNIT B-NAME O O O,0.33 | fluid ounce | Cognac,0.33,fluid ounce,Cognac,,,,,( brandy )
+1 tablespoon loose leaf Wuyi Oolong Tea,B-QUANTITY B-UNIT O O B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME,1 | tablespoon | loose leaf Wuyi Oolong Tea,1,tablespoon,loose leaf Wuyi Oolong Tea,,,,,
+"ginger beer , to top",B-NAME I-NAME O O O,B-NAME I-NAME O O O,ginger beer,,,ginger beer,,,,,", to top"
+0.75 fluid ounce amber rum,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,0.75 | fluid ounce | amber rum,0.75,fluid ounce,amber rum,,,,,
+1 slice Ginger,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,1 | slice | Ginger,1,slice,Ginger,,,,,
+15 ml Chipotle sweet & sour mix,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME,15 | ml | Chipotle sweet & sour mix,15,ml,Chipotle sweet & sour mix,,,,,
+0.25 ounce jasmine tea honey syrup,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,0.25 | ounce | jasmine tea honey syrup,0.25,ounce,jasmine tea honey syrup,,,,,
+1 pinch hot chili powder,B-QUANTITY B-UNIT B-NAME I-NAME B-STATE,B-QUANTITY B-UNIT B-TEMPERATURE B-NAME B-STATE,1 | pinch | hot | chili | powder,1,pinch,chili,powder,,,hot,
+Raspberry lemonade 2 oz,B-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME B-QUANTITY B-UNIT,Raspberry lemonade | 2 | oz,2,oz,Raspberry lemonade,,,,,
+25 ml Agave nectar,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,25 | ml | Agave nectar,25,ml,Agave nectar,,,,,
+"0.75 ounce apple eau de vie , preferably Double Zero Cyril Zangs Cider Eau De Vie",B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME O O B-NAME I-NAME I-NAME I-NAME I-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME O O B-NAME I-NAME I-NAME I-NAME I-NAME I-NAME I-NAME I-NAME,0.75 | ounce | apple eau de vie | Double Zero Cyril Zangs Cider Eau De Vie,0.75,ounce,apple eau de vie|Double Zero Cyril Zangs Cider Eau De Vie,,,,,", preferably"
+10.5 part Blanc vermouth,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,10.5 | part | Blanc vermouth,10.5,part,Blanc vermouth,,,,,
+2 whole Blackberry,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,2 | whole | Blackberry,2,whole,Blackberry,,,,,
+60 ml Bulleit Rye,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,60 | ml | Bulleit Rye,60,ml,Bulleit Rye,,,,,
+20 ml Honey Syrup LRB 1.5 RRB Runny Honey dissolved in Hot Water then chilled in the fridge.,B-QUANTITY B-UNIT B-NAME I-NAME O O O B-STATE B-NAME O O B-TEMPERATURE B-NAME O B-TEMPERATURE O O O,B-QUANTITY B-UNIT B-NAME I-NAME O O O B-STATE B-NAME O O O B-NAME O B-TEMPERATURE O O O,20 | ml | Honey Syrup | Runny | Honey | Water | chilled,20,ml,Honey Syrup|Honey|Water,Runny,,,chilled,( 1.5 )|dissolved in Hot|then|in the fridge.
+0.04 fluid ounce Angostura Aromatic Bitters,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,0.04 | fluid ounce | Angostura Aromatic Bitters,0.04,fluid ounce,Angostura Aromatic Bitters,,,,,
+"0.25 ounce raspberry eau de vie , preferably St. George or Clear Creek",B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME O O B-NAME I-NAME O B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME O O B-NAME I-NAME O B-NAME I-NAME,0.25 | ounce | raspberry eau de vie | St. George | Clear Creek,0.25,ounce,raspberry eau de vie|St. George|Clear Creek,,,,,", preferably|or"
+"1 ounce absinthe , preferably Vieux Pontalier",B-QUANTITY B-UNIT B-NAME O O B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME O O B-NAME I-NAME,1 | ounce | absinthe | Vieux Pontalier,1,ounce,absinthe|Vieux Pontalier,,,,,", preferably"
+150 ml Soda water,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,150 | ml | Soda water,150,ml,Soda water,,,,,
+2 Apple thinly sliced,B-QUANTITY B-NAME B-SIZE B-STATE,B-QUANTITY B-NAME B-SIZE B-STATE,2 | Apple | thinly | sliced,2,,Apple,sliced,thinly,,,
+35 ml Bulleit Rye,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,35 | ml | Bulleit Rye,35,ml,Bulleit Rye,,,,,
+2-3 cl Sugar syrup,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,2-3 | cl | Sugar syrup,2-3,cl,Sugar syrup,,,,,
+Mango chunks 1 frozen,B-NAME B-STATE B-QUANTITY B-STATE,B-NAME B-UNIT B-QUANTITY B-STATE,Mango | chunks | 1 | frozen,1,chunks,Mango,frozen,,,,
+3 dashes Fee Brothers Black Walnut Bitters,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME,3 | dashes | Fee Brothers Black Walnut Bitters,3,dashes,Fee Brothers Black Walnut Bitters,,,,,
+"For the garnish : 3 whole cloves , 1 cinnamon stick , 1 star anise LRB optional RRB",O O O O B-QUANTITY B-UNIT B-NAME O B-QUANTITY B-NAME B-STATE O B-QUANTITY B-NAME I-NAME O O O,O O O O B-QUANTITY B-UNIT B-NAME O B-QUANTITY B-NAME B-STATE O B-QUANTITY B-NAME I-NAME O O O,3 | whole | cloves | 1 | cinnamon | stick | 1 | star anise,3|1|1,whole,cloves|cinnamon|star anise,stick,,,,"For the garnish :|,|,|( optional )"
+4 oz of Blue Curacao,B-QUANTITY B-UNIT O B-NAME I-NAME,B-QUANTITY B-UNIT O B-NAME I-NAME,4 | oz | Blue Curacao,4,oz,Blue Curacao,,,,,of
+Fresh agave nectar whipped cream,B-D/F B-NAME I-NAME I-NAME I-NAME,B-D/F B-NAME I-NAME I-NAME I-NAME,Fresh | agave nectar whipped cream,,,agave nectar whipped cream,,,Fresh,,
+"0.5 ounce almond orgeat , or use high-quality commercial orgeat",B-QUANTITY B-UNIT B-NAME I-NAME O O O O O B-NAME,B-QUANTITY B-UNIT B-NAME I-NAME O O O O B-NAME I-NAME,0.5 | ounce | almond orgeat | commercial orgeat,0.5,ounce,almond orgeat|commercial orgeat,,,,,", or use high-quality"
+"Garnish : Orange Wheel , Edible Marigold",O O B-NAME B-STATE O B-NAME I-NAME,O O B-NAME B-STATE O B-NAME I-NAME,Orange | Wheel | Edible Marigold,,,Orange|Edible Marigold,Wheel,,,,"Garnish :|,"
+1 Dash Angostura Bitter,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1 | Dash | Angostura Bitter,1,Dash,Angostura Bitter,,,,,
+"3 dl white vinegar - I used a mixture of Japanese vinegar , champagne vinegar and white wine vinegar.",B-QUANTITY B-UNIT B-NAME I-NAME O O O O O O O B-NAME O O B-NAME O B-NAME O O,B-QUANTITY B-UNIT B-NAME I-NAME O O O O O O B-NAME I-NAME O B-NAME I-NAME O B-NAME I-NAME I-NAME,3 | dl | white vinegar | Japanese vinegar | champagne vinegar | white wine vinegar.,3,dl,white vinegar|Japanese vinegar|champagne vinegar|white wine vinegar.,,,,,"- I used a mixture of|,|and"
+10 ml Stirrings Triple Sec Liqueur,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT O B-NAME I-NAME I-NAME,10 | ml | Triple Sec Liqueur,10,ml,Triple Sec Liqueur,,,,,Stirrings
+100 ml Fresh Apple Juice,B-QUANTITY B-UNIT B-D/F B-NAME B-STATE,B-QUANTITY B-UNIT B-D/F B-NAME B-STATE,100 | ml | Fresh | Apple | Juice,100,ml,Apple,Juice,,Fresh,,
+15 ml Orange juice,B-QUANTITY B-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE,15 | ml | Orange | juice,15,ml,Orange,juice,,,,
+3 parts Fever-Tree Pink Grapefruit,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,3 | parts | Fever-Tree Pink Grapefruit,3,parts,Fever-Tree Pink Grapefruit,,,,,
+Brandy 1 oz,B-NAME B-QUANTITY B-UNIT,B-NAME B-QUANTITY B-UNIT,Brandy | 1 | oz,1,oz,Brandy,,,,,
+1 ounce Gingerbread Syrup LRB homemade or purchased RRB,B-QUANTITY B-UNIT B-NAME I-NAME O O O O O,B-QUANTITY B-UNIT B-NAME I-NAME O O O O O,1 | ounce | Gingerbread Syrup,1,ounce,Gingerbread Syrup,,,,,( homemade or purchased )
+0.5 oz Cynar,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,0.5 | oz | Cynar,0.5,oz,Cynar,,,,,
+1.5 cups fresh orange juice,B-QUANTITY B-UNIT B-D/F B-NAME B-STATE,B-QUANTITY B-UNIT B-D/F B-NAME B-STATE,1.5 | cups | fresh | orange | juice,1.5,cups,orange,juice,,fresh,,
+Thyme A small sprig for garnish,B-NAME B-QUANTITY B-SIZE B-UNIT O O,B-NAME B-QUANTITY B-SIZE B-STATE O O,Thyme | A | small | sprig,A,,Thyme,sprig,small,,,for garnish
+1 tbsp Triple sec,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1 | tbsp | Triple sec,1,tbsp,Triple sec,,,,,
+Splash cola,O B-NAME,O B-NAME,cola,,,cola,,,,,Splash
+0.17 fluid ounce Demerara/Muscovado/brown sugar syrup LRB 2 sugar to 1 water RRB,B-QUANTITY B-UNIT I-UNIT O B-NAME I-NAME O O B-NAME O O O O,B-QUANTITY B-UNIT I-UNIT O B-NAME I-NAME O O B-NAME O O O O,0.17 | fluid ounce | sugar syrup | sugar,0.17,fluid ounce,sugar syrup|sugar,,,,,Demerara/Muscovado/brown|( 2|to 1 water )
+1 oz elderflower liqueur,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1 | oz | elderflower liqueur,1,oz,elderflower liqueur,,,,,
+25 ml Coconut Water,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,25 | ml | Coconut Water,25,ml,Coconut Water,,,,,
+"2 ounces orange vodka , preferably Grey Goose LOrange",B-QUANTITY B-UNIT B-NAME I-NAME O O B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME O O B-NAME I-NAME O,2 | ounces | orange vodka | Grey Goose,2,ounces,orange vodka|Grey Goose,,,,,", preferably|LOrange"
+5-6 oz Lemon-Lime Soda,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,5-6 | oz | Lemon-Lime Soda,5-6,oz,Lemon-Lime Soda,,,,,
+120 ml Ginger Beer,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,120 | ml | Ginger Beer,120,ml,Ginger Beer,,,,,
+25 ml Lemon Juice,B-QUANTITY B-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE,25 | ml | Lemon | Juice,25,ml,Lemon,Juice,,,,
+0.5 oz blended scotch whisky,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,0.5 | oz | blended scotch whisky,0.5,oz,blended scotch whisky,,,,,
+"5 drops saline LRB 1 : 5 , salt : water RRB",B-QUANTITY B-UNIT B-NAME O O O B-QUANTITY O O O O O,B-QUANTITY B-UNIT B-NAME O O O O O O O O O,5 | drops | saline,5,drops,saline,,,,,"( 1 : 5 , salt : water )"
+1 dash Orange juice,B-QUANTITY B-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE,1 | dash | Orange | juice,1,dash,Orange,juice,,,,
+3-4 oz Apple Juice,B-QUANTITY B-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE,3-4 | oz | Apple | Juice,3-4,oz,Apple,Juice,,,,
+1 tsp Chocolate,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,1 | tsp | Chocolate,1,tsp,Chocolate,,,,,
+0.5 fluid ounce Monin Lychee Syrup,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,0.5 | fluid ounce | Monin Lychee Syrup,0.5,fluid ounce,Monin Lychee Syrup,,,,,
+1 dash Mister Bitters Fig & Cinnamon bitters,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME I-NAME,1 | dash | Mister Bitters Fig & Cinnamon bitters,1,dash,Mister Bitters Fig & Cinnamon bitters,,,,,
+0.25 part Ginger juice or Ginger syrup or Ginger liqueur,B-QUANTITY B-UNIT B-NAME B-STATE O B-NAME I-NAME O B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME B-STATE O B-NAME I-NAME O B-NAME I-NAME,0.25 | part | Ginger | juice | Ginger syrup | Ginger liqueur,0.25,part,Ginger|Ginger syrup|Ginger liqueur,juice,,,,or|or
+2 Dashes of Angostura Bitters,B-QUANTITY B-UNIT O B-NAME I-NAME,B-QUANTITY B-UNIT O B-NAME I-NAME,2 | Dashes | Angostura Bitters,2,Dashes,Angostura Bitters,,,,,of
+0.75 oz whiskey,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,0.75 | oz | whiskey,0.75,oz,whiskey,,,,,
+1 part Cognac or Brandy,B-QUANTITY B-UNIT B-NAME O B-NAME,B-QUANTITY B-UNIT B-NAME O B-NAME,1 | part | Cognac | Brandy,1,part,Cognac|Brandy,,,,,or
+4 oz Toffee Liqueur,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,4 | oz | Toffee Liqueur,4,oz,Toffee Liqueur,,,,,
+Garnish : rosemary,O O B-NAME,O O B-NAME,rosemary,,,rosemary,,,,,Garnish :
+1.67 oz Cranberry Juice,B-QUANTITY B-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE,1.67 | oz | Cranberry | Juice,1.67,oz,Cranberry,Juice,,,,
+0.75 oz triple sec,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.75 | oz | triple sec,0.75,oz,triple sec,,,,,
+3 oz Grape Juice,B-QUANTITY B-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE,3 | oz | Grape | Juice,3,oz,Grape,Juice,,,,
+4 Strawberries,B-QUANTITY B-NAME,B-QUANTITY B-NAME,4 | Strawberries,4,,Strawberries,,,,,
+0.5 oz Light cream,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.5 | oz | Light cream,0.5,oz,Light cream,,,,,
+Apple cider 20 oz,B-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME B-QUANTITY B-UNIT,Apple cider | 20 | oz,20,oz,Apple cider,,,,,
+0.25 fluid ounce Monin Macademia Nut Syrup,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME,0.25 | fluid ounce | Monin Macademia Nut Syrup,0.25,fluid ounce,Monin Macademia Nut Syrup,,,,,
+0.5 cup Crushed Ice,B-QUANTITY B-UNIT B-STATE B-NAME,B-QUANTITY B-UNIT B-STATE B-NAME,0.5 | cup | Crushed | Ice,0.5,cup,Ice,Crushed,,,,
+"5 oz Champagne , chilled",B-QUANTITY B-UNIT B-NAME O B-TEMPERATURE,B-QUANTITY B-UNIT B-NAME O B-TEMPERATURE,5 | oz | Champagne | chilled,5,oz,Champagne,,,,chilled,","
+2 Part Champagne,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,2 | Part | Champagne,2,Part,Champagne,,,,,
+"0.75 ounce triple sec , preferably Merlet Trois Citrus",B-QUANTITY B-UNIT B-NAME I-NAME O O B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME O O B-NAME I-NAME I-NAME,0.75 | ounce | triple sec | Merlet Trois Citrus,0.75,ounce,triple sec|Merlet Trois Citrus,,,,,", preferably"
+0.25 part Lemon Juice,B-QUANTITY B-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE,0.25 | part | Lemon | Juice,0.25,part,Lemon,Juice,,,,
+0.5 oz Vanilla Vodka,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.5 | oz | Vanilla Vodka,0.5,oz,Vanilla Vodka,,,,,
+"6 cubes ice , or as needed",B-QUANTITY B-UNIT B-NAME O O O O,B-QUANTITY B-UNIT B-NAME O O O O,6 | cubes | ice,6,cubes,ice,,,,,", or as needed"
+1 tsp of Smirnoff vodka,B-QUANTITY B-UNIT O B-NAME I-NAME,B-QUANTITY B-UNIT O B-NAME I-NAME,1 | tsp | Smirnoff vodka,1,tsp,Smirnoff vodka,,,,,of
+1 oz Black Cherry Rum,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,1 | oz | Black Cherry Rum,1,oz,Black Cherry Rum,,,,,
+0.67 oz Coffee,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,0.67 | oz | Coffee,0.67,oz,Coffee,,,,,
+Ciroc apple 3 oz,B-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME B-QUANTITY B-UNIT,Ciroc apple | 3 | oz,3,oz,Ciroc apple,,,,,
+Rum 0.75 oz,B-NAME B-QUANTITY B-UNIT,B-NAME B-QUANTITY B-UNIT,Rum | 0.75 | oz,0.75,oz,Rum,,,,,
+3 dried Green cardamom pods,B-QUANTITY B-D/F B-NAME I-NAME I-NAME,B-QUANTITY B-D/F B-NAME I-NAME I-NAME,3 | dried | Green cardamom pods,3,,Green cardamom pods,,,dried,,
+"0.5 ounce falernum , preferably Maggies Farm Falernum Liqueur",B-QUANTITY B-UNIT B-NAME O O B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME O O B-NAME I-NAME I-NAME I-NAME,0.5 | ounce | falernum | Maggies Farm Falernum Liqueur,0.5,ounce,falernum|Maggies Farm Falernum Liqueur,,,,,", preferably"
+2 ounces cherry tarragon shrub LRB see Editor's Note RRB,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME O O O O O,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME O O O O O,2 | ounces | cherry tarragon shrub,2,ounces,cherry tarragon shrub,,,,,( see Editor's Note )
+"tempranillo , to top",B-NAME O O O,B-NAME O O O,tempranillo,,,tempranillo,,,,,", to top"
+1 oz of creme de cacao blanc,B-QUANTITY B-UNIT O B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT O B-NAME I-NAME I-NAME I-NAME,1 | oz | creme de cacao blanc,1,oz,creme de cacao blanc,,,,,of
+Pomegranate Seeds,B-NAME I-NAME,B-NAME I-NAME,Pomegranate Seeds,,,Pomegranate Seeds,,,,,
+0.75 oz Peppermint Liqueur,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.75 | oz | Peppermint Liqueur,0.75,oz,Peppermint Liqueur,,,,,
+1 bottles Rose or sparkling Rose,B-QUANTITY B-UNIT B-NAME O B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME O B-NAME I-NAME,1 | bottles | Rose | sparkling Rose,1,bottles,Rose|sparkling Rose,,,,,or
+40 ml Melon Liqueur,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,40 | ml | Melon Liqueur,40,ml,Melon Liqueur,,,,,
+14 oz aged Jamaican rum,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,14 | oz | aged Jamaican rum,14,oz,aged Jamaican rum,,,,,
+"45 mL Amaretto For a traditional , sweeter Godfather",B-QUANTITY B-UNIT B-NAME O O O O O O,B-QUANTITY B-UNIT B-NAME O O O O O B-NAME,45 | mL | Amaretto | Godfather,45,mL,Amaretto|Godfather,,,,,"For a traditional , sweeter"
+15 ml Triple Sec,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,15 | ml | Triple Sec,15,ml,Triple Sec,,,,,
+3 dashes chocolate bitters,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,3 | dashes | chocolate bitters,3,dashes,chocolate bitters,,,,,
+0.5 part Rainwater Madeira,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.5 | part | Rainwater Madeira,0.5,part,Rainwater Madeira,,,,,
+0.25 fluid ounce Orange Curaçao liqueur,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,0.25 | fluid ounce | Orange Curaçao liqueur,0.25,fluid ounce,Orange Curaçao liqueur,,,,,
+1.5 fluid ounces tequila,B-QUANTITY B-UNIT I-UNIT B-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME,1.5 | fluid ounces | tequila,1.5,fluid ounces,tequila,,,,,
+0.5 part Creme de cassis,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,0.5 | part | Creme de cassis,0.5,part,Creme de cassis,,,,,
+0.75 Tonic Water,B-QUANTITY B-NAME I-NAME,B-QUANTITY B-NAME I-NAME,0.75 | Tonic Water,0.75,,Tonic Water,,,,,
+Vanilla pudding 0.5 pack,B-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME B-QUANTITY B-UNIT,Vanilla pudding | 0.5 | pack,0.5,pack,Vanilla pudding,,,,,
+1 Cup Butter,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,1 | Cup | Butter,1,Cup,Butter,,,,,
+10.5 parts Bitter orange aperitif or Sweet orange aperitif,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME O B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME O B-NAME I-NAME I-NAME,10.5 | parts | Bitter orange aperitif | Sweet orange aperitif,10.5,parts,Bitter orange aperitif|Sweet orange aperitif,,,,,or
+1 Scoop Sherbet,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,1 | Scoop | Sherbet,1,Scoop,Sherbet,,,,,
+5 dashes Aromatic bitters or Orange bitters or Peach bitters or Tiki bitters,B-QUANTITY B-UNIT B-NAME I-NAME O B-NAME I-NAME O B-NAME I-NAME O B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME O B-NAME I-NAME O B-NAME I-NAME O B-NAME I-NAME,5 | dashes | Aromatic bitters | Orange bitters | Peach bitters | Tiki bitters,5,dashes,Aromatic bitters|Orange bitters|Peach bitters|Tiki bitters,,,,,or|or|or
+15 ml Sugar Syrup LRB 2 : 1 Ratio RRB,B-QUANTITY B-UNIT B-NAME I-NAME O O O O O O,B-QUANTITY B-UNIT B-NAME I-NAME O O O O O O,15 | ml | Sugar Syrup,15,ml,Sugar Syrup,,,,,( 2 : 1 Ratio )
+15 ml Coconut Syrup,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,15 | ml | Coconut Syrup,15,ml,Coconut Syrup,,,,,
+Orange juice 24 oz,B-NAME B-STATE B-QUANTITY B-UNIT,B-NAME B-STATE B-QUANTITY B-UNIT,Orange | juice | 24 | oz,24,oz,Orange,juice,,,,
+Top up with Sparkling apple juice,O O O O B-NAME O,O O O B-STATE B-NAME B-STATE,Sparkling | apple | juice,,,apple,Sparkling|juice,,,,Top up with
+Tequila LRB 1 mini bottle RRB 1.5 oz,B-NAME O O O O O B-QUANTITY B-UNIT,B-NAME O B-QUANTITY B-UNIT I-UNIT O B-QUANTITY B-UNIT,Tequila | 1 | mini bottle | 1.5 | oz,1|1.5,mini bottle|oz,Tequila,,,,,(|)
+0.5 oz Apricot Brandy,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.5 | oz | Apricot Brandy,0.5,oz,Apricot Brandy,,,,,
+8 oz reposado tequila,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,8 | oz | reposado tequila,8,oz,reposado tequila,,,,,
+1 part Sauza Hacienda Silver Tequila,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,1 | part | Sauza Hacienda Silver Tequila,1,part,Sauza Hacienda Silver Tequila,,,,,
+0.5 Grapefruit,B-QUANTITY B-NAME,B-QUANTITY B-NAME,0.5 | Grapefruit,0.5,,Grapefruit,,,,,
+6 drops Pernod,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,6 | drops | Pernod,6,drops,Pernod,,,,,
+0.5 ounce Mancino Sakura vermouth,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,0.5 | ounce | Mancino Sakura vermouth,0.5,ounce,Mancino Sakura vermouth,,,,,
+0.17 fluid ounce Black raspberry liqueur LRB e.g. Chambord RRB,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME O O B-NAME O,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME O O B-NAME O,0.17 | fluid ounce | Black raspberry liqueur | Chambord,0.17,fluid ounce,Black raspberry liqueur|Chambord,,,,,( e.g.|)
+1.25 ounces gin,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,1.25 | ounces | gin,1.25,ounces,gin,,,,,
+0.75 part Amaro Nonino,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.75 | part | Amaro Nonino,0.75,part,Amaro Nonino,,,,,
+30 ml Lemon Juice,B-QUANTITY B-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE,30 | ml | Lemon | Juice,30,ml,Lemon,Juice,,,,
+"3 ounces honey whiskey liqueur , for garnish",B-QUANTITY B-UNIT B-NAME I-NAME I-NAME O O O,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME O O O,3 | ounces | honey whiskey liqueur,3,ounces,honey whiskey liqueur,,,,,", for garnish"
+1 oz of Lemon Juice,B-QUANTITY B-UNIT O B-NAME B-STATE,B-QUANTITY B-UNIT O B-NAME B-STATE,1 | oz | Lemon | Juice,1,oz,Lemon,Juice,,,,of
+Captain morgan 104.0 oz,B-NAME I-NAME O B-UNIT,B-NAME I-NAME B-QUANTITY B-UNIT,Captain morgan | 104.0 | oz,104.0,oz,Captain morgan,,,,,
+"Crushed ice , for serving",B-STATE B-NAME O O O,B-STATE B-NAME O O O,Crushed | ice,,,ice,Crushed,,,,", for serving"
+Tonic water,B-NAME I-NAME,B-NAME I-NAME,Tonic water,,,Tonic water,,,,,
+4 ounces your favorite bloody mary mix or make your own,B-QUANTITY B-UNIT O O B-NAME I-NAME I-NAME O O O O,B-QUANTITY B-UNIT O O B-NAME I-NAME I-NAME O O O O,4 | ounces | bloody mary mix,4,ounces,bloody mary mix,,,,,your favorite|or make your own
+1 Dash Food Colouring,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1 | Dash | Food Colouring,1,Dash,Food Colouring,,,,,
+Triple sec 0.5 bottle,B-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME B-QUANTITY B-UNIT,Triple sec | 0.5 | bottle,0.5,bottle,Triple sec,,,,,
+1 grapefruit slice,B-QUANTITY B-NAME B-UNIT,B-QUANTITY B-NAME B-UNIT,1 | grapefruit | slice,1,slice,grapefruit,,,,,
+1 oz of Bacardi 151 rum,B-QUANTITY B-UNIT O B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT O B-NAME I-NAME I-NAME,1 | oz | Bacardi 151 rum,1,oz,Bacardi 151 rum,,,,,of
+0.75 oz Vanilla Vodka,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.75 | oz | Vanilla Vodka,0.75,oz,Vanilla Vodka,,,,,
+0.5 fluid ounce Black raspberry liqueur LRB e.g. Chambord RRB,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME O O B-NAME O,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME O O B-NAME O,0.5 | fluid ounce | Black raspberry liqueur | Chambord,0.5,fluid ounce,Black raspberry liqueur|Chambord,,,,,( e.g.|)
+1.5 fluid ounces limoncello,B-QUANTITY B-UNIT I-UNIT B-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME,1.5 | fluid ounces | limoncello,1.5,fluid ounces,limoncello,,,,,
+0.5 part Shrubb,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,0.5 | part | Shrubb,0.5,part,Shrubb,,,,,
+"0.25 cup rum , or to taste",B-QUANTITY B-UNIT B-NAME O O O O,B-QUANTITY B-UNIT B-NAME O O O O,0.25 | cup | rum,0.25,cup,rum,,,,,", or to taste"
+0.75 oz oolong-infused Campari,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.75 | oz | oolong-infused Campari,0.75,oz,oolong-infused Campari,,,,,
+2 Tbsp. fresh lemon juice,B-QUANTITY B-UNIT B-D/F B-NAME B-STATE,B-QUANTITY B-UNIT B-D/F B-NAME B-STATE,2 | Tbsp. | fresh | lemon | juice,2,Tbsp.,lemon,juice,,fresh,,
+3 oz slivovitz,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,3 | oz | slivovitz,3,oz,slivovitz,,,,,
+1 oz Amaro Montenegro,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1 | oz | Amaro Montenegro,1,oz,Amaro Montenegro,,,,,
+0.08 fluid ounce Rothman & Winter Crème de Violette Liqueur,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME I-NAME I-NAME,0.08 | fluid ounce | Rothman & Winter Crème de Violette Liqueur,0.08,fluid ounce,Rothman & Winter Crème de Violette Liqueur,,,,,
+4 fluid ounce Pink grapefruit juice LRB freshly squeezed RRB,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME B-STATE O B-D/F B-STATE O,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME B-STATE O B-D/F B-STATE O,4 | fluid ounce | Pink grapefruit | juice | freshly | squeezed,4,fluid ounce,Pink grapefruit,juice|squeezed,,freshly,,(|)
+1 ounce Cherry Heering,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1 | ounce | Cherry Heering,1,ounce,Cherry Heering,,,,,
+0.5 oz of Cointreau,B-QUANTITY B-UNIT O B-NAME,B-QUANTITY B-UNIT O B-NAME,0.5 | oz | Cointreau,0.5,oz,Cointreau,,,,,of
+3.5 fluid ounce Cola LRB e.g. Coca-Cola or Pepsi RRB,B-QUANTITY B-UNIT I-UNIT B-NAME O O B-NAME O B-NAME O,B-QUANTITY B-UNIT I-UNIT B-NAME O O B-NAME O B-NAME O,3.5 | fluid ounce | Cola | Coca-Cola | Pepsi,3.5,fluid ounce,Cola|Coca-Cola|Pepsi,,,,,( e.g.|or|)
+1 oz Briottet Creme de Banane,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,1 | oz | Briottet Creme de Banane,1,oz,Briottet Creme de Banane,,,,,
+1 Wedge of Lemon and a Cucumber Wheel LRB Garnish RRB,B-QUANTITY B-UNIT O B-NAME O O B-NAME B-STATE O O O,B-QUANTITY B-UNIT O B-NAME O O B-NAME B-STATE O O O,1 | Wedge | Lemon | Cucumber | Wheel,1,Wedge,Lemon|Cucumber,Wheel,,,,of|and a|( Garnish )
+0.5 part DeKuyper Cherry Brandy,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,0.5 | part | DeKuyper Cherry Brandy,0.5,part,DeKuyper Cherry Brandy,,,,,
+20 ml Honey,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,20 | ml | Honey,20,ml,Honey,,,,,
+20-30 Strawberries,B-QUANTITY B-NAME,B-QUANTITY B-NAME,20-30 | Strawberries,20-30,,Strawberries,,,,,
+Raspberry vodka 2 oz,B-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME B-QUANTITY B-UNIT,Raspberry vodka | 2 | oz,2,oz,Raspberry vodka,,,,,
+0.5 ounce Ki No Bi gin LRB or other herbaceous dry gin RRB,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME O O O B-NAME I-NAME I-NAME O,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME O O O B-NAME I-NAME I-NAME O,0.5 | ounce | Ki No Bi gin | herbaceous dry gin,0.5,ounce,Ki No Bi gin|herbaceous dry gin,,,,,( or other|)
+4 fluid ounces grenadine syrup,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,4 | fluid ounces | grenadine syrup,4,fluid ounces,grenadine syrup,,,,,
+dash of Maraschino Liqueur,B-UNIT O B-NAME I-NAME,B-UNIT O B-NAME I-NAME,dash | Maraschino Liqueur,,dash,Maraschino Liqueur,,,,,of
+3 Lime Slices LRB Garnish RRB,B-QUANTITY B-NAME B-UNIT O O O,B-QUANTITY B-NAME B-UNIT O O O,3 | Lime | Slices,3,Slices,Lime,,,,,( Garnish )
+Top up with Energy drink LRB carbonated RRB,O O O B-NAME I-NAME O B-STATE O,O O O B-NAME I-NAME O B-STATE O,Energy drink | carbonated,,,Energy drink,carbonated,,,,Top up with|(|)
+12.5 ml Ginger Syrup,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,12.5 | ml | Ginger Syrup,12.5,ml,Ginger Syrup,,,,,
+3 oz Orange Vodka,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,3 | oz | Orange Vodka,3,oz,Orange Vodka,,,,,
+50 ml Cloudy apple juice,B-QUANTITY B-UNIT B-STATE B-NAME B-STATE,B-QUANTITY B-UNIT B-NAME I-NAME B-STATE,50 | ml | Cloudy apple | juice,50,ml,Cloudy apple,juice,,,,
+1 shot Amaretto,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,1 | shot | Amaretto,1,shot,Amaretto,,,,,
+10 ml Brown Rice Syrup LRB 2 : 1 RRB,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME O O O O O,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME O O O O O,10 | ml | Brown Rice Syrup,10,ml,Brown Rice Syrup,,,,,( 2 : 1 )
+40 ml Smirnoff No. 21,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,40 | ml | Smirnoff No. 21,40,ml,Smirnoff No. 21,,,,,
+1 fresh Cherry tomato LRB fresh RRB LRB chopped RRB,B-QUANTITY B-D/F B-NAME I-NAME O B-D/F O O B-STATE O,B-QUANTITY B-D/F B-NAME I-NAME O B-D/F O O B-STATE O,1 | fresh | Cherry tomato | fresh | chopped,1,,Cherry tomato,chopped,,fresh|fresh,,(|) (|)
+1 part SQRRL Peanut Butter Whiskey,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,1 | part | SQRRL Peanut Butter Whiskey,1,part,SQRRL Peanut Butter Whiskey,,,,,
+3 tbsp Ice Cream,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,3 | tbsp | Ice Cream,3,tbsp,Ice Cream,,,,,
+0.5 fluid ounce Grapefruit gin,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,0.5 | fluid ounce | Grapefruit gin,0.5,fluid ounce,Grapefruit gin,,,,,
+0.5 tsp Allspice,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,0.5 | tsp | Allspice,0.5,tsp,Allspice,,,,,
+10.5 parts Aged rum,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,10.5 | parts | Aged rum,10.5,parts,Aged rum,,,,,
+4 parts Coffee,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,4 | parts | Coffee,4,parts,Coffee,,,,,
+Garnish : 1 fresh mint leaf,O O B-QUANTITY B-D/F B-NAME B-UNIT,O O B-QUANTITY B-D/F B-NAME I-NAME,1 | fresh | mint leaf,1,,mint leaf,,,fresh,,Garnish :
+"0.33 ounce simple syrup LRB 1 : 1 , sugar to water RRB",B-QUANTITY B-UNIT B-NAME I-NAME O O O O O O O O O,B-QUANTITY B-UNIT B-NAME I-NAME O O O O O O O O O,0.33 | ounce | simple syrup,0.33,ounce,simple syrup,,,,,"( 1 : 1 , sugar to water )"
+15 ml Tawny port,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,15 | ml | Tawny port,15,ml,Tawny port,,,,,
+1 oz Pinnacle Original Vodka,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,1 | oz | Pinnacle Original Vodka,1,oz,Pinnacle Original Vodka,,,,,
+1.5 oz of cream,B-QUANTITY B-UNIT O B-NAME,B-QUANTITY B-UNIT O B-NAME,1.5 | oz | cream,1.5,oz,cream,,,,,of
+1.25 fluid ounce White cranberry juice drink,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME B-STATE O,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME B-STATE B-STATE,1.25 | fluid ounce | White cranberry | juice | drink,1.25,fluid ounce,White cranberry,juice|drink,,,,
+Sauvignon blanc LRB or any white wine RRB 1 bottle,B-NAME I-NAME O O O B-NAME I-NAME O B-QUANTITY B-UNIT,B-NAME I-NAME O O O B-NAME I-NAME O B-QUANTITY B-UNIT,Sauvignon blanc | white wine | 1 | bottle,1,bottle,Sauvignon blanc|white wine,,,,,( or any|)
+3-5 ounces ginger ale,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,3-5 | ounces | ginger ale,3-5,ounces,ginger ale,,,,,
+5 oz Hot Chocolate,B-QUANTITY B-UNIT B-TEMPERATURE B-NAME,B-QUANTITY B-UNIT B-TEMPERATURE B-NAME,5 | oz | Hot | Chocolate,5,oz,Chocolate,,,,Hot,
+Gold rum 1 oz,B-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME B-QUANTITY B-UNIT,Gold rum | 1 | oz,1,oz,Gold rum,,,,,
+Paint brush,B-NAME I-NAME,O O,,,,,,,,,Paint brush
+2 ounces Lairds bonded apple brandy,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,2 | ounces | Lairds bonded apple brandy,2,ounces,Lairds bonded apple brandy,,,,,
+1.5 cup Sugar,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,1.5 | cup | Sugar,1.5,cup,Sugar,,,,,
+1 fluid ounce ginger liqueur,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,1 | fluid ounce | ginger liqueur,1,fluid ounce,ginger liqueur,,,,,
+Tabasco hot sauce 2 dashes,B-NAME I-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME I-NAME B-QUANTITY B-UNIT,Tabasco hot sauce | 2 | dashes,2,dashes,Tabasco hot sauce,,,,,
+Coconut rum 2.5 oz,B-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME B-QUANTITY B-UNIT,Coconut rum | 2.5 | oz,2.5,oz,Coconut rum,,,,,
+10 ml Blue Curacao,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,10 | ml | Blue Curacao,10,ml,Blue Curacao,,,,,
+Orange spice root bitters 2 dashes,B-NAME I-NAME I-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME I-NAME I-NAME B-QUANTITY B-UNIT,Orange spice root bitters | 2 | dashes,2,dashes,Orange spice root bitters,,,,,
+Sweet white wine 750 ml,B-NAME I-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME I-NAME B-QUANTITY B-UNIT,Sweet white wine | 750 | ml,750,ml,Sweet white wine,,,,,
+30 ml Cocont Cream,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,30 | ml | Cocont Cream,30,ml,Cocont Cream,,,,,
+1 dash Worcestershire sauce or Soy sauce,B-QUANTITY B-UNIT B-NAME I-NAME O B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME O B-NAME I-NAME,1 | dash | Worcestershire sauce | Soy sauce,1,dash,Worcestershire sauce|Soy sauce,,,,,or
+0.75 fluid ounce grenadine syrup,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,0.75 | fluid ounce | grenadine syrup,0.75,fluid ounce,grenadine syrup,,,,,
+"For serving : Ice LRB try clear ice RRB , pineapple wedges",O O O B-NAME O O O O O O B-NAME B-STATE,O O O B-NAME O O O O O O B-NAME B-STATE,Ice | pineapple | wedges,,,Ice|pineapple,wedges,,,,"For serving :|( try clear ice ) ,"
+For the garnish : Luxardo cocktail cherry,O O O O B-NAME I-NAME I-NAME,O O O O B-NAME I-NAME I-NAME,Luxardo cocktail cherry,,,Luxardo cocktail cherry,,,,,For the garnish :
+"4 ripe unpeeled peaches , pitted and coarsely chopped",B-QUANTITY B-STATE I-STATE B-NAME O B-STATE O B-STATE I-STATE,B-QUANTITY B-STATE I-STATE B-NAME O B-STATE O B-STATE B-STATE,4 | ripe unpeeled | peaches | pitted | coarsely | chopped,4,,peaches,ripe unpeeled|pitted|coarsely|chopped,,,,",|and"
+0.17 fluid ounce Monin Passion Fruit Syrup,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME,0.17 | fluid ounce | Monin Passion Fruit Syrup,0.17,fluid ounce,Monin Passion Fruit Syrup,,,,,
+3 pinch Cinnamon powder LRB ground RRB,B-QUANTITY B-UNIT B-NAME B-STATE O B-STATE O,B-QUANTITY B-UNIT B-NAME B-STATE O B-STATE O,3 | pinch | Cinnamon | powder | ground,3,pinch,Cinnamon,powder|ground,,,,(|)
+Liquid nitrogen,B-NAME I-NAME,B-NAME I-NAME,Liquid nitrogen,,,Liquid nitrogen,,,,,
+1.5 fluid ounce Amaro Montenegro,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,1.5 | fluid ounce | Amaro Montenegro,1.5,fluid ounce,Amaro Montenegro,,,,,
+0.25 part dark sugar syrup,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,0.25 | part | dark sugar syrup,0.25,part,dark sugar syrup,,,,,
+"Lime wedges , for serving",B-NAME B-STATE O O O,B-NAME B-STATE O O O,Lime | wedges,,,Lime,wedges,,,,", for serving"
+3 tsp Chocolate Sauce,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,3 | tsp | Chocolate Sauce,3,tsp,Chocolate Sauce,,,,,
+2 oz Champagne,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,2 | oz | Champagne,2,oz,Champagne,,,,,
+0.33 fluid ounce Soda from siphon,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME O O,0.33 | fluid ounce | Soda,0.33,fluid ounce,Soda,,,,,from siphon
+2 dash Dale DeGroff's Pimento bitters,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,2 | dash | Dale DeGroff's Pimento bitters,2,dash,Dale DeGroff's Pimento bitters,,,,,
+Apple pie vodka 1 oz,B-NAME I-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME I-NAME B-QUANTITY B-UNIT,Apple pie vodka | 1 | oz,1,oz,Apple pie vodka,,,,,
+0.25 ounce Yaguara plata cachaca,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,0.25 | ounce | Yaguara plata cachaca,0.25,ounce,Yaguara plata cachaca,,,,,
+3 parts Ginger Ale,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,3 | parts | Ginger Ale,3,parts,Ginger Ale,,,,,
+3 oz Lemon Vodka,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,3 | oz | Lemon Vodka,3,oz,Lemon Vodka,,,,,
+2.33 fluid ounce Light white rum LRB charcoal-filtered 1-4 years old RRB,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME O O O O O O,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME O O O O O O,2.33 | fluid ounce | Light white rum,2.33,fluid ounce,Light white rum,,,,,( charcoal-filtered 1-4 years old )
+2 oz Viniq Original,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,2 | oz | Viniq Original,2,oz,Viniq Original,,,,,
+2 oz Margarita Mix,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,2 | oz | Margarita Mix,2,oz,Margarita Mix,,,,,
+0.75 oz Mandarin Vodka,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.75 | oz | Mandarin Vodka,0.75,oz,Mandarin Vodka,,,,,
+"Absinthe , to mist",B-NAME O O O,B-NAME O O O,Absinthe,,,Absinthe,,,,,", to mist"
+1.67 fluid ounce Italian red bitter liqueur LRB infused with red florina pepper RRB,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME O B-STATE O B-NAME I-NAME I-NAME O,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME O B-STATE O B-NAME I-NAME I-NAME O,1.67 | fluid ounce | Italian red bitter liqueur | infused | red florina pepper,1.67,fluid ounce,Italian red bitter liqueur|red florina pepper,infused,,,,(|with|)
+1 fluid ounce Akvavit / Aquavit,B-QUANTITY B-UNIT I-UNIT B-NAME O B-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME O B-NAME,1 | fluid ounce | Akvavit | Aquavit,1,fluid ounce,Akvavit|Aquavit,,,,,/
+1.5 cl lemon juice,B-QUANTITY B-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE,1.5 | cl | lemon | juice,1.5,cl,lemon,juice,,,,
+1 Bordeaux maraschino cherry,B-QUANTITY B-NAME I-NAME I-NAME,B-QUANTITY B-NAME I-NAME I-NAME,1 | Bordeaux maraschino cherry,1,,Bordeaux maraschino cherry,,,,,
+Applesauce 2 oz,B-NAME B-QUANTITY B-UNIT,B-NAME B-QUANTITY B-UNIT,Applesauce | 2 | oz,2,oz,Applesauce,,,,,
+"0.5 ounce simple syrup LRB 1 : 1 , sugar : water RRB",B-QUANTITY B-UNIT B-NAME I-NAME O O O O O O O O O,B-QUANTITY B-UNIT B-NAME I-NAME O O O O O O O O O,0.5 | ounce | simple syrup,0.5,ounce,simple syrup,,,,,"( 1 : 1 , sugar : water )"
+0.75 oz of Cranberry Juice,B-QUANTITY B-UNIT O B-NAME B-STATE,B-QUANTITY B-UNIT O B-NAME B-STATE,0.75 | oz | Cranberry | Juice,0.75,oz,Cranberry,Juice,,,,of
+4 parts Orange Juice,B-QUANTITY B-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE,4 | parts | Orange | Juice,4,parts,Orange,Juice,,,,
+0.5 oz lemon juice freshly squeezed,B-QUANTITY B-UNIT B-NAME B-STATE B-D/F B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE B-D/F B-STATE,0.5 | oz | lemon | juice | freshly | squeezed,0.5,oz,lemon,juice|squeezed,,freshly,,
+Garnish : 2 orange peels,O O B-QUANTITY B-NAME I-NAME,O O B-QUANTITY B-NAME I-NAME,2 | orange peels,2,,orange peels,,,,,Garnish :
+0.25 shot Sugar Syrup,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.25 | shot | Sugar Syrup,0.25,shot,Sugar Syrup,,,,,
+0.75 oz coconut Liqueur,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.75 | oz | coconut Liqueur,0.75,oz,coconut Liqueur,,,,,
+3 barspoon Orange marmalade,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,3 | barspoon | Orange marmalade,3,barspoon,Orange marmalade,,,,,
+0.5 ring Yellow bell pepper LRB optional RRB,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME O O O,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME O O O,0.5 | ring | Yellow bell pepper,0.5,ring,Yellow bell pepper,,,,,( optional )
+"2 ounces grapefruit-flavored vodka , preferably Belvedere",B-QUANTITY B-UNIT B-NAME I-NAME O O B-NAME,B-QUANTITY B-UNIT B-NAME I-NAME O O B-NAME,2 | ounces | grapefruit-flavored vodka | Belvedere,2,ounces,grapefruit-flavored vodka|Belvedere,,,,,", preferably"
+"3.5 ounces superfine sugar , or caster sugar",B-QUANTITY B-UNIT B-STATE B-NAME O O B-STATE B-NAME,B-QUANTITY B-UNIT B-STATE B-NAME O O B-NAME I-NAME,3.5 | ounces | superfine | sugar | caster sugar,3.5,ounces,sugar|caster sugar,superfine,,,,", or"
+3.5 oz Champagne,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,3.5 | oz | Champagne,3.5,oz,Champagne,,,,,
+35 ml Tanqueray No. Ten Gin,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,35 | ml | Tanqueray No. Ten Gin,35,ml,Tanqueray No. Ten Gin,,,,,
+0.75 oz Lemon Juice,B-QUANTITY B-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE,0.75 | oz | Lemon | Juice,0.75,oz,Lemon,Juice,,,,
+10 ml Smirnoff Passion Fruit,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,10 | ml | Smirnoff Passion Fruit,10,ml,Smirnoff Passion Fruit,,,,,
+1 Tbsp Nutmeg,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,1 | Tbsp | Nutmeg,1,Tbsp,Nutmeg,,,,,
+"1 fluid ounce cola , or to taste",B-QUANTITY B-UNIT I-UNIT B-NAME O O O O,B-QUANTITY B-UNIT I-UNIT B-NAME O O O O,1 | fluid ounce | cola,1,fluid ounce,cola,,,,,", or to taste"
+1.5 oz Viniq Ruby,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1.5 | oz | Viniq Ruby,1.5,oz,Viniq Ruby,,,,,
+1 dash Tabasco Sauce,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1 | dash | Tabasco Sauce,1,dash,Tabasco Sauce,,,,,
+20 ml Elderflower Cordial,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,20 | ml | Elderflower Cordial,20,ml,Elderflower Cordial,,,,,
+1 tbsp of Grenadine,B-QUANTITY B-UNIT O B-NAME,B-QUANTITY B-UNIT O B-NAME,1 | tbsp | Grenadine,1,tbsp,Grenadine,,,,,of
+1 Fresh Cherry LRB Garnish RRB,B-QUANTITY B-D/F B-NAME O O O,B-QUANTITY B-D/F B-NAME O O O,1 | Fresh | Cherry,1,,Cherry,,,Fresh,,( Garnish )
+2 fluid ounce Apple juice/apple cider LRB cloudy & unsweetened RRB,B-QUANTITY B-UNIT I-UNIT B-NAME O B-NAME O O O O O,B-QUANTITY B-UNIT I-UNIT B-NAME O B-NAME O O O O O,2 | fluid ounce | Apple | cider,2,fluid ounce,Apple|cider,,,,,juice/apple|( cloudy & unsweetened )
+25 ml Smirnoff Citrus Vodka,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,25 | ml | Smirnoff Citrus Vodka,25,ml,Smirnoff Citrus Vodka,,,,,
+170 grams crushed ice,B-QUANTITY B-UNIT B-STATE B-NAME,B-QUANTITY B-UNIT B-STATE B-NAME,170 | grams | crushed | ice,170,grams,ice,crushed,,,,
+35 ml Smirnoff Mint Hot Chocolate Vodka Infusion,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME I-NAME,35 | ml | Smirnoff Mint Hot Chocolate Vodka Infusion,35,ml,Smirnoff Mint Hot Chocolate Vodka Infusion,,,,,
+5 ml Elderflower liqueur,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,5 | ml | Elderflower liqueur,5,ml,Elderflower liqueur,,,,,
+1 part Sour Apple Schanpps,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,1 | part | Sour Apple Schanpps,1,part,Sour Apple Schanpps,,,,,
+1 Mint leaf to garnish,B-QUANTITY B-NAME I-NAME O O,B-QUANTITY B-NAME I-NAME O O,1 | Mint leaf,1,,Mint leaf,,,,,to garnish
+4 dashes Angostura Bitters,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,4 | dashes | Angostura Bitters,4,dashes,Angostura Bitters,,,,,
+"Lime peel , or lemon peel , for garnish",B-NAME I-NAME O O B-NAME I-NAME O O O,B-NAME I-NAME O O B-NAME I-NAME O O O,Lime peel | lemon peel,,,Lime peel|lemon peel,,,,,", or|, for garnish"
+0.75 part Light rum,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.75 | part | Light rum,0.75,part,Light rum,,,,,
+1 cup blackberries,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,1 | cup | blackberries,1,cup,blackberries,,,,,
+1 Dash of chocolate bitters,B-QUANTITY B-UNIT O B-NAME I-NAME,B-QUANTITY B-UNIT O B-NAME I-NAME,1 | Dash | chocolate bitters,1,Dash,chocolate bitters,,,,,of
+"1 ounce olive oilwashed gin , preferably Aviation American Gin",B-QUANTITY B-UNIT B-NAME I-NAME I-NAME O O B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME O O B-NAME I-NAME I-NAME,1 | ounce | olive oilwashed gin | Aviation American Gin,1,ounce,olive oilwashed gin|Aviation American Gin,,,,,", preferably"
+0.5 oz Milk,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,0.5 | oz | Milk,0.5,oz,Milk,,,,,
+0.33 oz Irish Cream,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.33 | oz | Irish Cream,0.33,oz,Irish Cream,,,,,
+1.5 oz of jamaican dark rum,B-QUANTITY B-UNIT O B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT O B-NAME I-NAME I-NAME,1.5 | oz | jamaican dark rum,1.5,oz,jamaican dark rum,,,,,of
+2 ounces green teainfused The Botanist gin,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME,2 | ounces | green teainfused The Botanist gin,2,ounces,green teainfused The Botanist gin,,,,,
+0.25 cup of Nutella,B-QUANTITY B-UNIT O B-NAME,B-QUANTITY B-UNIT O B-NAME,0.25 | cup | Nutella,0.25,cup,Nutella,,,,,of
+"8 ounces aquavit , preferably O.P. Anderson",B-QUANTITY B-UNIT B-NAME O O B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME O O B-NAME I-NAME,8 | ounces | aquavit | O.P. Anderson,8,ounces,aquavit|O.P. Anderson,,,,,", preferably"
+1 tsp. pastis,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,1 | tsp. | pastis,1,tsp.,pastis,,,,,
+125 ml Lemon-Lime soda,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,125 | ml | Lemon-Lime soda,125,ml,Lemon-Lime soda,,,,,
+1-0.5 oz Lemon Rum,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1-0.5 | oz | Lemon Rum,1-0.5,oz,Lemon Rum,,,,,
+"1 ounce sweet vermouth , preferably Casa Mariol Vermut Negre",B-QUANTITY B-UNIT B-NAME I-NAME O O B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME O O B-NAME I-NAME I-NAME I-NAME,1 | ounce | sweet vermouth | Casa Mariol Vermut Negre,1,ounce,sweet vermouth|Casa Mariol Vermut Negre,,,,,", preferably"
+Powdered cinnamon for garnish LRB optional RRB,B-STATE B-NAME O O O O O,B-STATE B-NAME O O O O O,Powdered | cinnamon,,,cinnamon,Powdered,,,,for garnish ( optional )
+"0.5 medium lime , cut into 3 wedges , divided",B-QUANTITY B-SIZE B-NAME O O O O B-STATE O O,B-QUANTITY B-SIZE B-NAME O O O B-QUANTITY B-UNIT O O,0.5 | medium | lime | 3 | wedges,0.5|3,wedges,lime,,medium,,,", cut into|, divided"
+3 fluid ounce Thomas Henry Mystic Mango,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME,3 | fluid ounce | Thomas Henry Mystic Mango,3,fluid ounce,Thomas Henry Mystic Mango,,,,,
+Fever-Tree Ginger Beer,B-NAME I-NAME I-NAME,B-NAME I-NAME I-NAME,Fever-Tree Ginger Beer,,,Fever-Tree Ginger Beer,,,,,
+1 part Butterscotch schnapps,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1 | part | Butterscotch schnapps,1,part,Butterscotch schnapps,,,,,
+8 fresh mint leaves LRB save one for garnish RRB,B-QUANTITY B-D/F B-NAME I-NAME O O O O O O,B-QUANTITY B-D/F B-NAME I-NAME O O O O O O,8 | fresh | mint leaves,8,,mint leaves,,,fresh,,( save one for garnish )
+20 ml Fresh lemon Juice,B-QUANTITY B-UNIT B-D/F B-NAME B-STATE,B-QUANTITY B-UNIT B-D/F B-NAME B-STATE,20 | ml | Fresh | lemon | Juice,20,ml,lemon,Juice,,Fresh,,
+0.25 oz Catch Fire Canadian Cinnamon Whisky,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME,0.25 | oz | Catch Fire Canadian Cinnamon Whisky,0.25,oz,Catch Fire Canadian Cinnamon Whisky,,,,,
+0.75 oz Cream,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,0.75 | oz | Cream,0.75,oz,Cream,,,,,
+1 jigger freshly squeezed lemon juice,B-QUANTITY B-UNIT B-D/F B-STATE B-NAME B-STATE,B-QUANTITY B-UNIT B-D/F B-STATE B-NAME B-STATE,1 | jigger | freshly | squeezed | lemon | juice,1,jigger,lemon,squeezed|juice,,freshly,,
+4 cherries with stems,B-QUANTITY B-NAME O O,B-QUANTITY B-NAME O B-STATE,4 | cherries | stems,4,,cherries,stems,,,,with
+2.5 oz Brandy,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,2.5 | oz | Brandy,2.5,oz,Brandy,,,,,
+Garnish : Olive or lemon twist,O O B-NAME O B-NAME B-STATE,O O B-NAME O B-NAME B-STATE,Olive | lemon | twist,,,Olive|lemon,twist,,,,Garnish :|or
+5 Mint Leaves,B-QUANTITY B-NAME I-NAME,B-QUANTITY B-NAME I-NAME,5 | Mint Leaves,5,,Mint Leaves,,,,,
+12.5 ml Ginger Liqueur,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,12.5 | ml | Ginger Liqueur,12.5,ml,Ginger Liqueur,,,,,
+4 fluid ounces rum,B-QUANTITY B-UNIT I-UNIT B-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME,4 | fluid ounces | rum,4,fluid ounces,rum,,,,,
+"0.5 ounce aquavit , preferably Linie",B-QUANTITY B-UNIT B-NAME O O B-NAME,B-QUANTITY B-UNIT B-NAME O O B-NAME,0.5 | ounce | aquavit | Linie,0.5,ounce,aquavit|Linie,,,,,", preferably"
+1.5 oz Mandarin Vodka,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1.5 | oz | Mandarin Vodka,1.5,oz,Mandarin Vodka,,,,,
+0.33 fl fluid ounce Black raspberry liqueur LRB e.g. Chambord RRB,B-QUANTITY B-UNIT I-UNIT I-UNIT B-NAME I-NAME I-NAME O O B-NAME O,B-QUANTITY B-UNIT I-UNIT I-UNIT B-NAME I-NAME I-NAME O O B-NAME O,0.33 | fl fluid ounce | Black raspberry liqueur | Chambord,0.33,fl fluid ounce,Black raspberry liqueur|Chambord,,,,,( e.g.|)
+0.5 part Sparkling water,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.5 | part | Sparkling water,0.5,part,Sparkling water,,,,,
+1.33 oz Apple Brandy,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1.33 | oz | Apple Brandy,1.33,oz,Apple Brandy,,,,,
+"1 medium banana , sliced",B-QUANTITY B-SIZE B-NAME O B-STATE,B-QUANTITY B-SIZE B-NAME O B-STATE,1 | medium | banana | sliced,1,,banana,sliced,medium,,,","
+White wine 50 oz,B-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME B-QUANTITY B-UNIT,White wine | 50 | oz,50,oz,White wine,,,,,
+20 ml Cranberry Juice,B-QUANTITY B-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE,20 | ml | Cranberry | Juice,20,ml,Cranberry,Juice,,,,
+0.7 oz Blended Scotch,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.7 | oz | Blended Scotch,0.7,oz,Blended Scotch,,,,,
+0.5 shot of Tequila Rose,B-QUANTITY B-UNIT O B-NAME I-NAME,B-QUANTITY B-UNIT O B-NAME I-NAME,0.5 | shot | Tequila Rose,0.5,shot,Tequila Rose,,,,,of
+0.5 ounce Ketel One Botanical Peach and Orange Blossom,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME O B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME I-NAME I-NAME,0.5 | ounce | Ketel One Botanical Peach and Orange Blossom,0.5,ounce,Ketel One Botanical Peach and Orange Blossom,,,,,
+10 ml Pomegranate Juice,B-QUANTITY B-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE,10 | ml | Pomegranate | Juice,10,ml,Pomegranate,Juice,,,,
+0.75 oz Passion-Fruit Liqueur,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.75 | oz | Passion-Fruit Liqueur,0.75,oz,Passion-Fruit Liqueur,,,,,
+1 or 2 Cherries,B-QUANTITY O B-QUANTITY B-NAME,B-QUANTITY O B-QUANTITY B-NAME,1 | 2 | Cherries,1|2,,Cherries,,,,,or
+1 Tbsp. Sugar,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,1 | Tbsp. | Sugar,1,Tbsp.,Sugar,,,,,
+Sambuca 1.5 oz,B-NAME B-QUANTITY B-UNIT,B-NAME B-QUANTITY B-UNIT,Sambuca | 1.5 | oz,1.5,oz,Sambuca,,,,,
+0.25 oz Peanut butter Whiskey,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,0.25 | oz | Peanut butter Whiskey,0.25,oz,Peanut butter Whiskey,,,,,
+0.5 oz Beefeater London Dry Gin,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,0.5 | oz | Beefeater London Dry Gin,0.5,oz,Beefeater London Dry Gin,,,,,
+2 ounces Remy Martin 1738 Accord Royal,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME,2 | ounces | Remy Martin 1738 Accord Royal,2,ounces,Remy Martin 1738 Accord Royal,,,,,
+Blueberry schnapps 2 oz,B-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME B-QUANTITY B-UNIT,Blueberry schnapps | 2 | oz,2,oz,Blueberry schnapps,,,,,
+4 Dashes of saline,B-QUANTITY B-UNIT O B-NAME,B-QUANTITY B-UNIT O B-NAME,4 | Dashes | saline,4,Dashes,saline,,,,,of
+Apples,B-NAME,B-NAME,Apples,,,Apples,,,,,
+1 splash Coca-Cola,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,1 | splash | Coca-Cola,1,splash,Coca-Cola,,,,,
+2 fluid ounce Cockburn's Tawny Eyes Port,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME,2 | fluid ounce | Cockburn's Tawny Eyes Port,2,fluid ounce,Cockburn's Tawny Eyes Port,,,,,
+1.5 oz 151 Rum,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1.5 | oz | 151 Rum,1.5,oz,151 Rum,,,,,
+0.5 ounce Lime Juice,B-QUANTITY B-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE,0.5 | ounce | Lime | Juice,0.5,ounce,Lime,Juice,,,,
+0.17 fluid ounce Monin Crème Caramel Syrup,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME,0.17 | fluid ounce | Monin Crème Caramel Syrup,0.17,fluid ounce,Monin Crème Caramel Syrup,,,,,
+1.5 oz of white Tequila,B-QUANTITY B-UNIT O B-NAME I-NAME,B-QUANTITY B-UNIT O B-NAME I-NAME,1.5 | oz | white Tequila,1.5,oz,white Tequila,,,,,of
+20 gram *Special ingredient #1 LRB see above RRB,B-QUANTITY B-UNIT O O O O O O O,B-QUANTITY B-UNIT O O O O O O O,20 | gram,20,gram,,,,,,*Special ingredient #1 ( see above )
+12.5 ml Simple Syrup,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,12.5 | ml | Simple Syrup,12.5,ml,Simple Syrup,,,,,
+20 ml Calvados,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,20 | ml | Calvados,20,ml,Calvados,,,,,
+"2-4 ounces cranberry juice , to taste",B-QUANTITY B-UNIT B-NAME B-STATE O O O,B-QUANTITY B-UNIT B-NAME B-STATE O O O,2-4 | ounces | cranberry | juice,2-4,ounces,cranberry,juice,,,,", to taste"
+1 oz Carpano Antica sweet vermouth,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,1 | oz | Carpano Antica sweet vermouth,1,oz,Carpano Antica sweet vermouth,,,,,
+1 splash of rum,B-QUANTITY B-UNIT O B-NAME,B-QUANTITY B-UNIT O B-NAME,1 | splash | rum,1,splash,rum,,,,,of
+0.5 fluid ounce simple syrup,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,0.5 | fluid ounce | simple syrup,0.5,fluid ounce,simple syrup,,,,,
+"2-3 drops food coloring , optional",B-QUANTITY B-UNIT B-NAME I-NAME O O,B-QUANTITY B-UNIT B-NAME I-NAME O O,2-3 | drops | food coloring,2-3,drops,food coloring,,,,,", optional"
+50 ml Smirnoff Citrus,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,50 | ml | Smirnoff Citrus,50,ml,Smirnoff Citrus,,,,,
+0.5 oz Agave Syrup,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.5 | oz | Agave Syrup,0.5,oz,Agave Syrup,,,,,
+2 barspoon Peach aperitif liqueur,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,2 | barspoon | Peach aperitif liqueur,2,barspoon,Peach aperitif liqueur,,,,,
+1.5 oz Water,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,1.5 | oz | Water,1.5,oz,Water,,,,,
+Ming sprig and fresh berries for garnish,B-NAME B-STATE O B-D/F B-NAME O O,B-NAME B-STATE O B-D/F B-NAME O O,Ming | sprig | fresh | berries,,,Ming|berries,sprig,,fresh,,and|for garnish
+0.25 ounce fresh orange juice,B-QUANTITY B-UNIT B-D/F B-NAME B-STATE,B-QUANTITY B-UNIT B-D/F B-NAME B-STATE,0.25 | ounce | fresh | orange | juice,0.25,ounce,orange,juice,,fresh,,
+"1.5 ounces aged Demerara rum , preferably El Dorado 5-Year",B-QUANTITY B-UNIT O B-NAME I-NAME O O B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME O O B-NAME I-NAME I-NAME,1.5 | ounces | aged Demerara rum | El Dorado 5-Year,1.5,ounces,aged Demerara rum|El Dorado 5-Year,,,,,", preferably"
+1 barspoon Elderflower cordial,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1 | barspoon | Elderflower cordial,1,barspoon,Elderflower cordial,,,,,
+3 oz Light Cream,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,3 | oz | Light Cream,3,oz,Light Cream,,,,,
+1 oz Cold Brew Concentrate,B-QUANTITY B-UNIT B-TEMPERATURE B-NAME I-NAME,B-QUANTITY B-UNIT B-TEMPERATURE B-NAME B-STATE,1 | oz | Cold | Brew | Concentrate,1,oz,Brew,Concentrate,,,Cold,
+0.25 oz medium-aged rum,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.25 | oz | medium-aged rum,0.25,oz,medium-aged rum,,,,,
+0.5 fl fluid ounce Peach schnapps liqueur,B-QUANTITY B-UNIT I-UNIT I-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT I-UNIT B-NAME I-NAME I-NAME,0.5 | fl fluid ounce | Peach schnapps liqueur,0.5,fl fluid ounce,Peach schnapps liqueur,,,,,
+20 ml Irish Cream,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,20 | ml | Irish Cream,20,ml,Irish Cream,,,,,
+40 ml Johnnie Walker Aged 18 Years,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME,40 | ml | Johnnie Walker Aged 18 Years,40,ml,Johnnie Walker Aged 18 Years,,,,,
+3 ml Dry Vermouth,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,3 | ml | Dry Vermouth,3,ml,Dry Vermouth,,,,,
+6 parts Rose wine,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,6 | parts | Rose wine,6,parts,Rose wine,,,,,
+0.67 fluid ounce Overproof aged pot still rum LRB high-ester 4-6 years old RRB,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME O O O O O O,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME O O O O O O,0.67 | fluid ounce | Overproof aged pot still rum,0.67,fluid ounce,Overproof aged pot still rum,,,,,( high-ester 4-6 years old )
+24 ounces lemon-lime soda,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,24 | ounces | lemon-lime soda,24,ounces,lemon-lime soda,,,,,
+"0.5 ounce falernum , preferably John D. Taylors Velvet Falernum",B-QUANTITY B-UNIT B-NAME O O B-NAME I-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME O O B-NAME I-NAME I-NAME I-NAME I-NAME,0.5 | ounce | falernum | John D. Taylors Velvet Falernum,0.5,ounce,falernum|John D. Taylors Velvet Falernum,,,,,", preferably"
+ice cubes,B-NAME B-STATE,B-NAME B-STATE,ice | cubes,,,ice,cubes,,,,
+25 ml Jack Daniels,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,25 | ml | Jack Daniels,25,ml,Jack Daniels,,,,,
+6 Blackberries,B-QUANTITY B-NAME,B-QUANTITY B-NAME,6 | Blackberries,6,,Blackberries,,,,,
+2 oz Blended whiskey,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,2 | oz | Blended whiskey,2,oz,Blended whiskey,,,,,
+0.5 fluid ounce Mango flavoured vodka,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,0.5 | fluid ounce | Mango flavoured vodka,0.5,fluid ounce,Mango flavoured vodka,,,,,
+3 parts Cruzan Aged Dark Rum,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,3 | parts | Cruzan Aged Dark Rum,3,parts,Cruzan Aged Dark Rum,,,,,
+"3-4 ounces hot water , to taste",B-QUANTITY B-UNIT B-TEMPERATURE B-NAME O O O,B-QUANTITY B-UNIT B-TEMPERATURE B-NAME O O O,3-4 | ounces | hot | water,3-4,ounces,water,,,,hot,", to taste"
+2 fluid ounce Green melon liqueur,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,2 | fluid ounce | Green melon liqueur,2,fluid ounce,Green melon liqueur,,,,,
+2 tablespoons uncooked rice,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-STATE B-NAME,2 | tablespoons | uncooked | rice,2,tablespoons,rice,uncooked,,,,
+0.5 tsp Lemon Juice,B-QUANTITY B-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE,0.5 | tsp | Lemon | Juice,0.5,tsp,Lemon,Juice,,,,
+1 bar spoon Soy Sauce,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,1 | bar spoon | Soy Sauce,1,bar spoon,Soy Sauce,,,,,
+1 bottles cherry soda LRB 2 L RRB,B-QUANTITY B-UNIT B-NAME I-NAME O O O O,B-QUANTITY B-UNIT B-NAME I-NAME O B-QUANTITY O O,1 | bottles | cherry soda | 2,1|2,bottles,cherry soda,,,,,(|L )
+0.17 fluid ounce Italian red bitter liqueur LRB chilled RRB,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME O B-TEMPERATURE O,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME O B-TEMPERATURE O,0.17 | fluid ounce | Italian red bitter liqueur | chilled,0.17,fluid ounce,Italian red bitter liqueur,,,,chilled,(|)
+0.67 fluid ounce Clove & quince syrup LRB homemade RRB,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME O O O,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME O O O,0.67 | fluid ounce | Clove & quince syrup,0.67,fluid ounce,Clove & quince syrup,,,,,( homemade )
+1 dash Underberg/ Brasilberg,B-QUANTITY B-UNIT O B-NAME,B-QUANTITY B-UNIT O B-NAME,1 | dash | Brasilberg,1,dash,Brasilberg,,,,,Underberg/
+1 oz Bols Cucumber,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1 | oz | Bols Cucumber,1,oz,Bols Cucumber,,,,,
+1 pinch smoked paprika,B-QUANTITY B-UNIT O B-NAME,B-QUANTITY B-UNIT O B-NAME,1 | pinch | paprika,1,pinch,paprika,,,,,smoked
+0.5 part White Creme de cacao,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,0.5 | part | White Creme de cacao,0.5,part,White Creme de cacao,,,,,
+15 oz Coconut Cream,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,15 | oz | Coconut Cream,15,oz,Coconut Cream,,,,,
+1 part Cocoa Powder,B-QUANTITY B-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE,1 | part | Cocoa | Powder,1,part,Cocoa,Powder,,,,
+1.67 fluid ounce Del Maguey Vida Clásico Mezcal,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME,1.67 | fluid ounce | Del Maguey Vida Clásico Mezcal,1.67,fluid ounce,Del Maguey Vida Clásico Mezcal,,,,,
+5 ounces Aperol,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,5 | ounces | Aperol,5,ounces,Aperol,,,,,
+1.5 ounces grapefruit juice,B-QUANTITY B-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE,1.5 | ounces | grapefruit | juice,1.5,ounces,grapefruit,juice,,,,
+Top Orange Juice,O B-NAME B-STATE,O B-NAME B-STATE,Orange | Juice,,,Orange,Juice,,,,Top
+2 ounces Moletto gin,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,2 | ounces | Moletto gin,2,ounces,Moletto gin,,,,,
+3-6 crushed Anise,B-QUANTITY B-STATE B-NAME,B-QUANTITY B-STATE B-NAME,3-6 | crushed | Anise,3-6,,Anise,crushed,,,,
+0.75 oz dry vermouth,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.75 | oz | dry vermouth,0.75,oz,dry vermouth,,,,,
+Cap'n crunch cereal,B-NAME I-NAME I-NAME,B-NAME I-NAME I-NAME,Cap'n crunch cereal,,,Cap'n crunch cereal,,,,,
+2 Blackberries,B-QUANTITY B-NAME,B-QUANTITY B-NAME,2 | Blackberries,2,,Blackberries,,,,,
+0.25 tsp. baking soda,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.25 | tsp. | baking soda,0.25,tsp.,baking soda,,,,,
+1 fluid ounce Giffard Sour Apple Liqueur,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME,1 | fluid ounce | Giffard Sour Apple Liqueur,1,fluid ounce,Giffard Sour Apple Liqueur,,,,,
+8 oz Champagne,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,8 | oz | Champagne,8,oz,Champagne,,,,,
+1 teaspoon cream of tartar,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,1 | teaspoon | cream of tartar,1,teaspoon,cream of tartar,,,,,
+2-3 oz chilled Champagne,B-QUANTITY B-UNIT B-TEMPERATURE B-NAME,B-QUANTITY B-UNIT B-TEMPERATURE B-NAME,2-3 | oz | chilled | Champagne,2-3,oz,Champagne,,,,chilled,
+3 fluid ounce Pilsner lager,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,3 | fluid ounce | Pilsner lager,3,fluid ounce,Pilsner lager,,,,,
+1 barspoon Fernet Branca,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1 | barspoon | Fernet Branca,1,barspoon,Fernet Branca,,,,,
+3 dash Fee Brothers Celery bitters,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,3 | dash | Fee Brothers Celery bitters,3,dash,Fee Brothers Celery bitters,,,,,
+1 Pint Whipping Cream,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1 | Pint | Whipping Cream,1,Pint,Whipping Cream,,,,,
+2 fluid ounce Aromatized wine LRB e.g. Lillet Blanc RRB,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME O O B-NAME I-NAME O,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME O O B-NAME I-NAME O,2 | fluid ounce | Aromatized wine | Lillet Blanc,2,fluid ounce,Aromatized wine|Lillet Blanc,,,,,( e.g.|)
+2 dashes Angostura bitters,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,2 | dashes | Angostura bitters,2,dashes,Angostura bitters,,,,,
+Grapefruit slices and additional mint for garnish,B-NAME B-STATE O O B-NAME O O,B-NAME B-STATE O O B-NAME O O,Grapefruit | slices | mint,,,Grapefruit|mint,slices,,,,and additional|for garnish
+1 ripe medium banana,B-QUANTITY B-STATE B-SIZE B-NAME,B-QUANTITY B-STATE B-SIZE B-NAME,1 | ripe | medium | banana,1,,banana,ripe,medium,,,
+1.5 oz Whipped Cream,B-QUANTITY B-UNIT B-STATE B-NAME,B-QUANTITY B-UNIT B-STATE B-NAME,1.5 | oz | Whipped | Cream,1.5,oz,Cream,Whipped,,,,
+"1 wedge lemon , for garnish",B-QUANTITY B-UNIT B-NAME O O O,B-QUANTITY B-UNIT B-NAME O O O,1 | wedge | lemon,1,wedge,lemon,,,,,", for garnish"
+Chopped hazelnuts 1 tbsp,B-STATE B-NAME B-QUANTITY B-UNIT,B-STATE B-NAME B-QUANTITY B-UNIT,Chopped | hazelnuts | 1 | tbsp,1,tbsp,hazelnuts,Chopped,,,,
+2 oz vodka,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,2 | oz | vodka,2,oz,vodka,,,,,
+25 ml Pineapple Juice,B-QUANTITY B-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE,25 | ml | Pineapple | Juice,25,ml,Pineapple,Juice,,,,
+Garnish with Rosemary,O O B-NAME,O O B-NAME,Rosemary,,,Rosemary,,,,,Garnish with
+2 tablespoonfuls rhubarb compote,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,2 | tablespoonfuls | rhubarb compote,2,tablespoonfuls,rhubarb compote,,,,,
+2 fluid ounce Cold black tea,B-QUANTITY B-UNIT I-UNIT B-TEMPERATURE B-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-TEMPERATURE B-NAME I-NAME,2 | fluid ounce | Cold | black tea,2,fluid ounce,black tea,,,,Cold,
+or Chocolate Syrup for garnish,O B-NAME I-NAME O O,O B-NAME I-NAME O O,Chocolate Syrup,,,Chocolate Syrup,,,,,or|for garnish
+125 ml Water,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,125 | ml | Water,125,ml,Water,,,,,
+1 barspoon rose- and apple-infused Pineaus de Charentes LRB see Editor's Note RRB,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME I-NAME O O O O O,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME I-NAME O O O O O,1 | barspoon | rose- and apple-infused Pineaus de Charentes,1,barspoon,rose- and apple-infused Pineaus de Charentes,,,,,( see Editor's Note )
+Lime juice 0.75 oz,B-NAME B-STATE B-QUANTITY B-UNIT,B-NAME B-STATE B-QUANTITY B-UNIT,Lime | juice | 0.75 | oz,0.75,oz,Lime,juice,,,,
+splash White Cranberry Juice,O B-NAME I-NAME B-STATE,O B-NAME I-NAME B-STATE,White Cranberry | Juice,,,White Cranberry,Juice,,,,splash
+1 parts White Chocolate & Raspberry Liqueur,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME,1 | parts | White Chocolate & Raspberry Liqueur,1,parts,White Chocolate & Raspberry Liqueur,,,,,
+1 ounce mezcal LRB optional RRB,B-QUANTITY B-UNIT B-NAME O O O,B-QUANTITY B-UNIT B-NAME O O O,1 | ounce | mezcal,1,ounce,mezcal,,,,,( optional )
+3 parts Aged rhum agricole or Aged cachaca,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME O B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME O B-NAME I-NAME,3 | parts | Aged rhum agricole | Aged cachaca,3,parts,Aged rhum agricole|Aged cachaca,,,,,or
+0.25 oz spiced cinnamon syrup,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,0.25 | oz | spiced cinnamon syrup,0.25,oz,spiced cinnamon syrup,,,,,
+2 fluid ounce Birch spirit/birch eau-de-vie,B-QUANTITY B-UNIT I-UNIT B-NAME O B-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME O B-NAME,2 | fluid ounce | Birch | eau-de-vie,2,fluid ounce,Birch|eau-de-vie,,,,,spirit/birch
+0.5 ounce vanilla simple syrup,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,0.5 | ounce | vanilla simple syrup,0.5,ounce,vanilla simple syrup,,,,,
+1 ml Lime Wedge LRB Garnish RRB,B-QUANTITY B-UNIT B-NAME B-STATE O O O,B-QUANTITY B-UNIT B-NAME B-STATE O O O,1 | ml | Lime | Wedge,1,ml,Lime,Wedge,,,,( Garnish )
+Dash of Bitters,B-UNIT O B-NAME,B-UNIT O B-NAME,Dash | Bitters,,Dash,Bitters,,,,,of
+1 part Milk,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,1 | part | Milk,1,part,Milk,,,,,
+fresh Mint Leaves,B-D/F B-NAME I-NAME,B-D/F B-NAME I-NAME,fresh | Mint Leaves,,,Mint Leaves,,,fresh,,
+6 slices jalapeno pepper LRB adjust amount to taste RRB,B-QUANTITY B-UNIT B-NAME I-NAME O O O O O O,B-QUANTITY B-UNIT B-NAME I-NAME O O O O O O,6 | slices | jalapeno pepper,6,slices,jalapeno pepper,,,,,( adjust amount to taste )
+2 fluid ounce Everleaf Mountain Non-Alcoholic Aperitif,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME,2 | fluid ounce | Everleaf Mountain Non-Alcoholic Aperitif,2,fluid ounce,Everleaf Mountain Non-Alcoholic Aperitif,,,,,
+0.33 shot Kahlua,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,0.33 | shot | Kahlua,0.33,shot,Kahlua,,,,,
+0.5 part Limoncello,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,0.5 | part | Limoncello,0.5,part,Limoncello,,,,,
+0.33 cup lime juice,B-QUANTITY B-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE,0.33 | cup | lime | juice,0.33,cup,lime,juice,,,,
+1 ounce apple juice,B-QUANTITY B-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE,1 | ounce | apple | juice,1,ounce,apple,juice,,,,
+0.5 teaspoon Worcestershire sauce,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.5 | teaspoon | Worcestershire sauce,0.5,teaspoon,Worcestershire sauce,,,,,
+0.5 oz Lime Juice,B-QUANTITY B-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE,0.5 | oz | Lime | Juice,0.5,oz,Lime,Juice,,,,
+2 spoons Caster Sugar,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-STATE B-NAME,2 | spoons | Caster | Sugar,2,spoons,Sugar,Caster,,,,
+0.25 fluid ounce Chili pepper LRB spicy RRB syrup,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME O O O B-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME O O O B-NAME,0.25 | fluid ounce | Chili pepper | syrup,0.25,fluid ounce,Chili pepper|syrup,,,,,( spicy )
+3 parts Soursop nectar or Pineapple,B-QUANTITY B-UNIT B-NAME I-NAME O B-NAME,B-QUANTITY B-UNIT B-NAME I-NAME O B-NAME,3 | parts | Soursop nectar | Pineapple,3,parts,Soursop nectar|Pineapple,,,,,or
+1 ounce lemon cordial,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1 | ounce | lemon cordial,1,ounce,lemon cordial,,,,,
+0.5 oz Energy Soda,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.5 | oz | Energy Soda,0.5,oz,Energy Soda,,,,,
+0.5 oz Blueberry Schnapps,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.5 | oz | Blueberry Schnapps,0.5,oz,Blueberry Schnapps,,,,,
+2 fluid ounces citron vodka,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,2 | fluid ounces | citron vodka,2,fluid ounces,citron vodka,,,,,
+6 tablespoons prepared horseradish,B-QUANTITY B-UNIT O B-NAME,B-QUANTITY B-UNIT O B-NAME,6 | tablespoons | horseradish,6,tablespoons,horseradish,,,,,prepared
+3 fluid ounces ginger ale,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,3 | fluid ounces | ginger ale,3,fluid ounces,ginger ale,,,,,
+0.5 shot Creme De Banane,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,0.5 | shot | Creme De Banane,0.5,shot,Creme De Banane,,,,,
+1 fluid ounce Whipping cream,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,1 | fluid ounce | Whipping cream,1,fluid ounce,Whipping cream,,,,,
+1 part Iced Tea,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1 | part | Iced Tea,1,part,Iced Tea,,,,,
+0.5 oz rhum agricole,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.5 | oz | rhum agricole,0.5,oz,rhum agricole,,,,,
+60 ml coconut cream,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,60 | ml | coconut cream,60,ml,coconut cream,,,,,
+Coffee,B-NAME,B-NAME,Coffee,,,Coffee,,,,,
+2 oz of Tonic water,B-QUANTITY B-UNIT O B-NAME I-NAME,B-QUANTITY B-UNIT O B-NAME I-NAME,2 | oz | Tonic water,2,oz,Tonic water,,,,,of
+1.5 oz cold-brew concentrate,B-QUANTITY B-UNIT O B-NAME,B-QUANTITY B-UNIT O B-NAME,1.5 | oz | concentrate,1.5,oz,concentrate,,,,,cold-brew
+0.25 fluid ounce Apple Schnapps liqueur,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,0.25 | fluid ounce | Apple Schnapps liqueur,0.25,fluid ounce,Apple Schnapps liqueur,,,,,
+0.25 cupful Pallini Limoncello liqueur,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,0.25 | cupful | Pallini Limoncello liqueur,0.25,cupful,Pallini Limoncello liqueur,,,,,
+0.5 ounce Cointreau LRB or Triple Sec RRB,B-QUANTITY B-UNIT B-NAME O O B-NAME I-NAME O,B-QUANTITY B-UNIT B-NAME O O B-NAME I-NAME O,0.5 | ounce | Cointreau | Triple Sec,0.5,ounce,Cointreau|Triple Sec,,,,,( or|)
+top with Coffee,O O B-NAME,O O B-NAME,Coffee,,,Coffee,,,,,top with
+12.5 ml Cream,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,12.5 | ml | Cream,12.5,ml,Cream,,,,,
+2 tsp Triple Sec,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,2 | tsp | Triple Sec,2,tsp,Triple Sec,,,,,
+2 tsp Creme De Cacao,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,2 | tsp | Creme De Cacao,2,tsp,Creme De Cacao,,,,,
+2 teaspoons milk,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,2 | teaspoons | milk,2,teaspoons,milk,,,,,
+10 ml Sugar Cane Liqueur,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,10 | ml | Sugar Cane Liqueur,10,ml,Sugar Cane Liqueur,,,,,
+0.66 oz Lemon Juice,B-QUANTITY B-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE,0.66 | oz | Lemon | Juice,0.66,oz,Lemon,Juice,,,,
+1 bottle WKD Original Blue,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,1 | bottle | WKD Original Blue,1,bottle,WKD Original Blue,,,,,
+Raspberries,B-NAME,B-NAME,Raspberries,,,Raspberries,,,,,
+20 ml Orange Marmalade,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,20 | ml | Orange Marmalade,20,ml,Orange Marmalade,,,,,
+1.25 fluid ounce Calvados / apple brandy / straight applejack,B-QUANTITY B-UNIT I-UNIT B-NAME O B-NAME I-NAME O B-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME O B-NAME I-NAME O B-NAME I-NAME,1.25 | fluid ounce | Calvados | apple brandy | straight applejack,1.25,fluid ounce,Calvados|apple brandy|straight applejack,,,,,/|/
+1 dash Tiki bitters or Aromatic bitters or Lemon bitters or Orange bitters or Creole bitters,B-QUANTITY B-UNIT B-NAME I-NAME O B-NAME I-NAME O B-NAME I-NAME O B-NAME I-NAME O B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME O B-NAME I-NAME O B-NAME I-NAME O B-NAME I-NAME O B-NAME I-NAME,1 | dash | Tiki bitters | Aromatic bitters | Lemon bitters | Orange bitters | Creole bitters,1,dash,Tiki bitters|Aromatic bitters|Lemon bitters|Orange bitters|Creole bitters,,,,,or|or|or|or
+2 ounces Plantation 3 Stars rum,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,2 | ounces | Plantation 3 Stars rum,2,ounces,Plantation 3 Stars rum,,,,,
+2.75 oz Gin,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,2.75 | oz | Gin,2.75,oz,Gin,,,,,
+0.75 oz Banana Liqueur,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.75 | oz | Banana Liqueur,0.75,oz,Banana Liqueur,,,,,
+1 oz Gold Tequila,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1 | oz | Gold Tequila,1,oz,Gold Tequila,,,,,
+2 drop Bob's Abbotts bitters,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,2 | drop | Bob's Abbotts bitters,2,drop,Bob's Abbotts bitters,,,,,
+1 Wedge Lemon,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,1 | Wedge | Lemon,1,Wedge,Lemon,,,,,
+1.75 cups Hot Water,B-QUANTITY B-UNIT B-TEMPERATURE B-NAME,B-QUANTITY B-UNIT B-TEMPERATURE B-NAME,1.75 | cups | Hot | Water,1.75,cups,Water,,,,Hot,
+1 ounce Cointreau or triple sec,B-QUANTITY B-UNIT B-NAME O B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME O B-NAME I-NAME,1 | ounce | Cointreau | triple sec,1,ounce,Cointreau|triple sec,,,,,or
+Garnish : Lime Wedges,O O B-NAME B-STATE,O O B-NAME B-STATE,Lime | Wedges,,,Lime,Wedges,,,,Garnish :
+"0.25 ounce freshly squeezed lime juice , to taste",B-QUANTITY B-UNIT B-D/F B-STATE B-NAME B-STATE O O O,B-QUANTITY B-UNIT B-D/F B-STATE B-NAME B-STATE O O O,0.25 | ounce | freshly | squeezed | lime | juice,0.25,ounce,lime,squeezed|juice,,freshly,,", to taste"
+1 oz spicy syrup,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1 | oz | spicy syrup,1,oz,spicy syrup,,,,,
+2 parts Soda Water,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,2 | parts | Soda Water,2,parts,Soda Water,,,,,
+50 ml Gordon's Cucumber Gin,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,50 | ml | Gordon's Cucumber Gin,50,ml,Gordon's Cucumber Gin,,,,,
+Jamaican rum 2 oz,B-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME B-QUANTITY B-UNIT,Jamaican rum | 2 | oz,2,oz,Jamaican rum,,,,,
+0.75 part Cognac or Brandy,B-QUANTITY B-UNIT B-NAME O B-NAME,B-QUANTITY B-UNIT B-NAME O B-NAME,0.75 | part | Cognac | Brandy,0.75,part,Cognac|Brandy,,,,,or
+2 oz Armagnac,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,2 | oz | Armagnac,2,oz,Armagnac,,,,,
+2 oz American single-malt whiskey,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,2 | oz | American single-malt whiskey,2,oz,American single-malt whiskey,,,,,
+"2 ounces soda water , to top",B-QUANTITY B-UNIT B-NAME I-NAME O O O,B-QUANTITY B-UNIT B-NAME I-NAME O O O,2 | ounces | soda water,2,ounces,soda water,,,,,", to top"
+3 oz Blueberry Wine,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,3 | oz | Blueberry Wine,3,oz,Blueberry Wine,,,,,
+0.67 ounce pastis,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,0.67 | ounce | pastis,0.67,ounce,pastis,,,,,
+37.5 ml Benedictine,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,37.5 | ml | Benedictine,37.5,ml,Benedictine,,,,,
+0.33 cup cold water,B-QUANTITY B-UNIT B-TEMPERATURE B-NAME,B-QUANTITY B-UNIT B-TEMPERATURE B-NAME,0.33 | cup | cold | water,0.33,cup,water,,,,cold,
+70 ml Grapefruit juice,B-QUANTITY B-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE,70 | ml | Grapefruit | juice,70,ml,Grapefruit,juice,,,,
+3 Dash Triple Sec,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,3 | Dash | Triple Sec,3,Dash,Triple Sec,,,,,
+1 slice of lemon,B-QUANTITY B-UNIT O B-NAME,B-QUANTITY B-UNIT O B-NAME,1 | slice | lemon,1,slice,lemon,,,,,of
+0.5 Peach,B-QUANTITY B-NAME,B-QUANTITY B-NAME,0.5 | Peach,0.5,,Peach,,,,,
+1 tsp tsp Double Cream,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,1 | tsp tsp | Double Cream,1,tsp tsp,Double Cream,,,,,
+1 cl Ardbeg 10 y.o.,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME B-QUANTITY O,1 | cl | Ardbeg | 10,1|10,cl,Ardbeg,,,,,y.o.
+4 tablespoons pumpkin pie spice,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,4 | tablespoons | pumpkin pie spice,4,tablespoons,pumpkin pie spice,,,,,
+Top with Ginger Beer,O O B-NAME I-NAME,O O B-NAME I-NAME,Ginger Beer,,,Ginger Beer,,,,,Top with
+25 ml Cola,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,25 | ml | Cola,25,ml,Cola,,,,,
+2 ounces Taylor Fladgate Chip dry white port,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME I-NAME,2 | ounces | Taylor Fladgate Chip dry white port,2,ounces,Taylor Fladgate Chip dry white port,,,,,
+0.25 oz Creme de Menthe Liqueur,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,0.25 | oz | Creme de Menthe Liqueur,0.25,oz,Creme de Menthe Liqueur,,,,,
+1 jigger pumpkin flavored liqueur,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,1 | jigger | pumpkin flavored liqueur,1,jigger,pumpkin flavored liqueur,,,,,
+"0.5 fluid ounce Sugar syrup 'simple' LRB 1 sugar to 1 water , 48°Brix RRB",B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME O O O O O O O O O O,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME O O O O O O O O O O,0.5 | fluid ounce | Sugar syrup,0.5,fluid ounce,Sugar syrup,,,,,"'simple' ( 1 sugar to 1 water , 48°Brix )"
+For serving : Ice LRB try clear ice RRB and mint leaves,O O O B-NAME O O O O O O B-NAME I-NAME,O O O B-NAME O O O O O O B-NAME I-NAME,Ice | mint leaves,,,Ice|mint leaves,,,,,For serving :|( try clear ice ) and
+1 Stuffed olive to garnish,B-QUANTITY B-STATE B-NAME O O,B-QUANTITY B-NAME B-NAME O O,1 | Stuffed | olive,1,,Stuffed|olive,,,,,to garnish
+130 ml Ginger Beer,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,130 | ml | Ginger Beer,130,ml,Ginger Beer,,,,,
+2-3 oz Bourbon Whiskey Jim Beam Black Label preferred,O B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME I-NAME O,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME I-NAME O,2-3 | oz | Bourbon Whiskey Jim Beam Black Label,2-3,oz,Bourbon Whiskey Jim Beam Black Label,,,,,preferred
+2 oz Sweet and sour,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,2 | oz | Sweet and sour,2,oz,Sweet and sour,,,,,
+Kahlua 0.75 oz,B-NAME B-QUANTITY B-UNIT,B-NAME B-QUANTITY B-UNIT,Kahlua | 0.75 | oz,0.75,oz,Kahlua,,,,,
+0.42 fluid ounce Del Maguey Vida Clásico Mezcal,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME,0.42 | fluid ounce | Del Maguey Vida Clásico Mezcal,0.42,fluid ounce,Del Maguey Vida Clásico Mezcal,,,,,
+1.5 oz Bols Lychee,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1.5 | oz | Bols Lychee,1.5,oz,Bols Lychee,,,,,
+5 oz Raspberry Soda,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,5 | oz | Raspberry Soda,5,oz,Raspberry Soda,,,,,
+Tequila 2 oz,B-NAME B-QUANTITY B-UNIT,B-NAME B-QUANTITY B-UNIT,Tequila | 2 | oz,2,oz,Tequila,,,,,
+Milk 1 splash,B-NAME B-QUANTITY B-UNIT,B-NAME B-QUANTITY B-UNIT,Milk | 1 | splash,1,splash,Milk,,,,,
+1 can Coca-Cola,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,1 | can | Coca-Cola,1,can,Coca-Cola,,,,,
+Lime wheels for garnish,B-NAME B-STATE O O,B-NAME B-STATE O O,Lime | wheels,,,Lime,wheels,,,,for garnish
+1-2 oz Pepper Soda,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1-2 | oz | Pepper Soda,1-2,oz,Pepper Soda,,,,,
+2 sprigs fresh mint,B-QUANTITY B-UNIT B-D/F B-NAME,B-QUANTITY B-UNIT B-D/F B-NAME,2 | sprigs | fresh | mint,2,sprigs,mint,,,fresh,,
+0.25 ounce Apple Brandy,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.25 | ounce | Apple Brandy,0.25,ounce,Apple Brandy,,,,,
+6 oz lavender syrup,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,6 | oz | lavender syrup,6,oz,lavender syrup,,,,,
+0.33 oz of Lime Juice,B-QUANTITY B-UNIT O B-NAME B-STATE,B-QUANTITY B-UNIT O B-NAME B-STATE,0.33 | oz | Lime | Juice,0.33,oz,Lime,Juice,,,,of
+"1 can frozen Margarita mix concentrate , thawed",B-QUANTITY B-UNIT B-STATE B-NAME I-NAME I-NAME O B-STATE,B-QUANTITY B-UNIT B-STATE B-NAME I-NAME I-NAME O B-STATE,1 | can | frozen | Margarita mix concentrate | thawed,1,can,Margarita mix concentrate,frozen|thawed,,,,","
+10 fresh Basil leaves,B-QUANTITY B-D/F B-NAME I-NAME,B-QUANTITY B-D/F B-NAME I-NAME,10 | fresh | Basil leaves,10,,Basil leaves,,,fresh,,
+2 fluid ounce Thomas Henry Ginger Beer,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME,2 | fluid ounce | Thomas Henry Ginger Beer,2,fluid ounce,Thomas Henry Ginger Beer,,,,,
+Unflavored gelatin 1 tbsp,B-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME B-QUANTITY B-UNIT,Unflavored gelatin | 1 | tbsp,1,tbsp,Unflavored gelatin,,,,,
+1 ounce black peppergrapefruit shrub,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,1 | ounce | black peppergrapefruit shrub,1,ounce,black peppergrapefruit shrub,,,,,
+4 parts chilled Sparkling white wine or Sparkling rose wine,B-QUANTITY B-UNIT B-TEMPERATURE B-NAME I-NAME I-NAME O B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-TEMPERATURE B-NAME I-NAME I-NAME O B-NAME I-NAME I-NAME,4 | parts | chilled | Sparkling white wine | Sparkling rose wine,4,parts,Sparkling white wine|Sparkling rose wine,,,,chilled,or
+Ginger Ale to fill,B-NAME I-NAME O O,B-NAME I-NAME O O,Ginger Ale,,,Ginger Ale,,,,,to fill
+Garnish with salt and a Lime Wheel,O O B-NAME O B-QUANTITY B-NAME B-STATE,O O B-NAME O O B-NAME B-STATE,salt | Lime | Wheel,,,salt|Lime,Wheel,,,,Garnish with|and a
+Dash Lemon Juice,B-UNIT B-NAME B-STATE,B-UNIT B-NAME B-STATE,Dash | Lemon | Juice,,Dash,Lemon,Juice,,,,
+20 ml White Grapefruit Juice,B-QUANTITY B-UNIT B-NAME I-NAME B-STATE,B-QUANTITY B-UNIT B-NAME I-NAME B-STATE,20 | ml | White Grapefruit | Juice,20,ml,White Grapefruit,Juice,,,,
+1 oz peach puree,B-QUANTITY B-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE,1 | oz | peach | puree,1,oz,peach,puree,,,,
+2 fluid ounce Hayman's London Dry Gin LRB from freezer RRB,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME O O O O,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME O O O O,2 | fluid ounce | Hayman's London Dry Gin,2,fluid ounce,Hayman's London Dry Gin,,,,,( from freezer )
+3 fluid ounce Thomas Henry Tonic Water LRB chilled RRB,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME O B-TEMPERATURE O,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME O B-TEMPERATURE O,3 | fluid ounce | Thomas Henry Tonic Water | chilled,3,fluid ounce,Thomas Henry Tonic Water,,,,chilled,(|)
+1 part Heavy whipping cream,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,1 | part | Heavy whipping cream,1,part,Heavy whipping cream,,,,,
+3 strips pickled ginger,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-STATE B-NAME,3 | strips | pickled | ginger,3,strips,ginger,pickled,,,,
+0.5 oz fresh egg white,B-QUANTITY B-UNIT B-D/F B-NAME I-NAME,B-QUANTITY B-UNIT B-D/F B-NAME I-NAME,0.5 | oz | fresh | egg white,0.5,oz,egg white,,,fresh,,
+2 Dashes of Bitters,B-QUANTITY B-UNIT O B-NAME,B-QUANTITY B-UNIT O B-NAME,2 | Dashes | Bitters,2,Dashes,Bitters,,,,,of
+Cointreau 0.25 oz,B-NAME B-QUANTITY B-UNIT,B-NAME B-QUANTITY B-UNIT,Cointreau | 0.25 | oz,0.25,oz,Cointreau,,,,,
+1.5 fluid ounce Tuaca liqueur,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,1.5 | fluid ounce | Tuaca liqueur,1.5,fluid ounce,Tuaca liqueur,,,,,
+25 ml Egg White,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,25 | ml | Egg White,25,ml,Egg White,,,,,
+125 ml Water,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,125 | ml | Water,125,ml,Water,,,,,
+2 fluid ounces white rum,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,2 | fluid ounces | white rum,2,fluid ounces,white rum,,,,,
+Pina colada mix 1 oz,B-NAME I-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME I-NAME B-QUANTITY B-UNIT,Pina colada mix | 1 | oz,1,oz,Pina colada mix,,,,,
+2 Egg,B-QUANTITY B-NAME,B-QUANTITY B-NAME,2 | Egg,2,,Egg,,,,,
+Splenda zero stevia liquid sweetener 0.25 oz,B-NAME I-NAME I-NAME I-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME I-NAME I-NAME I-NAME B-QUANTITY B-UNIT,Splenda zero stevia liquid sweetener | 0.25 | oz,0.25,oz,Splenda zero stevia liquid sweetener,,,,,
+0.5 Cup Brown Sugar,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.5 | Cup | Brown Sugar,0.5,Cup,Brown Sugar,,,,,
+1 lime wedge LRB plus additional for garnish RRB,B-QUANTITY B-NAME B-UNIT O O O O O O,B-QUANTITY B-NAME B-UNIT O O O O O O,1 | lime | wedge,1,wedge,lime,,,,,( plus additional for garnish )
+2 cups white Sugar,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,2 | cups | white Sugar,2,cups,white Sugar,,,,,
+0.5 part Lychee liqueur or Lychee syrup,B-QUANTITY B-UNIT B-NAME I-NAME O B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME O B-NAME I-NAME,0.5 | part | Lychee liqueur | Lychee syrup,0.5,part,Lychee liqueur|Lychee syrup,,,,,or
+0.75 oz agave nectar,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.75 | oz | agave nectar,0.75,oz,agave nectar,,,,,
+"For the garnish : orange or blood orange slice , lime slice , or whole cranberries",O O O O B-NAME O B-NAME I-NAME B-STATE O B-NAME B-STATE O O B-STATE B-NAME,O O O O B-NAME O B-NAME I-NAME B-STATE O B-NAME B-STATE O O B-STATE B-NAME,orange | blood orange | slice | lime | slice | whole | cranberries,,,orange|blood orange|lime|cranberries,slice|slice|whole,,,,"For the garnish :|or|,|, or"
+50 ml filtered water,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,50 | ml | filtered water,50,ml,filtered water,,,,,
+0.75 ounce American rye whiskey,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,0.75 | ounce | American rye whiskey,0.75,ounce,American rye whiskey,,,,,
+1.25 oz Orange Liqueur,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1.25 | oz | Orange Liqueur,1.25,oz,Orange Liqueur,,,,,
+simple syrup,B-NAME I-NAME,B-NAME I-NAME,simple syrup,,,simple syrup,,,,,
+4-5 oz Pepper Soda,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,4-5 | oz | Pepper Soda,4-5,oz,Pepper Soda,,,,,
+0.5 oz Light Cream,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.5 | oz | Light Cream,0.5,oz,Light Cream,,,,,
+"sparkling rose sake , to top",B-NAME I-NAME I-NAME O O O,B-NAME I-NAME I-NAME O O O,sparkling rose sake,,,sparkling rose sake,,,,,", to top"
+1 Splash Coconut Cream,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1 | Splash | Coconut Cream,1,Splash,Coconut Cream,,,,,
+Garnish Lemon Peel,O B-NAME I-NAME,O B-NAME I-NAME,Lemon Peel,,,Lemon Peel,,,,,Garnish
+Blue Curacao Liqueur,B-NAME I-NAME I-NAME,B-NAME I-NAME I-NAME,Blue Curacao Liqueur,,,Blue Curacao Liqueur,,,,,
+50 ml Apple juice,B-QUANTITY B-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE,50 | ml | Apple | juice,50,ml,Apple,juice,,,,
+0.5 can Lemonade,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,0.5 | can | Lemonade,0.5,can,Lemonade,,,,,
+1.75 fluid ounce Blended Scotch whisky,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,1.75 | fluid ounce | Blended Scotch whisky,1.75,fluid ounce,Blended Scotch whisky,,,,,
+"1.5 ounces sweet vermouth , preferably Martini & Rossi",B-QUANTITY B-UNIT B-NAME I-NAME O O B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME O O B-NAME I-NAME I-NAME,1.5 | ounces | sweet vermouth | Martini & Rossi,1.5,ounces,sweet vermouth|Martini & Rossi,,,,,", preferably"
+10.5 parts Aged rum or Dark rum or Demerara rum or Spiced rum,B-QUANTITY B-UNIT B-NAME I-NAME O B-NAME I-NAME O B-NAME I-NAME O B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME O B-NAME I-NAME O B-NAME I-NAME O B-NAME I-NAME,10.5 | parts | Aged rum | Dark rum | Demerara rum | Spiced rum,10.5,parts,Aged rum|Dark rum|Demerara rum|Spiced rum,,,,,or|or|or
+0.25 fluid ounce Chocolate Spirit,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,0.25 | fluid ounce | Chocolate Spirit,0.25,fluid ounce,Chocolate Spirit,,,,,
+2 dl cold water,B-QUANTITY B-UNIT B-TEMPERATURE B-NAME,B-QUANTITY B-UNIT B-TEMPERATURE B-NAME,2 | dl | cold | water,2,dl,water,,,,cold,
+2.25 cups water,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,2.25 | cups | water,2.25,cups,water,,,,,
+3.5 fluid ounce Boiling water,B-QUANTITY B-UNIT I-UNIT B-TEMPERATURE B-NAME,B-QUANTITY B-UNIT I-UNIT B-TEMPERATURE B-NAME,3.5 | fluid ounce | Boiling | water,3.5,fluid ounce,water,,,,Boiling,
+0.5 fluid ounce Lemon juice LRB freshly squeezed RRB,B-QUANTITY B-UNIT I-UNIT B-NAME B-STATE O B-D/F B-STATE O,B-QUANTITY B-UNIT I-UNIT B-NAME B-STATE O B-D/F B-STATE O,0.5 | fluid ounce | Lemon | juice | freshly | squeezed,0.5,fluid ounce,Lemon,juice|squeezed,,freshly,,(|)
+0.33 ounce orgeat,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,0.33 | ounce | orgeat,0.33,ounce,orgeat,,,,,
+0.75 fluid ounce Claret wine LRB Bordeaux red RRB,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME O B-NAME I-NAME O,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME O B-NAME I-NAME O,0.75 | fluid ounce | Claret wine | Bordeaux red,0.75,fluid ounce,Claret wine|Bordeaux red,,,,,(|)
+1 ounce Tia Maria LRB or other coffee liqueur like Kahlua or Sheridans RRB,B-QUANTITY B-UNIT B-NAME I-NAME O O O B-NAME I-NAME O B-NAME O B-NAME O,B-QUANTITY B-UNIT B-NAME I-NAME O O O O O O B-NAME O B-NAME O,1 | ounce | Tia Maria | Kahlua | Sheridans,1,ounce,Tia Maria|Kahlua|Sheridans,,,,,( or other coffee liqueur like|or|)
+0.75 oz Barsmith Old Fashioned Syrup,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,0.75 | oz | Barsmith Old Fashioned Syrup,0.75,oz,Barsmith Old Fashioned Syrup,,,,,
+0.33 fluid ounce Overproof aged pot still rum LRB high-ester 4-6 years old RRB,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME O O O O O O,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME O O O O O O,0.33 | fluid ounce | Overproof aged pot still rum,0.33,fluid ounce,Overproof aged pot still rum,,,,,( high-ester 4-6 years old )
+1.5 oz Peppermint Liqueur,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1.5 | oz | Peppermint Liqueur,1.5,oz,Peppermint Liqueur,,,,,
+1 part Suntory Whisky Toki,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,1 | part | Suntory Whisky Toki,1,part,Suntory Whisky Toki,,,,,
+14 Mint Leaves,B-QUANTITY B-NAME I-NAME,B-QUANTITY B-NAME I-NAME,14 | Mint Leaves,14,,Mint Leaves,,,,,
+0.25 oz red bitter aperitivo,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,0.25 | oz | red bitter aperitivo,0.25,oz,red bitter aperitivo,,,,,
+Mango rum 1.5 oz,B-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME B-QUANTITY B-UNIT,Mango rum | 1.5 | oz,1.5,oz,Mango rum,,,,,
+"1 bottle dry sparkling wine LRB 750 mL RRB , to top",B-QUANTITY B-UNIT B-NAME I-NAME I-NAME O O O O O O O,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME O O O O O O O,1 | bottle | dry sparkling wine,1,bottle,dry sparkling wine,,,,,"( 750 mL ) , to top"
+1.5 oz Black Sambuca,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1.5 | oz | Black Sambuca,1.5,oz,Black Sambuca,,,,,
+1 oz Suze,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,1 | oz | Suze,1,oz,Suze,,,,,
+Lemon twist or olives for garnish,B-NAME B-STATE O B-NAME O O,B-NAME B-STATE O B-NAME O O,Lemon | twist | olives,,,Lemon|olives,twist,,,,or|for garnish
+1 Lime Wedge LRB to garnish RRB,B-QUANTITY B-NAME B-UNIT O O O O,B-QUANTITY B-NAME B-UNIT O O O O,1 | Lime | Wedge,1,Wedge,Lime,,,,,( to garnish )
+4 fluid ounce Mediterranean tonic water,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,4 | fluid ounce | Mediterranean tonic water,4,fluid ounce,Mediterranean tonic water,,,,,
+0.75 fluid ounce Aperitivo Luxardo LRB Aperol-style liqueur RRB,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME O O O O,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME O B-NAME I-NAME O,0.75 | fluid ounce | Aperitivo Luxardo | Aperol-style liqueur,0.75,fluid ounce,Aperitivo Luxardo|Aperol-style liqueur,,,,,(|)
+12 dried Clove,B-QUANTITY B-D/F B-NAME,B-QUANTITY B-D/F B-NAME,12 | dried | Clove,12,,Clove,,,dried,,
+2 oz Guava Nectar,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,2 | oz | Guava Nectar,2,oz,Guava Nectar,,,,,
+0.5 fluid ounce Monin Almond LRB Orgeat RRB Syrup,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME O O O B-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME O O O B-NAME,0.5 | fluid ounce | Monin Almond | Syrup,0.5,fluid ounce,Monin Almond|Syrup,,,,,( Orgeat )
+0.33 fluid ounce Butterscotch liqueur,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,0.33 | fluid ounce | Butterscotch liqueur,0.33,fluid ounce,Butterscotch liqueur,,,,,
+50 ml Mango juice,B-QUANTITY B-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE,50 | ml | Mango | juice,50,ml,Mango,juice,,,,
+100 ml Cold-brewed Lapsang Souchong Tea,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT O B-NAME I-NAME I-NAME,100 | ml | Lapsang Souchong Tea,100,ml,Lapsang Souchong Tea,,,,,Cold-brewed
+1 fluid ounce Black raspberry liqueur LRB e.g. Chambord RRB,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME O O B-NAME O,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME O O B-NAME O,1 | fluid ounce | Black raspberry liqueur | Chambord,1,fluid ounce,Black raspberry liqueur|Chambord,,,,,( e.g.|)
+fill with Apple Juice,O O B-NAME B-STATE,O O B-NAME B-STATE,Apple | Juice,,,Apple,Juice,,,,fill with
+1 fluid ounce Lillet blanc,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,1 | fluid ounce | Lillet blanc,1,fluid ounce,Lillet blanc,,,,,
+10 ml Smirnoff No0.21 Vodka,B-QUANTITY B-UNIT B-NAME O B-NAME,B-QUANTITY B-UNIT B-NAME O B-NAME,10 | ml | Smirnoff | Vodka,10,ml,Smirnoff|Vodka,,,,,No0.21
+0.75 part Sweet Vermouth,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.75 | part | Sweet Vermouth,0.75,part,Sweet Vermouth,,,,,
+2 tsp Strawberry Syrup,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,2 | tsp | Strawberry Syrup,2,tsp,Strawberry Syrup,,,,,
+"1.5 ounces blanco tequila , preferably Cascahuin Tahona",B-QUANTITY B-UNIT B-NAME I-NAME O O B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME O O B-NAME I-NAME,1.5 | ounces | blanco tequila | Cascahuin Tahona,1.5,ounces,blanco tequila|Cascahuin Tahona,,,,,", preferably"
+Plum bitters 2 dashes,B-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME B-QUANTITY B-UNIT,Plum bitters | 2 | dashes,2,dashes,Plum bitters,,,,,
+1.5 ounces BACARDI Anejo Cuatro Rum,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,1.5 | ounces | BACARDI Anejo Cuatro Rum,1.5,ounces,BACARDI Anejo Cuatro Rum,,,,,
+2 dashes Bittermens Xocolatl Mole Bitters,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,2 | dashes | Bittermens Xocolatl Mole Bitters,2,dashes,Bittermens Xocolatl Mole Bitters,,,,,
+Garnish : Melon Balls,O O B-NAME I-NAME,O O B-NAME I-NAME,Melon Balls,,,Melon Balls,,,,,Garnish :
+6 tablespoons salted butter,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,6 | tablespoons | salted butter,6,tablespoons,salted butter,,,,,
+1 dash Mole bitters or Chocolate bitters or Cherry bitters,B-QUANTITY B-UNIT B-NAME I-NAME O B-NAME I-NAME O B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME O B-NAME I-NAME O B-NAME I-NAME,1 | dash | Mole bitters | Chocolate bitters | Cherry bitters,1,dash,Mole bitters|Chocolate bitters|Cherry bitters,,,,,or|or
+1 ounce Donas mix LRB see Editor's Note RRB,B-QUANTITY B-UNIT B-NAME I-NAME O O O O O,B-QUANTITY B-UNIT B-NAME I-NAME O O O O O,1 | ounce | Donas mix,1,ounce,Donas mix,,,,,( see Editor's Note )
+2-3 teaspoons granulated sugar,B-QUANTITY B-UNIT B-STATE B-NAME,B-QUANTITY B-UNIT B-STATE B-NAME,2-3 | teaspoons | granulated | sugar,2-3,teaspoons,sugar,granulated,,,,
+4 oz Pepper Soda,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,4 | oz | Pepper Soda,4,oz,Pepper Soda,,,,,
+1 ounce blackberry liqueur,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1 | ounce | blackberry liqueur,1,ounce,blackberry liqueur,,,,,
+1.75 ounces silver tequila,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1.75 | ounces | silver tequila,1.75,ounces,silver tequila,,,,,
+1 barspoon Frangelico,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,1 | barspoon | Frangelico,1,barspoon,Frangelico,,,,,
+2.5 fluid ounce Thomas Henry Ginger Beer,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME,2.5 | fluid ounce | Thomas Henry Ginger Beer,2.5,fluid ounce,Thomas Henry Ginger Beer,,,,,
+0.5 fluid ounce Chocolate Spirit,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,0.5 | fluid ounce | Chocolate Spirit,0.5,fluid ounce,Chocolate Spirit,,,,,
+1.5 cups strawberry liqueur,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1.5 | cups | strawberry liqueur,1.5,cups,strawberry liqueur,,,,,
+3 dash Bob's Abbotts bitters,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,3 | dash | Bob's Abbotts bitters,3,dash,Bob's Abbotts bitters,,,,,
+0.33 fluid ounce Green Chartreuse LRB or alternative herbal liqueur RRB,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME O O O B-NAME I-NAME O,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME O O O B-NAME I-NAME O,0.33 | fluid ounce | Green Chartreuse | herbal liqueur,0.33,fluid ounce,Green Chartreuse|herbal liqueur,,,,,( or alternative|)
+Splash of Ginger Beer,O O B-NAME I-NAME,O O B-NAME I-NAME,Ginger Beer,,,Ginger Beer,,,,,Splash of
+"2 ounces amaretto liqueur , preferably Adriatico Amaretto",B-QUANTITY B-UNIT B-NAME I-NAME O O B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME O O B-NAME I-NAME,2 | ounces | amaretto liqueur | Adriatico Amaretto,2,ounces,amaretto liqueur|Adriatico Amaretto,,,,,", preferably"
+1 tsp of fresh lemon juice,B-QUANTITY B-UNIT O B-D/F B-NAME B-STATE,B-QUANTITY B-UNIT O B-D/F B-NAME B-STATE,1 | tsp | fresh | lemon | juice,1,tsp,lemon,juice,,fresh,,of
+1 ounce Dionystic Chios Piquette of Syrah 2020 LRB a light red may be substituted RRB,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME I-NAME O O O O O O O O,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME I-NAME O O B-NAME O O O O O,1 | ounce | Dionystic Chios Piquette of Syrah 2020 | light,1,ounce,Dionystic Chios Piquette of Syrah 2020|light,,,,,( a|red may be substituted )
+2 parts Genever,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,2 | parts | Genever,2,parts,Genever,,,,,
+Water 4 parts,B-NAME B-QUANTITY B-UNIT,B-NAME B-QUANTITY B-UNIT,Water | 4 | parts,4,parts,Water,,,,,
+2 parts Vodka or Pepper vodka,B-QUANTITY B-UNIT B-NAME O B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME O B-NAME I-NAME,2 | parts | Vodka | Pepper vodka,2,parts,Vodka|Pepper vodka,,,,,or
+1 Whipped Cream LRB Garnish RRB,B-QUANTITY B-STATE B-NAME O O O,B-QUANTITY B-STATE B-NAME O O O,1 | Whipped | Cream,1,,Cream,Whipped,,,,( Garnish )
+1 teaspoon Greek-style vanilla yogurt,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,1 | teaspoon | Greek-style vanilla yogurt,1,teaspoon,Greek-style vanilla yogurt,,,,,
+1 fluid ounce lime juice,B-QUANTITY B-UNIT I-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT I-UNIT B-NAME B-STATE,1 | fluid ounce | lime | juice,1,fluid ounce,lime,juice,,,,
+4 parts Maker's Mark Bourbon,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,4 | parts | Maker's Mark Bourbon,4,parts,Maker's Mark Bourbon,,,,,
+2 fluid ounce Lemon juice LRB freshly squeezed RRB,B-QUANTITY B-UNIT I-UNIT B-NAME B-STATE O B-D/F B-STATE O,B-QUANTITY B-UNIT I-UNIT B-NAME B-STATE O B-D/F B-STATE O,2 | fluid ounce | Lemon | juice | freshly | squeezed,2,fluid ounce,Lemon,juice|squeezed,,freshly,,(|)
+0.5 tsp tamarind chutney,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.5 | tsp | tamarind chutney,0.5,tsp,tamarind chutney,,,,,
+3 cl Kina L'Avion D'Or,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,3 | cl | Kina L'Avion D'Or,3,cl,Kina L'Avion D'Or,,,,,
+Watermelon pucker shot 0.5 oz,B-NAME I-NAME O B-QUANTITY B-UNIT,B-NAME I-NAME I-NAME B-QUANTITY B-UNIT,Watermelon pucker shot | 0.5 | oz,0.5,oz,Watermelon pucker shot,,,,,
+3 grams Methocel F50,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,3 | grams | Methocel F50,3,grams,Methocel F50,,,,,
+Espresso 1 oz,B-NAME B-QUANTITY B-UNIT,B-NAME B-QUANTITY B-UNIT,Espresso | 1 | oz,1,oz,Espresso,,,,,
+0.75 oz Fresh lime juice,B-QUANTITY B-UNIT B-D/F B-NAME B-STATE,B-QUANTITY B-UNIT B-D/F B-NAME B-STATE,0.75 | oz | Fresh | lime | juice,0.75,oz,lime,juice,,Fresh,,
+Seagrams escapes jamaican me happy 0.33 cup,B-NAME I-NAME I-NAME I-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME I-NAME I-NAME O B-QUANTITY B-UNIT,Seagrams escapes jamaican me | 0.33 | cup,0.33,cup,Seagrams escapes jamaican me,,,,,happy
+0.5 teaspoon whole cloves,B-QUANTITY B-UNIT B-STATE B-NAME,B-QUANTITY B-UNIT B-STATE B-NAME,0.5 | teaspoon | whole | cloves,0.5,teaspoon,cloves,whole,,,,
+2 fluid ounces sweet vermouth,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,2 | fluid ounces | sweet vermouth,2,fluid ounces,sweet vermouth,,,,,
+"250 ml Orange , carrot and lemon juice in equal parts",B-QUANTITY B-UNIT B-NAME O B-NAME O B-NAME B-STATE O O O,B-QUANTITY B-UNIT B-NAME O B-NAME O B-NAME B-STATE O O O,250 | ml | Orange | carrot | lemon | juice,250,ml,Orange|carrot|lemon,juice,,,,",|and|in equal parts"
+0.5 teaspoon allspice dram,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.5 | teaspoon | allspice dram,0.5,teaspoon,allspice dram,,,,,
+0.04 fluid ounce Monin Grenadine Syrup,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,0.04 | fluid ounce | Monin Grenadine Syrup,0.04,fluid ounce,Monin Grenadine Syrup,,,,,
+Guiness 2 oz,B-NAME B-QUANTITY B-UNIT,B-NAME B-QUANTITY B-UNIT,Guiness | 2 | oz,2,oz,Guiness,,,,,
+1 Fennel Sprig LRB Garnish RRB,B-QUANTITY B-NAME B-STATE O O O,B-QUANTITY B-NAME B-UNIT O O O,1 | Fennel | Sprig,1,Sprig,Fennel,,,,,( Garnish )
+1.5 oz rhum agricole blanc,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,1.5 | oz | rhum agricole blanc,1.5,oz,rhum agricole blanc,,,,,
+1 Lemon zest twist,B-QUANTITY B-NAME I-NAME B-UNIT,B-QUANTITY B-NAME I-NAME B-UNIT,1 | Lemon zest | twist,1,twist,Lemon zest,,,,,
+12.5 ml Vanilla Syrup,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,12.5 | ml | Vanilla Syrup,12.5,ml,Vanilla Syrup,,,,,
+0.5 oz Gomme Syrup,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.5 | oz | Gomme Syrup,0.5,oz,Gomme Syrup,,,,,
+12.5 ml Orgeat,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,12.5 | ml | Orgeat,12.5,ml,Orgeat,,,,,
+3 Dash Benedictine Herbal Liqueur,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,3 | Dash | Benedictine Herbal Liqueur,3,Dash,Benedictine Herbal Liqueur,,,,,
+0.5 Cup Water,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,0.5 | Cup | Water,0.5,Cup,Water,,,,,
+Hennessy 1 oz,B-NAME B-QUANTITY B-UNIT,B-NAME B-QUANTITY B-UNIT,Hennessy | 1 | oz,1,oz,Hennessy,,,,,
+3 dash of grenadine syrup,B-QUANTITY B-UNIT O B-NAME I-NAME,B-QUANTITY B-UNIT O B-NAME I-NAME,3 | dash | grenadine syrup,3,dash,grenadine syrup,,,,,of
+5 drop Sesame oil,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,5 | drop | Sesame oil,5,drop,Sesame oil,,,,,
+1 fluid ounce pineapple juice,B-QUANTITY B-UNIT I-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT I-UNIT B-NAME B-STATE,1 | fluid ounce | pineapple | juice,1,fluid ounce,pineapple,juice,,,,
+0.5 fluid ounce tequila,B-QUANTITY B-UNIT I-UNIT B-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME,0.5 | fluid ounce | tequila,0.5,fluid ounce,tequila,,,,,
+50 ml Lillet Blanc,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,50 | ml | Lillet Blanc,50,ml,Lillet Blanc,,,,,
+Tequila 1 splash,B-NAME B-QUANTITY B-UNIT,B-NAME B-QUANTITY B-UNIT,Tequila | 1 | splash,1,splash,Tequila,,,,,
+2 oz Pina Colada Mix,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,2 | oz | Pina Colada Mix,2,oz,Pina Colada Mix,,,,,
+Gelatin 8 packs,B-NAME B-QUANTITY B-UNIT,B-NAME B-QUANTITY B-UNIT,Gelatin | 8 | packs,8,packs,Gelatin,,,,,
+0.33 fluid ounce Chilled water LRB optional RRB,B-QUANTITY B-UNIT I-UNIT O B-NAME O O O,B-QUANTITY B-UNIT I-UNIT B-TEMPERATURE B-NAME O O O,0.33 | fluid ounce | Chilled | water,0.33,fluid ounce,water,,,,Chilled,( optional )
+1 oz apple pie Moonshine,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,1 | oz | apple pie Moonshine,1,oz,apple pie Moonshine,,,,,
+0.5 part Apple liqueur,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.5 | part | Apple liqueur,0.5,part,Apple liqueur,,,,,
+1 oz Vanilla Schnapps,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1 | oz | Vanilla Schnapps,1,oz,Vanilla Schnapps,,,,,
+50 ml Buchanan's Master Blended Scotch Whisky,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME,50 | ml | Buchanan's Master Blended Scotch Whisky,50,ml,Buchanan's Master Blended Scotch Whisky,,,,,
+1 rosemary sprig,B-QUANTITY B-NAME B-UNIT,B-QUANTITY B-NAME B-UNIT,1 | rosemary | sprig,1,sprig,rosemary,,,,,
+0.42 Strucchi Dry Vermouth,B-QUANTITY B-NAME I-NAME I-NAME,B-QUANTITY B-NAME I-NAME I-NAME,0.42 | Strucchi Dry Vermouth,0.42,,Strucchi Dry Vermouth,,,,,
+45 ml Zacapa Grand Solera Reserva,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,45 | ml | Zacapa Grand Solera Reserva,45,ml,Zacapa Grand Solera Reserva,,,,,
+1.33 cups amaretto liqueur,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1.33 | cups | amaretto liqueur,1.33,cups,amaretto liqueur,,,,,
+4-5 oz Tonic Water,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,4-5 | oz | Tonic Water,4-5,oz,Tonic Water,,,,,
+0.75 oz Coffee Liqueur,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.75 | oz | Coffee Liqueur,0.75,oz,Coffee Liqueur,,,,,
+1.17 fluid ounce New make spirit,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,1.17 | fluid ounce | New make spirit,1.17,fluid ounce,New make spirit,,,,,
+White hot chocolate 1 pack,B-NAME I-NAME I-NAME B-QUANTITY B-UNIT,B-NAME B-TEMPERATURE I-NAME B-QUANTITY B-UNIT,White | hot chocolate | 1 | pack,1,pack,White|chocolate,,,,hot,
+"2 tablespoons orange zest , from 2 medium oranges",B-QUANTITY B-UNIT B-NAME I-NAME O O B-QUANTITY B-SIZE B-NAME,B-QUANTITY B-UNIT B-NAME I-NAME O O B-QUANTITY B-SIZE B-NAME,2 | tablespoons | orange zest | 2 | medium | oranges,2|2,tablespoons,orange zest|oranges,,medium,,,", from"
+Fresh Sprig Cilantro,B-D/F B-STATE B-NAME,B-D/F B-STATE B-NAME,Fresh | Sprig | Cilantro,,,Cilantro,Sprig,,Fresh,,
+Olive,B-NAME,B-NAME,Olive,,,Olive,,,,,
+1 Part Coffee,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,1 | Part | Coffee,1,Part,Coffee,,,,,
+6 leafs of balsam herb,B-QUANTITY B-UNIT O B-NAME I-NAME,B-QUANTITY B-UNIT O B-NAME I-NAME,6 | leafs | balsam herb,6,leafs,balsam herb,,,,,of
+50 ml Smirnoff Cherry,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,50 | ml | Smirnoff Cherry,50,ml,Smirnoff Cherry,,,,,
+0.33 ounce CBD-ginger syrup,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.33 | ounce | CBD-ginger syrup,0.33,ounce,CBD-ginger syrup,,,,,
+1 Jigger Almond Liqueur,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1 | Jigger | Almond Liqueur,1,Jigger,Almond Liqueur,,,,,
+12 oz Stout Beer,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,12 | oz | Stout Beer,12,oz,Stout Beer,,,,,
+1 oz Scotch,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,1 | oz | Scotch,1,oz,Scotch,,,,,
+0.5 cups Orange Juice,B-QUANTITY B-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE,0.5 | cups | Orange | Juice,0.5,cups,Orange,Juice,,,,
+1.5 tsp Iced Tea,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1.5 | tsp | Iced Tea,1.5,tsp,Iced Tea,,,,,
+2 whole coffee beans,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,2 | whole | coffee beans,2,whole,coffee beans,,,,,
+"0.25 ounce honey syrup , LRB 1 : 1 , honey : water RRB",B-QUANTITY B-UNIT B-NAME I-NAME O O O O O O B-NAME O O O,B-QUANTITY B-UNIT B-NAME I-NAME O O O O O O B-NAME O O O,0.25 | ounce | honey syrup | honey,0.25,ounce,honey syrup|honey,,,,,", ( 1 : 1 ,|: water )"
+1 Dash Saline 10%,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME B-QUANTITY,1 | Dash | Saline | 10%,1|10%,Dash,Saline,,,,,
+1 ounce creme de cacao liqueur,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,1 | ounce | creme de cacao liqueur,1,ounce,creme de cacao liqueur,,,,,
+1.5 oz Whiskey,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,1.5 | oz | Whiskey,1.5,oz,Whiskey,,,,,
+0.25 part Shrubb or Orange curacao,B-QUANTITY B-UNIT B-NAME O B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME O B-NAME I-NAME,0.25 | part | Shrubb | Orange curacao,0.25,part,Shrubb|Orange curacao,,,,,or
+"3 oz prosecco , or other sparkling wine",B-QUANTITY B-UNIT B-NAME O O O B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME O O O B-NAME I-NAME,3 | oz | prosecco | sparkling wine,3,oz,prosecco|sparkling wine,,,,,", or other"
+1 oz Water,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,1 | oz | Water,1,oz,Water,,,,,
+1 shot freshly squeezed lemon juice,B-QUANTITY B-UNIT B-D/F B-STATE B-NAME B-STATE,B-QUANTITY B-UNIT B-D/F B-STATE B-NAME B-STATE,1 | shot | freshly | squeezed | lemon | juice,1,shot,lemon,squeezed|juice,,freshly,,
+9 oz London Dry gin,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,9 | oz | London Dry gin,9,oz,London Dry gin,,,,,
+"1 gram of coriander , cardamom , nutmeg tincture",B-QUANTITY B-UNIT O B-NAME O B-NAME O B-NAME I-NAME,B-QUANTITY B-UNIT O B-NAME O B-NAME O B-NAME I-NAME,1 | gram | coriander | cardamom | nutmeg tincture,1,gram,coriander|cardamom|nutmeg tincture,,,,,"of|,|,"
+20 ml Sweet Vermouth,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,20 | ml | Sweet Vermouth,20,ml,Sweet Vermouth,,,,,
+1.5 ounces Suntory Roku Gin,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,1.5 | ounces | Suntory Roku Gin,1.5,ounces,Suntory Roku Gin,,,,,
+Sweet & sour 0.25 oz,B-NAME I-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME I-NAME B-QUANTITY B-UNIT,Sweet & sour | 0.25 | oz,0.25,oz,Sweet & sour,,,,,
+1 fluid ounce Single pot still Irish whiskey,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME,1 | fluid ounce | Single pot still Irish whiskey,1,fluid ounce,Single pot still Irish whiskey,,,,,
+4.5 parts Honey Syrup,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,4.5 | parts | Honey Syrup,4.5,parts,Honey Syrup,,,,,
+2 parts Bourbon or Blended whiskey or Irish whiskey or Japanese whisky or Rye whiskey or Scotch,B-QUANTITY B-UNIT B-NAME O B-NAME I-NAME O B-NAME I-NAME O B-NAME I-NAME O B-NAME I-NAME O B-NAME,B-QUANTITY B-UNIT B-NAME O B-NAME I-NAME O B-NAME I-NAME O B-NAME I-NAME O B-NAME I-NAME O B-NAME,2 | parts | Bourbon | Blended whiskey | Irish whiskey | Japanese whisky | Rye whiskey | Scotch,2,parts,Bourbon|Blended whiskey|Irish whiskey|Japanese whisky|Rye whiskey|Scotch,,,,,or|or|or|or|or
+3 oz sparkling rose wine,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,3 | oz | sparkling rose wine,3,oz,sparkling rose wine,,,,,
+"0.5 ounce dark rum , to float LRB optional RRB",B-QUANTITY B-UNIT B-NAME I-NAME O O O O O O,B-QUANTITY B-UNIT B-NAME I-NAME O O O O O O,0.5 | ounce | dark rum,0.5,ounce,dark rum,,,,,", to float ( optional )"
+Splash Grenadine,O B-NAME,O B-NAME,Grenadine,,,Grenadine,,,,,Splash
+1 ounce Branca Menta,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1 | ounce | Branca Menta,1,ounce,Branca Menta,,,,,
+0.5 oz Strawberry Vodka,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.5 | oz | Strawberry Vodka,0.5,oz,Strawberry Vodka,,,,,
+1 small drop turmeric oil LRB diluted down to 1 part turmeric oil : 1 part water RRB,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME O O O O B-QUANTITY O B-NAME I-NAME O B-QUANTITY O O O,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME O O O O O O B-NAME I-NAME O O O O O,1 | small drop | turmeric oil | turmeric oil,1,small drop,turmeric oil|turmeric oil,,,,,( diluted down to 1 part|: 1 part water )
+0.75 part Dry sherry or Sweet sherry,B-QUANTITY B-UNIT B-NAME I-NAME O B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME O B-NAME I-NAME,0.75 | part | Dry sherry | Sweet sherry,0.75,part,Dry sherry|Sweet sherry,,,,,or
+Sparkling White Wine,B-NAME I-NAME I-NAME,B-NAME I-NAME I-NAME,Sparkling White Wine,,,Sparkling White Wine,,,,,
+1 Chocolate Sprinkles LRB Garnish RRB,B-QUANTITY B-NAME I-NAME O O O,B-QUANTITY B-NAME I-NAME O O O,1 | Chocolate Sprinkles,1,,Chocolate Sprinkles,,,,,( Garnish )
+Everclear 1 part,B-NAME B-QUANTITY B-UNIT,B-NAME B-QUANTITY B-UNIT,Everclear | 1 | part,1,part,Everclear,,,,,
+2 oz Don Diego Santa Blanco Tequila,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME,2 | oz | Don Diego Santa Blanco Tequila,2,oz,Don Diego Santa Blanco Tequila,,,,,
+2 teaspoons Orange Marmalade,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,2 | teaspoons | Orange Marmalade,2,teaspoons,Orange Marmalade,,,,,
+1 part Demerara rum or Dark rum,B-QUANTITY B-UNIT B-NAME I-NAME O B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME O B-NAME I-NAME,1 | part | Demerara rum | Dark rum,1,part,Demerara rum|Dark rum,,,,,or
+10 ml Runny honey,B-QUANTITY B-UNIT B-STATE B-NAME,B-QUANTITY B-UNIT B-STATE B-NAME,10 | ml | Runny | honey,10,ml,honey,Runny,,,,
+Sweet & sour mix 32 oz,B-NAME I-NAME I-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME I-NAME I-NAME B-QUANTITY B-UNIT,Sweet & sour mix | 32 | oz,32,oz,Sweet & sour mix,,,,,
+20 ml 100 Proof Vodka,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,20 | ml | 100 Proof Vodka,20,ml,100 Proof Vodka,,,,,
+1 ounce cold-brew coffee liqueur LRB such as Mr Black RRB,B-QUANTITY B-UNIT O B-NAME I-NAME O O O B-NAME I-NAME O,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME O O O B-NAME I-NAME O,1 | ounce | cold-brew coffee liqueur | Mr Black,1,ounce,cold-brew coffee liqueur|Mr Black,,,,,( such as|)
+Grapefruit juice 1 oz,B-NAME B-STATE B-QUANTITY B-UNIT,B-NAME B-STATE B-QUANTITY B-UNIT,Grapefruit | juice | 1 | oz,1,oz,Grapefruit,juice,,,,
+Aged dark rum 1.5 oz,B-NAME I-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME I-NAME B-QUANTITY B-UNIT,Aged dark rum | 1.5 | oz,1.5,oz,Aged dark rum,,,,,
+2 L Surge,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,2 | L | Surge,2,L,Surge,,,,,
+0.5 Part Orange Juice,B-QUANTITY B-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE,0.5 | Part | Orange | Juice,0.5,Part,Orange,Juice,,,,
+"Superfine sugar rim , optional",B-STATE B-NAME O O O,B-STATE B-NAME O O O,Superfine | sugar,,,sugar,Superfine,,,,"rim , optional"
+0.25 fluid ounce Lustau San Emilio Pedro Ximénez Sherry,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME I-NAME,0.25 | fluid ounce | Lustau San Emilio Pedro Ximénez Sherry,0.25,fluid ounce,Lustau San Emilio Pedro Ximénez Sherry,,,,,
+70 ml Red grape juice,B-QUANTITY B-UNIT B-NAME I-NAME B-STATE,B-QUANTITY B-UNIT B-NAME I-NAME B-STATE,70 | ml | Red grape | juice,70,ml,Red grape,juice,,,,
+0.75 oz Lemon Juice,B-QUANTITY B-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE,0.75 | oz | Lemon | Juice,0.75,oz,Lemon,Juice,,,,
+1 splash Sour mix,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1 | splash | Sour mix,1,splash,Sour mix,,,,,
+1.67 fluid ounce Pallini Limoncello liqueur,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,1.67 | fluid ounce | Pallini Limoncello liqueur,1.67,fluid ounce,Pallini Limoncello liqueur,,,,,
+"1.25 ounce gin , preferably Tanqueray",B-QUANTITY B-UNIT B-NAME O O B-NAME,B-QUANTITY B-UNIT B-NAME O O B-NAME,1.25 | ounce | gin | Tanqueray,1.25,ounce,gin|Tanqueray,,,,,", preferably"
+20.5 cups crushed ice,B-QUANTITY B-UNIT B-STATE B-NAME,B-QUANTITY B-UNIT B-STATE B-NAME,20.5 | cups | crushed | ice,20.5,cups,ice,crushed,,,,
+large bottle Ginger ale,B-SIZE O B-NAME I-NAME,B-UNIT B-UNIT B-NAME I-NAME,large | bottle | Ginger ale,,large|bottle,Ginger ale,,,,,
+2 jiggers amaretto liqueur,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,2 | jiggers | amaretto liqueur,2,jiggers,amaretto liqueur,,,,,
+1 cinnamon stick to garnish LRB optional RRB,B-QUANTITY B-NAME B-STATE O O O O O,B-QUANTITY B-NAME B-STATE O O O O O,1 | cinnamon | stick,1,,cinnamon,stick,,,,to garnish ( optional )
+3 oz aged Jamaican rum,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,3 | oz | aged Jamaican rum,3,oz,aged Jamaican rum,,,,,
+Lemon juice 0.5 cup,B-NAME B-STATE B-QUANTITY B-UNIT,B-NAME B-STATE B-QUANTITY B-UNIT,Lemon | juice | 0.5 | cup,0.5,cup,Lemon,juice,,,,
+Plus 1 tablespoon irish whiskey 0.5 cup,O B-QUANTITY B-UNIT B-NAME I-NAME B-QUANTITY B-UNIT,O B-QUANTITY B-UNIT B-NAME I-NAME B-QUANTITY B-UNIT,1 | tablespoon | irish whiskey | 0.5 | cup,1|0.5,tablespoon|cup,irish whiskey,,,,,Plus
+1 fluid ounce Shiraz red wine,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,1 | fluid ounce | Shiraz red wine,1,fluid ounce,Shiraz red wine,,,,,
+2 Dashes orange bitters,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,2 | Dashes | orange bitters,2,Dashes,orange bitters,,,,,
+0.5 oz Egg white,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.5 | oz | Egg white,0.5,oz,Egg white,,,,,
+Hershey kiss,B-NAME I-NAME,B-NAME I-NAME,Hershey kiss,,,Hershey kiss,,,,,
+0.17 fluid ounce Brancamenta,B-QUANTITY B-UNIT I-UNIT B-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME,0.17 | fluid ounce | Brancamenta,0.17,fluid ounce,Brancamenta,,,,,
+"Lemon wedge , for rimming",B-NAME B-STATE O O O,B-NAME B-STATE O O O,Lemon | wedge,,,Lemon,wedge,,,,", for rimming"
+Garnish : Luxardo cherry,O O B-NAME I-NAME,O O B-NAME I-NAME,Luxardo cherry,,,Luxardo cherry,,,,,Garnish :
+2 Half-and-half,B-QUANTITY B-NAME,B-QUANTITY B-NAME,2 | Half-and-half,2,,Half-and-half,,,,,
+dash of Soy Sauce,B-UNIT O B-NAME I-NAME,B-UNIT O B-NAME I-NAME,dash | Soy Sauce,,dash,Soy Sauce,,,,,of
+1 parts Aperix,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,1 | parts | Aperix,1,parts,Aperix,,,,,
+Agavero orange liqueur 2 bottles,B-NAME I-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME I-NAME B-QUANTITY B-UNIT,Agavero orange liqueur | 2 | bottles,2,bottles,Agavero orange liqueur,,,,,
+0.5 fluid ounce Ginger liqueur,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,0.5 | fluid ounce | Ginger liqueur,0.5,fluid ounce,Ginger liqueur,,,,,
+0.5 fluid ounce Jamaican-style aged blended rum with funk,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME O B-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME I-NAME,0.5 | fluid ounce | Jamaican-style aged blended rum with funk,0.5,fluid ounce,Jamaican-style aged blended rum with funk,,,,,
+1 teaspoon red currant preserves,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,1 | teaspoon | red currant preserves,1,teaspoon,red currant preserves,,,,,
+0.5 ounce St. George apple brandy,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,0.5 | ounce | St. George apple brandy,0.5,ounce,St. George apple brandy,,,,,
+Peach vodka 8 oz,B-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME B-QUANTITY B-UNIT,Peach vodka | 8 | oz,8,oz,Peach vodka,,,,,
+1.5 barspoon Raspberry jam,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1.5 | barspoon | Raspberry jam,1.5,barspoon,Raspberry jam,,,,,
+0.5 part Cognac or Brandy,B-QUANTITY B-UNIT B-NAME O B-NAME,B-QUANTITY B-UNIT B-NAME O B-NAME,0.5 | part | Cognac | Brandy,0.5,part,Cognac|Brandy,,,,,or
+1.25 fluid ounce Hayman's Old Tom Gin LRB from freezer RRB,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME O O O O,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME O O O O,1.25 | fluid ounce | Hayman's Old Tom Gin,1.25,fluid ounce,Hayman's Old Tom Gin,,,,,( from freezer )
+0.75 oz pink peppercorn syrup,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,0.75 | oz | pink peppercorn syrup,0.75,oz,pink peppercorn syrup,,,,,
+1.5 tsp. Elderflower & Pear Mix,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,1.5 | tsp. | Elderflower & Pear Mix,1.5,tsp.,Elderflower & Pear Mix,,,,,
+2 fluid ounce Nonino Il Moscato Grappa Monovitigno,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME,2 | fluid ounce | Nonino Il Moscato Grappa Monovitigno,2,fluid ounce,Nonino Il Moscato Grappa Monovitigno,,,,,
+1 tsp of honey,B-QUANTITY B-UNIT O B-NAME,B-QUANTITY B-UNIT O B-NAME,1 | tsp | honey,1,tsp,honey,,,,,of
+Plain gelatin 3 packs,B-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME B-QUANTITY B-UNIT,Plain gelatin | 3 | packs,3,packs,Plain gelatin,,,,,
+300 milliliters mint-infused vermouth,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,300 | milliliters | mint-infused vermouth,300,milliliters,mint-infused vermouth,,,,,
+Ganache :,B-NAME O,B-NAME O,Ganache,,,Ganache,,,,,:
+0.75 oz Grape Schnapps,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.75 | oz | Grape Schnapps,0.75,oz,Grape Schnapps,,,,,
+0.5 ounce creme de cacao liqueur,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,0.5 | ounce | creme de cacao liqueur,0.5,ounce,creme de cacao liqueur,,,,,
+1.5 ounces pink grapefruit juice,B-QUANTITY B-UNIT B-NAME I-NAME B-STATE,B-QUANTITY B-UNIT B-NAME I-NAME B-STATE,1.5 | ounces | pink grapefruit | juice,1.5,ounces,pink grapefruit,juice,,,,
+2 Dashes of orange bitters,B-QUANTITY B-UNIT O B-NAME I-NAME,B-QUANTITY B-UNIT O B-NAME I-NAME,2 | Dashes | orange bitters,2,Dashes,orange bitters,,,,,of
+2 cl of Bailey's Irish Cream,B-QUANTITY B-UNIT O B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT O B-NAME I-NAME I-NAME,2 | cl | Bailey's Irish Cream,2,cl,Bailey's Irish Cream,,,,,of
+2 cups chilled orange juice,B-QUANTITY B-UNIT B-TEMPERATURE B-NAME B-STATE,B-QUANTITY B-UNIT B-TEMPERATURE B-NAME B-STATE,2 | cups | chilled | orange | juice,2,cups,orange,juice,,,chilled,
+10 ml Orgeat Syrup,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,10 | ml | Orgeat Syrup,10,ml,Orgeat Syrup,,,,,
+Sprinkles,B-NAME,B-NAME,Sprinkles,,,Sprinkles,,,,,
+0.25 oz St. Elizabeth Allspice Dram,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,0.25 | oz | St. Elizabeth Allspice Dram,0.25,oz,St. Elizabeth Allspice Dram,,,,,
+"0.75 cup freshly squeezed lime juice , from 6 limes",B-QUANTITY B-UNIT B-D/F B-STATE B-NAME B-STATE O O B-QUANTITY B-NAME,B-QUANTITY B-UNIT B-D/F B-STATE B-NAME B-STATE O O B-QUANTITY B-NAME,0.75 | cup | freshly | squeezed | lime | juice | 6 | limes,0.75|6,cup,lime|limes,squeezed|juice,,freshly,,", from"
+0.17 fluid ounce Giffard Banane du Brésil liqueur,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME,0.17 | fluid ounce | Giffard Banane du Brésil liqueur,0.17,fluid ounce,Giffard Banane du Brésil liqueur,,,,,
+3 Fresh strawberries,B-QUANTITY B-D/F B-NAME,B-QUANTITY B-D/F B-NAME,3 | Fresh | strawberries,3,,strawberries,,,Fresh,,
+6 leaves of fresh mint,B-QUANTITY B-UNIT O B-D/F B-NAME,B-QUANTITY B-UNIT O B-D/F B-NAME,6 | leaves | fresh | mint,6,leaves,mint,,,fresh,,of
+45 ml Gordon's Sicilian Lemon Gin,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,45 | ml | Gordon's Sicilian Lemon Gin,45,ml,Gordon's Sicilian Lemon Gin,,,,,
+0.25 ounce grade B maple syrup,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,0.25 | ounce | grade B maple syrup,0.25,ounce,grade B maple syrup,,,,,
+3 dashes Lemon juice,B-QUANTITY B-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE,3 | dashes | Lemon | juice,3,dashes,Lemon,juice,,,,
+1.25 ounces lemon syrup,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1.25 | ounces | lemon syrup,1.25,ounces,lemon syrup,,,,,
+3 cl Dark Rum,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,3 | cl | Dark Rum,3,cl,Dark Rum,,,,,
+1 barspoon Water,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,1 | barspoon | Water,1,barspoon,Water,,,,,
+1 fluid ounce Spanish brandy,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,1 | fluid ounce | Spanish brandy,1,fluid ounce,Spanish brandy,,,,,
+1 oz Sugar Syrup or Agave Nectar,B-QUANTITY B-UNIT B-NAME I-NAME O B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME O B-NAME I-NAME,1 | oz | Sugar Syrup | Agave Nectar,1,oz,Sugar Syrup|Agave Nectar,,,,,or
+0.75 oz Brandy,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,0.75 | oz | Brandy,0.75,oz,Brandy,,,,,
+30 ml Tequila,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,30 | ml | Tequila,30,ml,Tequila,,,,,
+1 part Creme de cassis,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,1 | part | Creme de cassis,1,part,Creme de cassis,,,,,
+30.5 oz chilled Champagne or other sparkling wine,B-QUANTITY B-UNIT B-TEMPERATURE B-NAME O O B-NAME I-NAME,B-QUANTITY B-UNIT B-TEMPERATURE B-NAME O O B-NAME I-NAME,30.5 | oz | chilled | Champagne | sparkling wine,30.5,oz,Champagne|sparkling wine,,,,chilled,or other
+25 ml Jagermeister,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,25 | ml | Jagermeister,25,ml,Jagermeister,,,,,
+2.5 fluid ounce Hayman's London Dry Gin LRB from freezer RRB,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME O O O O,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME O O O O,2.5 | fluid ounce | Hayman's London Dry Gin,2.5,fluid ounce,Hayman's London Dry Gin,,,,,( from freezer )
+1 Lemon peel,B-QUANTITY B-NAME I-NAME,B-QUANTITY B-NAME I-NAME,1 | Lemon peel,1,,Lemon peel,,,,,
+3 fluid ounce Thomas Henry Bitter Lemon LRB chilled RRB,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME O B-TEMPERATURE O,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME O B-TEMPERATURE O,3 | fluid ounce | Thomas Henry Bitter Lemon | chilled,3,fluid ounce,Thomas Henry Bitter Lemon,,,,chilled,(|)
+"4 ounces soda , divided",B-QUANTITY B-UNIT B-NAME O O,B-QUANTITY B-UNIT B-NAME O O,4 | ounces | soda,4,ounces,soda,,,,,", divided"
+0.75 ounce silver tequila,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.75 | ounce | silver tequila,0.75,ounce,silver tequila,,,,,
+70 ml Still Lemonade,B-QUANTITY B-UNIT O B-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,70 | ml | Still Lemonade,70,ml,Still Lemonade,,,,,
+1 Cinnamon Stick LRB Garnish RRB,B-QUANTITY B-NAME B-STATE O O O,B-QUANTITY B-NAME B-STATE O O O,1 | Cinnamon | Stick,1,,Cinnamon,Stick,,,,( Garnish )
+0.75 ounce freshly squeezed pink grapefruit juice,B-QUANTITY B-UNIT B-D/F B-STATE B-NAME I-NAME B-STATE,B-QUANTITY B-UNIT B-D/F B-STATE B-NAME I-NAME B-STATE,0.75 | ounce | freshly | squeezed | pink grapefruit | juice,0.75,ounce,pink grapefruit,squeezed|juice,,freshly,,
+1 part Vermouth,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,1 | part | Vermouth,1,part,Vermouth,,,,,
+1.5 oz Bols Genever 21,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,1.5 | oz | Bols Genever 21,1.5,oz,Bols Genever 21,,,,,
+1 fluid ounce Amaro Sfumato Rabarbaro,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,1 | fluid ounce | Amaro Sfumato Rabarbaro,1,fluid ounce,Amaro Sfumato Rabarbaro,,,,,
+1.5 oz limeade cranberry reduction,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,1.5 | oz | limeade cranberry reduction,1.5,oz,limeade cranberry reduction,,,,,
+30 ml Hot Water,B-QUANTITY B-UNIT B-TEMPERATURE B-NAME,B-QUANTITY B-UNIT B-TEMPERATURE B-NAME,30 | ml | Hot | Water,30,ml,Water,,,,Hot,
+0.67 fluid ounce BarSol Mosto Verde Italia Pisco,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME,0.67 | fluid ounce | BarSol Mosto Verde Italia Pisco,0.67,fluid ounce,BarSol Mosto Verde Italia Pisco,,,,,
+"2 lemons , cut into wedges , for garnish",B-QUANTITY B-NAME O O O B-STATE O O O,B-QUANTITY B-NAME O O O B-STATE O O O,2 | lemons | wedges,2,,lemons,wedges,,,,", cut into|, for garnish"
+0.33 shot of Midori melon liqueur,B-QUANTITY B-UNIT O B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT O B-NAME I-NAME I-NAME,0.33 | shot | Midori melon liqueur,0.33,shot,Midori melon liqueur,,,,,of
+Amaretto 0.5 part,B-NAME B-QUANTITY B-UNIT,B-NAME B-QUANTITY B-UNIT,Amaretto | 0.5 | part,0.5,part,Amaretto,,,,,
+75 ml Margarita Mix,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,75 | ml | Margarita Mix,75,ml,Margarita Mix,,,,,
+8 oz Cranberry Juice,B-QUANTITY B-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE,8 | oz | Cranberry | Juice,8,oz,Cranberry,Juice,,,,
+0.25 teaspoon pumpkin pie spice LRB double for two servings when steaming RRB,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME O O O O O O O O,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME O O O O O O B-TEMPERATURE O,0.25 | teaspoon | pumpkin pie spice | steaming,0.25,teaspoon,pumpkin pie spice,,,,steaming,( double for two servings when|)
+3 tablespoons cocoa powder,B-QUANTITY B-UNIT B-NAME B-STATE,B-QUANTITY B-UNIT B-NAME B-STATE,3 | tablespoons | cocoa | powder,3,tablespoons,cocoa,powder,,,,
+37.5 ml Black Raspberry Liqueur,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,37.5 | ml | Black Raspberry Liqueur,37.5,ml,Black Raspberry Liqueur,,,,,
+Mango nectar 100 oz,B-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME B-QUANTITY B-UNIT,Mango nectar | 100 | oz,100,oz,Mango nectar,,,,,
+20 mint leaves,B-QUANTITY B-NAME I-NAME,B-QUANTITY B-NAME I-NAME,20 | mint leaves,20,,mint leaves,,,,,
+0.75 part Blanco tequila or Aged tequila,B-QUANTITY B-UNIT B-NAME I-NAME O B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME O B-NAME I-NAME,0.75 | part | Blanco tequila | Aged tequila,0.75,part,Blanco tequila|Aged tequila,,,,,or
+1 Lemon Zest Twist LRB Garnish RRB,B-QUANTITY B-NAME I-NAME B-UNIT O O O,B-QUANTITY B-NAME I-NAME B-UNIT O O O,1 | Lemon Zest | Twist,1,Twist,Lemon Zest,,,,,( Garnish )
+Pineapple Slices,B-NAME B-STATE,B-NAME B-STATE,Pineapple | Slices,,,Pineapple,Slices,,,,
+2 oz coffee,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,2 | oz | coffee,2,oz,coffee,,,,,
+1 oz Root Beer,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1 | oz | Root Beer,1,oz,Root Beer,,,,,
+0.5 cup Silver Tequila,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.5 | cup | Silver Tequila,0.5,cup,Silver Tequila,,,,,
+"1 cup Ice , Crushed",B-QUANTITY B-UNIT B-NAME O B-STATE,B-QUANTITY B-UNIT B-NAME O B-STATE,1 | cup | Ice | Crushed,1,cup,Ice,Crushed,,,,","
+0.5 ounce lactic acid simple syrup,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME,0.5 | ounce | lactic acid simple syrup,0.5,ounce,lactic acid simple syrup,,,,,
+25 ml Guava-Strawberry-Hibiscus Syrup see below,B-QUANTITY B-UNIT B-NAME I-NAME O O,B-QUANTITY B-UNIT B-NAME I-NAME O O,25 | ml | Guava-Strawberry-Hibiscus Syrup,25,ml,Guava-Strawberry-Hibiscus Syrup,,,,,see below
+Sparkling orange lemonade 8 oz,B-NAME I-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME I-NAME B-QUANTITY B-UNIT,Sparkling orange lemonade | 8 | oz,8,oz,Sparkling orange lemonade,,,,,
+0.5 oz dry Curacao,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.5 | oz | dry Curacao,0.5,oz,dry Curacao,,,,,
+"8 oz bittersweet chocolate , finely chopped",B-QUANTITY B-UNIT B-NAME I-NAME O B-STATE I-STATE,B-QUANTITY B-UNIT B-NAME I-NAME O B-STATE B-STATE,8 | oz | bittersweet chocolate | finely | chopped,8,oz,bittersweet chocolate,finely|chopped,,,,","
+0.75 oz jasmine syrup,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,0.75 | oz | jasmine syrup,0.75,oz,jasmine syrup,,,,,
+1.5 fluid ounces vanilla vodka,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,1.5 | fluid ounces | vanilla vodka,1.5,fluid ounces,vanilla vodka,,,,,
+1 dash of Walnut Bitters,B-QUANTITY B-UNIT O B-NAME I-NAME,B-QUANTITY B-UNIT O B-NAME I-NAME,1 | dash | Walnut Bitters,1,dash,Walnut Bitters,,,,,of
+"1 teaspoon simple syrup or maple syrup , optional",B-QUANTITY B-UNIT B-NAME I-NAME O B-NAME I-NAME O O,B-QUANTITY B-UNIT B-NAME I-NAME O B-NAME I-NAME O O,1 | teaspoon | simple syrup | maple syrup,1,teaspoon,simple syrup|maple syrup,,,,,"or|, optional"
+"32 ounces osmanthus oolong tea , hot-brewed",B-QUANTITY B-UNIT B-NAME I-NAME I-NAME O O,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME O O,32 | ounces | osmanthus oolong tea,32,ounces,osmanthus oolong tea,,,,,", hot-brewed"
+2 oz Irish Whiskey,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,2 | oz | Irish Whiskey,2,oz,Irish Whiskey,,,,,
+1 medium lime,B-QUANTITY B-SIZE B-NAME,B-QUANTITY B-SIZE B-NAME,1 | medium | lime,1,,lime,,medium,,,
+1 oz orgeat,B-QUANTITY B-UNIT B-NAME,B-QUANTITY B-UNIT B-NAME,1 | oz | orgeat,1,oz,orgeat,,,,,
+3.67 fluid ounce Mediterranean tonic water,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,3.67 | fluid ounce | Mediterranean tonic water,3.67,fluid ounce,Mediterranean tonic water,,,,,
+Wild turkey 1.5 oz,B-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME B-QUANTITY B-UNIT,Wild turkey | 1.5 | oz,1.5,oz,Wild turkey,,,,,
+A dash of absinthe,B-QUANTITY B-UNIT O B-NAME,B-QUANTITY B-UNIT O B-NAME,A | dash | absinthe,A,dash,absinthe,,,,,of
+1 quart oversteeped passion fruit green tea LRB instructions below RRB,B-QUANTITY B-NAME I-NAME I-NAME I-NAME I-NAME I-NAME O O O O,B-QUANTITY B-UNIT B-STATE B-NAME I-NAME I-NAME I-NAME O O O O,1 | quart | oversteeped | passion fruit green tea,1,quart,passion fruit green tea,oversteeped,,,,( instructions below )
+Half & half 2 parts,B-NAME I-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME I-NAME B-QUANTITY B-UNIT,Half & half | 2 | parts,2,parts,Half & half,,,,,
+1.5 oz of peach schnapps,B-QUANTITY B-UNIT O B-NAME I-NAME,B-QUANTITY B-UNIT O B-NAME I-NAME,1.5 | oz | peach schnapps,1.5,oz,peach schnapps,,,,,of
+Blue curacao 0.33 oz,B-NAME I-NAME B-QUANTITY B-UNIT,B-NAME I-NAME B-QUANTITY B-UNIT,Blue curacao | 0.33 | oz,0.33,oz,Blue curacao,,,,,
+0.75 fluid ounce Yellow bell pepper juice,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME B-STATE,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME B-STATE,0.75 | fluid ounce | Yellow bell pepper | juice,0.75,fluid ounce,Yellow bell pepper,juice,,,,
+1 Splash sour cherry liqueur,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,1 | Splash | sour cherry liqueur,1,Splash,sour cherry liqueur,,,,,
+1 ounce LRB or 1 cup RRB dark rum,B-QUANTITY B-UNIT O O B-QUANTITY B-UNIT O B-NAME I-NAME,B-QUANTITY B-UNIT O O B-QUANTITY B-UNIT O B-NAME I-NAME,1 | ounce | 1 | cup | dark rum,1|1,ounce|cup,dark rum,,,,,( or|)
+0.25 part White wine aperitif,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,0.25 | part | White wine aperitif,0.25,part,White wine aperitif,,,,,
+1 oz Cocchi Americano bianco,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME,1 | oz | Cocchi Americano bianco,1,oz,Cocchi Americano bianco,,,,,
+1 cup Lillet Blanc,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1 | cup | Lillet Blanc,1,cup,Lillet Blanc,,,,,
+0.5 part Coco Lopez Cream of Coconut,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME I-NAME I-NAME I-NAME,0.5 | part | Coco Lopez Cream of Coconut,0.5,part,Coco Lopez Cream of Coconut,,,,,
+10 ml Honey Syrup LRB Ratio 1 : 1 RRB,B-QUANTITY B-UNIT B-NAME I-NAME O O O O O O,B-QUANTITY B-UNIT B-NAME I-NAME O O O O O O,10 | ml | Honey Syrup,10,ml,Honey Syrup,,,,,( Ratio 1 : 1 )
+1 lb. Brown Sugar,B-QUANTITY B-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT B-NAME I-NAME,1 | lb. | Brown Sugar,1,lb.,Brown Sugar,,,,,
+"seltzer , to top",B-NAME O O O,B-NAME O O O,seltzer,,,seltzer,,,,,", to top"
+0.5 oz Vodka or Mezcal,B-QUANTITY B-UNIT B-NAME O B-NAME,B-QUANTITY B-UNIT B-NAME O B-NAME,0.5 | oz | Vodka | Mezcal,0.5,oz,Vodka|Mezcal,,,,,or
+0.37 cl each Golden and Velvel Falernum,B-QUANTITY B-UNIT O B-NAME O B-NAME I-NAME,B-QUANTITY B-UNIT O B-NAME O B-NAME I-NAME,0.37 | cl | Golden | Velvel Falernum,0.37,cl,Golden|Velvel Falernum,,,,,each|and
+"Mango slice , for optional garnish",B-NAME B-STATE O O O O,B-NAME B-STATE O O O O,Mango | slice,,,Mango,slice,,,,", for optional garnish"
+Dark chocolate chips melted 0.5 cup,B-NAME I-NAME I-NAME B-STATE B-QUANTITY B-UNIT,B-NAME I-NAME I-NAME I-NAME B-QUANTITY B-UNIT,Dark chocolate chips melted | 0.5 | cup,0.5,cup,Dark chocolate chips melted,,,,,
+1.5 fluid ounce Yoghurt liqueur,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME,1.5 | fluid ounce | Yoghurt liqueur,1.5,fluid ounce,Yoghurt liqueur,,,,,
+1 Cherry,B-QUANTITY B-NAME,B-QUANTITY B-NAME,1 | Cherry,1,,Cherry,,,,,
+0.67 fluid ounce Monin Vanilla Syrup,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,B-QUANTITY B-UNIT I-UNIT B-NAME I-NAME I-NAME,0.67 | fluid ounce | Monin Vanilla Syrup,0.67,fluid ounce,Monin Vanilla Syrup,,,,,
