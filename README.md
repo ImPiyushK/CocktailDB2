@@ -39,11 +39,6 @@ CocktailDB2 was created by merging the original CocktailDB with recipes scraped 
 
 CocktailDB2 adds **12 new metadata columns** over the original dataset, including `Image_Link`, `Preprocessing`, `How to make`, `Source_Rating`, `Alcohol_Content_Standard_Drink`, `Alcohol_Content_Per_Volume`, `Strength`, `Taste`, `Allergens`, `Hazardous Ingredients`, `Review`, and `History`.
 
-The master dataset is available in both CSV and Excel formats:
-
-- `Data/CocktailDB2_MasterSheet.csv`
-- `Data/CocktailDB2_MasterSheet.xlsx`
-
 ---
 
 ## Phrase Annotation and BIO Labelling
@@ -89,16 +84,6 @@ NER models were trained on the annotated CocktailDB2 phrase datasets. The table 
 
 Every model directory includes the training notebook, training history, prediction outputs, and a validation F1 curve.
 
-### Benchmark reproduction context
-
-In parallel with dataset construction, baseline NER approaches were reproduced on the original CocktailDB manually annotated split:
-
-| Model | Reported F1 (Goel et al., 2024) | Reproduced F1 |
-|---|---:|---:|
-| CRF (Stanford NER) | 95.52% | 95.51% |
-| BERT | 94.00% | 93.11% |
-
----
 
 ## End-to-End Workflow
 
@@ -125,61 +110,6 @@ Difford's Guide (diffordsguide.com)
 ```
 
 ---
-
-## Repository Structure
-
-```text
-CocktailDB2/
-├── Data/
-│   ├── CocktailDB2_MasterSheet.csv
-│   └── CocktailDB2_MasterSheet.xlsx
-├── Ingredients/
-│   ├── sampled_10k_ingredient_without_duplicates_annotation.xlsx
-│   └── NER/
-│       ├── anno.xlsx
-│       ├── Data/
-│       │   ├── annotation_labelled.{csv,xlsx}
-│       │   ├── BIO_annotated_data.{csv,xlsx}
-│       │   └── Split Data/
-│       │       ├── train_split.csv
-│       │       ├── validation_split.csv
-│       │       └── test_split.csv
-│       ├── Notebooks/
-│       │   ├── preprocessing_and_labelling.ipynb
-│       │   ├── BIO_convertor.ipynb
-│       │   ├── split_dataset.ipynb
-│       │   └── ingredient_bio_parser.ipynb
-│       └── NER_Models/
-│           ├── BERT/
-│           ├── DeBERTa/
-│           ├── DistilRoberta/
-│           ├── Flair/
-│           ├── Roberta/
-│           ├── spacy_transformer/
-│           └── Stanford_NER/
-└── Instructions/
-    ├── sampled_10k_instruction_without_duplicates.xlsx
-    └── NER/
-        ├── anno.xlsx
-        ├── Data/
-        │   ├── annotation_labelled_instruction.{csv,xlsx}
-        │   ├── BIO_annotated_instruction_data.csv
-        │   └── Split Data/
-        │       ├── train_split.csv
-        │       ├── validation_split.csv
-        │       └── test_split.csv
-        ├── Notebooks/
-        │   ├── preprocessing_and_labelling_instruction.ipynb
-        │   ├── BIO_convertor_instruction.ipynb
-        │   ├── split_dataset_instruction.ipynb
-        │   └── instruction_bio_parser.ipynb
-        └── NER_Models/
-            ├── BERT/
-            ├── DeBERTa/
-            ├── DistilRoberta/
-            ├── Flair/
-            └── Roberta/
-```
 
 ### Key notebooks
 
@@ -220,11 +150,4 @@ Indraprastha Institute of Information Technology, Delhi (IIIT Delhi)
 
 ## References
 
-1. Goel, V., Bagler, G., et al. (2024). *Deep Learning Based Named Entity Recognition Models for Recipes.* Proceedings of LREC-COLING 2024.
-2. Devlin, J., Chang, M. W., Lee, K., & Toutanova, K. (2019). *BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding.* NAACL-HLT 2019.
-3. Liu, Y., Ott, M., Goyal, N., et al. (2019). *RoBERTa: A Robustly Optimized BERT Pretraining Approach.* arXiv:1907.11692.
-4. He, P., Liu, X., Gao, J., & Chen, W. (2021). *DeBERTa: Decoding-enhanced BERT with Disentangled Attention.* ICLR 2021.
-5. Lafferty, J., McCallum, A., & Pereira, F. C. N. (2001). *Conditional Random Fields: Probabilistic Models for Segmenting and Labeling Sequence Data.* ICML 2001.
-6. Wolf, T., Debut, L., Sanh, V., et al. (2020). *Transformers: State-of-the-Art Natural Language Processing.* EMNLP 2020.
-7. Difford's Guide — https://www.diffordsguide.com/
-8. CocktailDB — https://cosylab.iiitd.edu.in/cocktaildb/
+Goel, V., Bagler, G., et al. (2024). *Deep Learning Based Named Entity Recognition Models for Recipes.* Proceedings of LREC-COLING 2024.
