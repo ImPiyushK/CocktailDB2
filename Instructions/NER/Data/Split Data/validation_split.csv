@@ -1,0 +1,1001 @@
+Cocktail_ID,Sentence,Labels
+102925,Serve steaming hot and enjoy your Chai Toddy!,B-ACTION B-TEMPERATURE I-TEMPERATURE O B-ACTION O O O
+101520,Strain the mixture into a champagne saucer filled with crushed ice,B-ACTION O O O O B-TOOL I-TOOL O O B-STATE B-INGREDIENT
+116556,"Fill four rocks glasses with fresh ice , and divide the contents of the pitcher between the glasses",B-ACTION O B-TOOL I-TOOL O O B-INGREDIENT O O B-ACTION O O O O B-TOOL O O B-TOOL
+100455,Gather the ingredients.Fill an old-fashioned glass with ice.Pour in vodka and coffee liqueur,B-ACTION O O O B-TOOL I-TOOL O O O B-INGREDIENT O B-INGREDIENT I-INGREDIENT
+100618,Empty the ice from the first glass,B-ACTION O B-INGREDIENT O O O B-TOOL
+106541,"Wait for the minimum of one month before opening , but as with all liqueurs , it will improve the longer it sits",B-ACTION O O O O O O O O O O O O O B-INGREDIENT O O O O O O O O
+102479,"Serve immediately and enjoy the bold , refreshing flavors of the British Snakebite!",B-ACTION O O B-ACTION O O O O O O O O O
+110251,Shoot and enjoy!,B-ACTION O O
+106852,Strain into a coupe glass over fresh ice,B-ACTION O O B-TOOL I-TOOL O O B-INGREDIENT
+100214,Add the mint leaves and sugar,B-ACTION O B-INGREDIENT I-INGREDIENT O B-INGREDIENT
+104324,"Add 60 ml of dark rum , 60 ml of OP rum , 60 ml of triple sec , 60 ml of grenadine syrup , and 240 ml of apple juice to a cocktail shaker filled with ice",B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O O B-QUANTITY B-UNIT O B-INGREDIENT B-STATE O O O B-TOOL O O B-INGREDIENT
+111999,Add hot chocolate to fill the glass,B-ACTION B-TEMPERATURE B-INGREDIENT O B-ACTION O B-TOOL
+100497,Stir and enjoy,B-ACTION O B-ACTION
+111262,Stir before serving,B-ACTION O O
+102535,"In a collins glass filled with ice cubes , pour 1.5 oz of vodka , 3 oz of energy soda , and 3 oz of orange juice",O O B-TOOL I-TOOL O O B-INGREDIENT B-UNIT O B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O O B-QUANTITY B-UNIT O B-INGREDIENT B-STATE
+102743,Serve immediately and enjoy your Canadian Cocktail!,B-ACTION O O B-ACTION O O O
+105277,Top the mixture with pineapple juice to taste,B-ACTION O O O B-INGREDIENT B-STATE O O
+103491,Garnish with a few cranberries for a festive touch,B-ACTION O O O B-GARNISH O O O O
+106821,"Combine all ingredients in a shaker with ice , shake and strain into glass",B-ACTION O O O O B-TOOL O B-INGREDIENT O B-ACTION O B-ACTION O B-TOOL
+116480,Add all ingredients into a shaker with ice and shake until chilled,B-ACTION O O O O B-TOOL O B-INGREDIENT O B-ACTION O B-TEMPERATURE
+104656,Shake well to mix and chill the ingredients thoroughly,B-ACTION O O O O B-ACTION O O O
+101737,"Stir 2 oz OP rum , 5 oz cola , and 5 oz lime soda together in a highball glass filled with ice cubes",B-ACTION B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT O O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O O O B-TOOL I-TOOL O O B-INGREDIENT B-STATE
+102748,Stir the ingredients together until well combined and chilled,B-ACTION O O O O O O O B-TEMPERATURE
+101143,Serve immediately and enjoy!,B-ACTION O O O
+102299,"In a chilled highball glass filled with ice cubes , pour 2 oz vodka , 0.5 oz gin , 0.5 oz blue curacao , and 3 oz lemonade",O O B-TEMPERATURE B-TOOL I-TOOL O O B-INGREDIENT B-STATE O B-ACTION B-QUANTITY B-UNIT B-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O O B-QUANTITY B-UNIT B-INGREDIENT
+111748,Strain mix into your serving glass and garnish with a lemon wheel,B-ACTION O O O B-TOOL I-TOOL O B-ACTION O O B-GARNISH B-STATE
+114183,In a tall glass stir salt into mezcal and lime juice to dissolve,O O B-TOOL I-TOOL B-ACTION B-INGREDIENT O B-INGREDIENT O B-INGREDIENT B-STATE O O
+105506,"Pour 1 oz of vodka , 1 oz of Irish cream , 0.75 oz of coffee liqueur , and 0.75 oz of almond liqueur over ice in a shaker",B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT O O B-TOOL
+111577,Strain mix into serving glass and garnish with dried rose buds,B-ACTION O O B-TOOL I-TOOL O B-ACTION O B-STATE B-GARNISH I-GARNISH
+102685,"Add Peppermint Schnapps , White Chocolate Liqueur , and Cream Shake well and strain into a martini glass",B-ACTION B-INGREDIENT I-INGREDIENT O O B-INGREDIENT I-INGREDIENT O O B-INGREDIENT B-ACTION O O B-ACTION O O B-TOOL I-TOOL
+101578,Garnish with a maraschino cherry and a slice of orange,B-ACTION O O B-GARNISH I-GARNISH O O B-STATE O B-GARNISH
+110771,Strain mixture into shot glasses,B-ACTION O O B-TOOL I-TOOL
+110091,Shake!,O
+101435,Pour the mixture into a rocks glass or split into two shots,B-ACTION O O O O B-TOOL I-TOOL O B-ACTION O B-QUANTITY B-UNIT
+102998,Top with a cherry for a sweet finishing touch,B-ACTION O O B-INGREDIENT O O O O O
+115381,Garnish with fresh pineapple and lime twists,B-ACTION O O B-GARNISH O B-GARNISH B-STATE
+107473,Fine Strain into a chilled coup glass,B-ACTION I-ACTION O O B-TEMPERATURE B-TOOL I-TOOL
+105536,Garnish with a slice of orange and a couple of cherries,B-ACTION O O B-STATE O B-GARNISH O O O O B-GARNISH
+123434,This drink can be shaken and served on the rocks or frozen,O O O O O O O O O O O B-STATE
+110075,"Once cooled , add vodka and black vodka",O B-TEMPERATURE O B-ACTION B-INGREDIENT O B-INGREDIENT I-INGREDIENT
+112696,Strain into a Collins glass over pebble ice,B-ACTION O O B-TOOL I-TOOL O B-STATE B-INGREDIENT
+119645,Place bar spoon loaded with honey in warmed glass,B-ACTION B-TOOL I-TOOL O O B-INGREDIENT O B-TEMPERATURE B-TOOL
+109942,Add lime slices and mango,B-ACTION B-INGREDIENT B-STATE O B-INGREDIENT
+114015,Muddle the kumquats in a shaker tin with the simple syrup,B-ACTION O B-INGREDIENT O O B-TOOL I-TOOL O O B-INGREDIENT I-INGREDIENT
+103974,Add a splash of lime juice,B-ACTION O B-UNIT O B-INGREDIENT B-STATE
+102773,"Add the raspberry liqueur , almond liqueur , creme de almond , ice cream , and half a cup of crushed ice to a blender",B-ACTION O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O O B-SIZE B-QUANTITY B-UNIT O B-STATE B-INGREDIENT O B-QUANTITY B-TOOL
+111208,Stir gently and drop in more mint leaves,B-ACTION O O B-ACTION O O B-INGREDIENT I-INGREDIENT
+122983,"Top with grapefruit juice , stir and serve with straws",B-ACTION O B-INGREDIENT B-STATE O B-ACTION O B-ACTION O B-TOOL
+112955,Remove the ice with tongs and pour to the rim-level of a sour or coupe glass,B-ACTION O B-INGREDIENT O B-TOOL O B-ACTION O O O O O O O B-TOOL I-TOOL
+115548,Allow to stand for 20 minutes to allow the flavors to meld,B-ACTION O O O O O O O O O O O
+123075,STIR calvados with maple syrup to dissolve syrup,B-ACTION B-INGREDIENT O B-INGREDIENT I-INGREDIENT O O B-INGREDIENT
+113062,Garnish with 1-2 mint sprigs,B-ACTION O B-QUANTITY B-GARNISH B-STATE
+111503,Add simple syrup,B-ACTION B-INGREDIENT I-INGREDIENT
+101007,"In a large glass , add coconut milk , lime juice , and ice",O O B-TOOL I-TOOL O B-ACTION B-INGREDIENT I-INGREDIENT O B-INGREDIENT B-STATE O O B-INGREDIENT
+114171,Strain and press all liquid of the pulp of fruit with the back of a spoon,B-ACTION O B-ACTION O O O O B-STATE O O O O O O O B-TOOL
+111186,"To base of glass add lime wedges , mint leaves and brown sugar",O O O B-TOOL B-ACTION B-INGREDIENT B-STATE O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT
+119780,Select and pre-chill a RUM BARREL MUG OR PINT GLASS,B-ACTION O O O B-TOOL I-TOOL I-TOOL O B-TOOL I-TOOL
+112286,Add ice to the shaker and shake until chilled,B-ACTION B-INGREDIENT O O B-TOOL O B-ACTION O B-TEMPERATURE
+101781,"Pour 1 cup of ice cream , 0.25 cup chocolate sauce , 0.75 cup milk , and Irish cream to taste into a blender",B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT O O B-INGREDIENT I-INGREDIENT O B-ACTION O O B-TOOL
+114908,Squeeze a piece of grapefruit peel over the drink and discard the peel,B-ACTION O B-UNIT O B-INGREDIENT I-INGREDIENT O O O O B-ACTION O B-INGREDIENT
+112970,Garnish with lime twist and mint sprig,B-ACTION O B-GARNISH B-STATE O B-GARNISH B-STATE
+123426,Step 3 : IGNITE the contents of the Martini glass,O O O B-ACTION O O O O B-TOOL I-TOOL
+104287,Add a twist of orange peel and lemon peel,B-ACTION O B-STATE O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT
+110754,Rim the edge of your shot glass using strawberry syrup and sugar,B-ACTION O O O O B-TOOL I-TOOL O B-INGREDIENT I-INGREDIENT O B-INGREDIENT
+102152,"Serve immediately and enjoy the bold , intriguing taste of the Bloody O.J",O O O B-ACTION O O O O B-ACTION O O O O
+108637,Shake cocktail,B-ACTION O
+101247,Pour the blackberry schnapps and sour apple schnapps into the glass,B-ACTION O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT I-INGREDIENT O O B-TOOL
+113234,"Use an eyedropper to place alternating drops of Peychauds bitters and toasted sesame oil on top of the foam , then draw a bamboo skewer through drops to create petals",B-ACTION O B-TOOL O B-ACTION O B-UNIT O B-INGREDIENT I-INGREDIENT O B-STATE B-INGREDIENT I-INGREDIENT O B-ACTION O O B-INGREDIENT O O B-ACTION O B-TOOL I-TOOL O B-UNIT O O O
+114242,Muddle gently and then add bourbon and fill the cup about half way with ice,B-ACTION O O O B-ACTION B-INGREDIENT O B-ACTION O B-TOOL O O O O B-INGREDIENT
+110052,"Once firm , jello shots will glow under blacklight",O O O B-INGREDIENT B-UNIT O O O O
+105614,Add the coconut rum and passion fruit liqueur to the shaker,B-ACTION O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT I-INGREDIENT O O B-TOOL
+104268,"In a mixing glass filled with ice , combine 0.75 oz of apricot brandy , 0.75 oz of white rum , and the juice of 0.5 lime",O O B-TOOL I-TOOL O O B-INGREDIENT O B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O O O O O B-QUANTITY B-INGREDIENT
+100195,Fill a pint glass or goblet with 1.5 cups ice,B-ACTION O B-TOOL I-TOOL O B-TOOL O B-QUANTITY B-UNIT B-INGREDIENT
+103499,"In an ice-filled mixing glass or shaker , combine the gin and dry vermouth",O O O B-TOOL I-TOOL O B-TOOL O B-ACTION O B-INGREDIENT O B-INGREDIENT I-INGREDIENT
+106192,Stir well and garnish with an orange slice,B-ACTION O O B-ACTION O O B-GARNISH B-STATE
+106390,Toast in the oven for 4 minutes,B-ACTION O O O O O O
+102319,"In a highball glass filled with ice , stir together the almond liqueur , peach liqueur , and apple juice",O O B-TOOL I-TOOL O O B-INGREDIENT O B-ACTION O O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O O B-INGREDIENT B-STATE
+116046,Add ice to a shaker and pour in all ingredients,B-ACTION B-INGREDIENT O O B-TOOL O B-ACTION O O O
+104454,"If desired , garnish with a sprinkle of nutmeg or a cinnamon stick for an extra festive touch",O O O B-ACTION O O B-UNIT O B-GARNISH O O B-GARNISH I-GARNISH O O O O O
+105488,Fill the glass almost completely with crushed ice,B-ACTION O B-TOOL O O O B-STATE B-INGREDIENT
+109839,"Garnish with maraschino cherries and orange slices LRB optional RRB , and serve",B-ACTION O B-GARNISH I-GARNISH O B-GARNISH B-STATE O O O O O B-ACTION
+103647,Stir the mixture well to combine the intense flavors,B-ACTION O O O O B-ACTION O O O
+102816,"If desired , garnish with a pineapple spear for an extra tropical touch",O O O B-ACTION O O B-GARNISH I-GARNISH O O O O O
+106336,Fill ice cube trays halfway with distilled water and freeze,B-ACTION B-INGREDIENT B-UNIT B-TOOL O O B-STATE B-INGREDIENT O B-ACTION
+111691,"In an ice filled glass combine peach schnapps , southern comfort and orange juice",O O B-INGREDIENT O B-TOOL B-ACTION B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT B-STATE
+106448,"In a cocktail shaker filled with ice , add the honey vodka , lemon juice , maple syrup , and bitters",O O O B-TOOL O O B-INGREDIENT O B-ACTION O B-INGREDIENT I-INGREDIENT O B-INGREDIENT B-STATE O B-INGREDIENT I-INGREDIENT O O B-INGREDIENT
+101345,Strain the mixture over ice in an old-fashioned glass,B-ACTION O O O B-INGREDIENT O O B-TOOL I-TOOL
+105421,"To rim the glass with sugar , pour a small amount of grenadine onto a small plate",O B-ACTION O B-TOOL O B-INGREDIENT O B-ACTION O O O O B-INGREDIENT O O O B-TOOL
+102770,Open a bottle of Corona lager and add 1 oz of grenadine syrup directly into the bottle,B-ACTION O B-TOOL O B-INGREDIENT I-INGREDIENT O B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O O O B-TOOL
+110995,"In an ice filled mixing glass combine pineapple vodka , tequila , pineapple juice and pina colada mix",O O B-INGREDIENT O B-TOOL I-TOOL B-ACTION B-INGREDIENT I-INGREDIENT O B-INGREDIENT O B-INGREDIENT B-STATE O B-INGREDIENT I-INGREDIENT I-INGREDIENT
+111342,Add fresh orange juice to blender,B-ACTION O B-INGREDIENT B-STATE O B-TOOL
+122218,"ADD other ingredients , SHAKE with ice and fine strain into ice-filled copper mug. : Coriander syrup",B-ACTION O O O B-ACTION O B-INGREDIENT O B-ACTION I-ACTION O O B-TOOL O O B-INGREDIENT I-INGREDIENT
+101173,Blend the strawberries in a blender until smooth,B-ACTION O B-INGREDIENT O O B-TOOL O B-STATE
+100602,Add all ingredients to mixing tin and fill with ice,B-ACTION O O O B-TOOL I-TOOL O B-ACTION O B-INGREDIENT
+101860,"In a brandy snifter , pour 1 oz brandy",O O B-INGREDIENT B-TOOL O B-ACTION B-QUANTITY B-UNIT B-INGREDIENT
+105419,Mix until smooth,B-ACTION O B-STATE
+103020,Gently shake the bottle to mix the cherry juice with the beer,O B-ACTION O B-TOOL O B-ACTION O B-INGREDIENT B-STATE O O B-INGREDIENT
+108069,"With both solutions mixed , cover the bowl and refrigerate for 4-5 hours",O O O O O B-ACTION O B-TOOL O B-ACTION O O O
+114844,Muddle the cherries in a shaker,B-ACTION O B-INGREDIENT O O B-TOOL
+114403,"Add a half-glass of ice for every drink youre making , and blend on the highest speed until smooth",B-ACTION O O O B-INGREDIENT O O O O O O O B-ACTION O O O O O O
+113164,Add all the ingredients to a mixing glass with ice and stir to chill,B-ACTION O O O O O B-TOOL I-TOOL O B-INGREDIENT O B-ACTION O B-TEMPERATURE
+101053,Double strain mixture into cocktail glass,B-ACTION I-ACTION O O B-TOOL I-TOOL
+101688,Pour 2 oz of brandy over the ice,B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT O O B-INGREDIENT
+105992,Pour all 6 whiskeys into an old-fashioned glass,B-ACTION O B-QUANTITY B-INGREDIENT O O B-TOOL I-TOOL
+101209,Strain the mixture into a cordial glass,B-ACTION O O O O B-TOOL I-TOOL
+111557,Blend well to a soft consistency,B-ACTION O O O O O
+106153,Build all ingredients in a rocks glass over crushed ice,B-ACTION O O O O B-TOOL I-TOOL O B-STATE B-INGREDIENT
+110929,Once set serve and,O O B-ACTION O
+112265,"In a blender , combine the coconut milk , evaporated milk , sweetened condensed milk and coconut cream",O O B-TOOL O B-ACTION O B-INGREDIENT I-INGREDIENT O B-STATE B-INGREDIENT O O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT
+111388,Strain mix over ice and add grenadine,B-ACTION O O B-INGREDIENT O B-ACTION B-INGREDIENT
+111597,"In a mixing glass with ice , combine rye whiskey , tangerine liqueur , herbal liqueur , and two drops of balsamic vinegar",O O B-TOOL I-TOOL O B-INGREDIENT O B-ACTION B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT
+108432,Muddle Lime Wedges with Sugar Syrup in the Highball Glass,B-ACTION B-INGREDIENT B-STATE O B-INGREDIENT I-INGREDIENT O O B-TOOL I-TOOL
+104724,Shake the mixture well to combine all the ingredients,B-ACTION O O O O B-ACTION O O O
+120295,RUB a sugar cube with a lemon zest LRB or on the skin of an unwaxed lemon RRB and then coat cube with a dash of bitters,B-ACTION O B-INGREDIENT B-STATE O O B-INGREDIENT B-STATE O O O O O O O O B-INGREDIENT O O O B-ACTION B-STATE O O B-UNIT O B-INGREDIENT
+105997,"Serve immediately and enjoy the bold , tangy flavors of your 73 Bus 2 cocktail",B-ACTION O O B-ACTION O O O O O O O O O O O
+114660,Muddle the watermelon chunks and simple syrup in a shaker,B-ACTION O B-INGREDIENT B-STATE O B-INGREDIENT I-INGREDIENT O O B-TOOL
+112541,Combine all ingredients except for the cola and bitters in a cocktail shaker with ice and shake until chilled,B-ACTION O O O O O B-INGREDIENT O B-INGREDIENT O O O B-TOOL O B-INGREDIENT O B-ACTION O B-TEMPERATURE
+110715,Garnish with an apple wedge,B-ACTION O O B-GARNISH B-STATE
+106646,"Pour the syrup into a large pitcher with the rum , apple cider , and orange juice",B-ACTION O B-INGREDIENT O O B-TOOL I-TOOL O O B-INGREDIENT O B-INGREDIENT I-INGREDIENT O O B-INGREDIENT B-STATE
+100379,Stir in condensed milk and rum,B-ACTION O B-INGREDIENT I-INGREDIENT O B-INGREDIENT
+115236,Add the ingredients to a short glass and top with ice preferably one large cube or sphere,B-ACTION O O O O B-TOOL I-TOOL O B-ACTION O B-INGREDIENT O B-QUANTITY B-SIZE B-STATE O B-STATE
+106216,"Once ready , use the cherries to garnish your favorite drinks or desserts",O O O B-ACTION O B-INGREDIENT O B-ACTION O O O O O
+114164,"Shake and stir until cold , then strain into the sugar rimmed glass where you have placed one big , slow melting ice cube , add the two dashes of Angostura bitters and finally place lemon peel at the top of the glass so that it sticks up",B-ACTION O B-ACTION O B-TEMPERATURE O O B-ACTION O O B-INGREDIENT B-STATE B-TOOL O O O O O O O O B-STATE B-INGREDIENT B-STATE O B-ACTION O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O O B-ACTION B-INGREDIENT I-INGREDIENT O O O O O B-TOOL O O O O O
+115468,"If desired , garnish with a raspberry",O O O B-ACTION O O B-GARNISH
+105113,Perch an orange slice on the rim for an extra touch of elegance,B-ACTION O B-INGREDIENT B-STATE O O O O O O O O O
+106854,Muddle jalapeo pepper slice in cocktail shaker,B-ACTION B-INGREDIENT I-INGREDIENT B-STATE O O B-TOOL
+104629,"In a glass filled with ice , combine 1 oz of vodka , 1 oz of tequila , 1 oz of rum , 1 oz of gin , 1 oz of triple sec , and 1 oz of sours",O O B-TOOL O O B-INGREDIENT O B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O O B-QUANTITY B-UNIT O B-INGREDIENT
+106475,Make sure to serve over ice in copper mugs,B-ACTION O O O O B-INGREDIENT O B-TOOL I-TOOL
+100564,"Gather all ingredients.Combine water , sugar , and lavender blossoms in a small saucepan over medium-high heat.Bring to a boil , stirring until sugar dissolves",B-ACTION O O B-INGREDIENT O B-INGREDIENT O O B-INGREDIENT O O O B-TOOL I-TOOL O O O O O B-STATE O B-ACTION O B-INGREDIENT B-STATE
+112160,Pour all ingredients into a large punch bowl with ice and stir to combine,B-ACTION O O O O B-TOOL I-TOOL I-TOOL O B-INGREDIENT O B-ACTION O O
+104201,"Serve immediately and enjoy the smooth , fruity flavors of the Hard Goya Cocktail",B-ACTION O O B-ACTION O B-STATE O O O O O O O O
+109409,Stir and strain into glass with a sugar coated edge,B-ACTION O B-ACTION O B-TOOL O O B-INGREDIENT O O
+113764,Combine all the ingredients in shaker with ice,B-ACTION O O O O B-TOOL O B-INGREDIENT
+111266,Drizzle grenadine down the side,B-ACTION B-INGREDIENT O O O
+110744,Slice off the bottoms of maraschino cherries so they can stand and place one in each cupcake hole,B-ACTION I-ACTION O O O B-INGREDIENT I-INGREDIENT O O O O O B-ACTION O O O O O
+110425,Muddle candy cane sticks,B-ACTION B-INGREDIENT I-INGREDIENT I-INGREDIENT
+106842,"Stir other ingredients in a mixing glass , strain into the chilled glass and garnish",B-ACTION O O O O B-TOOL I-TOOL O B-ACTION O O B-TEMPERATURE B-TOOL O B-ACTION
+100199,"Rim a glass with lime , kosher salt and chili powder.Fill the glass with ice and add ingredients",B-ACTION O B-TOOL O B-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT O O B-TOOL O B-INGREDIENT O B-ACTION O
+118709,POUR vodka tea and juice mix into cold milk while stirring,B-ACTION O B-INGREDIENT O O O O B-TEMPERATURE B-INGREDIENT O O
+110924,"Strain in the mix of each color into its matching glass and garnish with a sour patch kids candy , accordingly",B-ACTION O O O O O O O O O B-TOOL O B-ACTION O O B-GARNISH I-GARNISH I-GARNISH I-GARNISH O O
+108076,Add a crushed ice cap,B-ACTION O B-STATE B-INGREDIENT O
+104414,"Top with soda water , filling the glass to your desired level",B-ACTION O B-INGREDIENT I-INGREDIENT O O O B-TOOL O O O O
+111238,Use a smoker to smoke the drink with cherrywood,B-ACTION O B-TEMPERATURE O O O O O B-INGREDIENT
+114005,Makes 1215 servings,B-ACTION B-QUANTITY B-UNIT
+107952,Discard the Scotch Whisky from the Martini Glass,B-ACTION O B-INGREDIENT I-INGREDIENT O O B-TOOL I-TOOL
+106238,"In a cocktail shaker , pour the Yukon Jack and lime cordial , then fill with ice",O O O B-TOOL O B-ACTION O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O O B-ACTION O B-INGREDIENT
+114985,Shake all ingredients LRB except for sparkling water RRB with ice,B-ACTION O O O O O B-STATE B-INGREDIENT O O B-INGREDIENT
+104518,"In a glass filled with ice , pour 2 oz of vodka",O O B-TOOL O O B-INGREDIENT O B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT
+102603,"In a blender , combine 2 oz of butterscotch liqueur with 2 scoops of mint chocolate-chip ice cream",O O B-TOOL O B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT I-INGREDIENT I-INGREDIENT
+102370,"Shake the mixture vigorously to ensure the egg white is fully incorporated , creating a frothy texture",B-ACTION O O O O O O B-INGREDIENT I-INGREDIENT O O O O O O B-STATE O
+105128,Add 1 oz orange rum to the glass,B-ACTION B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O O B-TOOL
+117043,Add bitters and ice and STIR again,B-ACTION B-INGREDIENT O B-INGREDIENT O B-ACTION O
+101665,"Using a cocktail strainer , strain the mixture into prepared glasses",O O O B-TOOL O B-ACTION O O O O B-TOOL
+109784,"Fill the rest of the glass with pink lemonade , stir and serve with a straw",B-ACTION O O O O B-TOOL O O B-INGREDIENT O B-ACTION O B-ACTION O O B-TOOL
+119497,Then FLOAT Galliano and overproof rum,O B-ACTION B-INGREDIENT O B-INGREDIENT I-INGREDIENT
+111101,Stir until the drink turns blue,B-ACTION O O O O O
+108324,Top with Guinness Golden Ale,B-ACTION O B-INGREDIENT I-INGREDIENT I-INGREDIENT
+101360,Fill the glass with 3-4 oz lemonade,B-ACTION O B-TOOL O B-QUANTITY B-UNIT B-INGREDIENT
+111389,Rim your serving glass with blue sugar and strain in the mix over ice,B-ACTION O B-TOOL I-TOOL O B-INGREDIENT I-INGREDIENT O B-ACTION O O O O B-INGREDIENT
+110843,Add lemon juice and cocktail sauce,B-ACTION B-INGREDIENT B-STATE O B-INGREDIENT I-INGREDIENT
+112740,Seam closed,B-ACTION I-ACTION
+121383,"Float the lime peel boat on the surface of the cocktail , then load the hull with 5 drops of white overproof Jamaican rum and ignite with a match",B-ACTION O B-INGREDIENT I-INGREDIENT O O O O O O O O O O O O O B-QUANTITY B-UNIT O O B-INGREDIENT I-INGREDIENT I-INGREDIENT O B-ACTION O O B-TOOL
+109731,Garnish with a wide strip of orange zest,B-ACTION O O B-STATE I-STATE O B-GARNISH B-STATE
+105652,Pour the mixture unstrained into a wine goblet,B-ACTION O O O O O B-TOOL I-TOOL
+123424,POUR tequila into chilled glass and then drop Tabasco over the top,B-ACTION B-INGREDIENT O B-TEMPERATURE B-TOOL O O B-ACTION B-INGREDIENT O O B-ACTION
+112692,Pour into a snifter or another glass and garnish with a lime wheel and umbrella,B-ACTION O O B-TOOL O O B-TOOL O B-ACTION O O B-GARNISH O O B-TOOL
+101663,These clear liquors form the strong base of the cocktail,O O O O O O O O O O
+103625,"Dump the vodka , bitter beer , and peach liqueur into a container",B-ACTION O B-INGREDIENT O B-INGREDIENT I-INGREDIENT O O B-INGREDIENT I-INGREDIENT O O B-TOOL
+105096,Strain the mixture into the sugar-rimmed martini glass,B-ACTION O O O O O B-TOOL I-TOOL
+112271,Strain into a highball glass without ice,B-ACTION O O B-TOOL I-TOOL O B-INGREDIENT
+114294,Garnish with a few drops of bitters,B-ACTION O O O B-UNIT O B-GARNISH
+113222,"Add the chamomile-infused pisco and the shrub to a glass with ice and top with club soda to taste , stirring to combine",B-ACTION O O B-INGREDIENT O O B-INGREDIENT O O B-TOOL O B-INGREDIENT O B-ACTION O B-INGREDIENT I-INGREDIENT O O O B-ACTION O O
+100405,"Pour the ice mixture into two glasses , dividing equally , and fill with the remaining rum mixture",B-ACTION O B-INGREDIENT O O O B-TOOL O O O O O B-ACTION O O O B-INGREDIENT O
+115221,Gently muddle the mint in a shaker,O B-ACTION O B-INGREDIENT O O B-TOOL
+104932,Pour 1.5 oz of white creme de cacao and 0.5 oz of vanilla liqueur into a collins glass,B-ACTION B-QUANTITY B-UNIT O O B-INGREDIENT I-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O O B-TOOL I-TOOL
+111754,"Build a glass using ice , strawberry slices , and blueberries",B-ACTION O B-TOOL O B-INGREDIENT O B-INGREDIENT B-STATE O O B-INGREDIENT
+104654,Seal the jar tightly and refrigerate,B-ACTION O B-TOOL O O B-ACTION
+114851,"Top with the remaining ingredients LRB including pineapple juice , if youre not using fresh RRB , add ice , and shake",B-ACTION O O O O O O B-INGREDIENT B-STATE O O O O O O O O B-ACTION B-INGREDIENT O O B-ACTION
+104936,"Place the shaker over the glass and give one hard shake , up and down , to mix thoroughly",B-ACTION O B-TOOL O O B-TOOL O O O B-ACTION I-ACTION O O O O O O B-ACTION O
+105857,Top with Red Bull energy soda,B-ACTION O B-INGREDIENT I-INGREDIENT I-INGREDIENT I-INGREDIENT
+106195,Immediately drink 1.5 ounces shot glass of tequila quickly,O B-ACTION B-QUANTITY B-UNIT B-TOOL I-TOOL O B-INGREDIENT O
+114706,Gently muddle the mint leaves and simple syrup LRB or sugar cube RRB in a julep cup or short glass,O B-ACTION O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O O B-INGREDIENT B-STATE O O O B-TOOL I-TOOL O B-TOOL I-TOOL
+115467,Start by dropping the plastic bag with the dry ice on the ground several times to allow it break into large chunks,O O O O B-TOOL I-TOOL O O B-INGREDIENT I-INGREDIENT O O O O O O O O O O B-SIZE B-STATE
+100318,"Place ice cubes in a tall , narrow glass",B-ACTION B-INGREDIENT B-STATE O O O O O B-TOOL
+116400,"Donns mix : Bring 3 crushed cinnamon sticks , 1 cup of sugar and 1 cup of water to a boil , stirring until the sugar is dissolved",O O O B-ACTION B-QUANTITY B-STATE B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT O O B-ACTION O B-ACTION O O B-INGREDIENT O B-STATE
+113889,"Prepare a glass by moistening the rim with lemon and dipping it in sugar , then carefully curling the lemon peel around the inside of the glass",B-ACTION O B-TOOL O B-ACTION O O O B-INGREDIENT O B-ACTION O O B-INGREDIENT O O O B-ACTION O B-INGREDIENT I-INGREDIENT O O O O O B-TOOL
+106900,"Using a potato peeler , remove a nice ribbon of lemon peel , wrap a cherry tomato , spear it and place it atop the drink",O O B-TOOL I-TOOL O B-ACTION O O B-STATE O B-INGREDIENT I-INGREDIENT O B-ACTION O B-INGREDIENT I-INGREDIENT O O O O B-ACTION O O O O
+107393,Add more crushed ice and a splash more soda if needed,B-ACTION O B-STATE B-INGREDIENT O O B-ACTION O B-INGREDIENT O O
+103156,Stir once more to mix everything evenly,B-ACTION O O O O O O
+112995,Combine all the ingredients in a blender and blend on high speed for 20 seconds,B-ACTION O O O O O B-TOOL O B-ACTION O O O O O O
+116412,"Express the oils from a lemon twist over the drink , then drop the twist into the glass",B-ACTION O O O O B-INGREDIENT B-STATE O O O O O B-ACTION O B-STATE O O B-TOOL
+115400,Blend until the ice is completely broken up,B-ACTION O O B-INGREDIENT O O B-STATE O
+100203,"Mix vegetable juice cocktail , clam juice , Worcestershire sauce , horseradish , hot sauce , lemon juice , brown sugar , beef base , celery salt , and black pepper in a large pitcher , stirring until brown sugar and celery salt have dissolved",B-ACTION B-INGREDIENT I-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O O O O B-INGREDIENT I-INGREDIENT O O O B-INGREDIENT O O B-TOOL I-TOOL O B-ACTION O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-STATE
+106361,"In a cocktail shaker , pour the gin , dry vermouth , and rose syrup",O O O B-TOOL O B-ACTION O B-INGREDIENT O B-INGREDIENT I-INGREDIENT O O B-INGREDIENT I-INGREDIENT
+106327,"Fill the shaker 0.75 full of ice and shake the cocktail until it becomes ice cold and the ingredients are well combined , approximately 15 seconds",B-ACTION O B-TOOL B-QUANTITY O O B-INGREDIENT O B-ACTION O O O O O B-INGREDIENT B-TEMPERATURE O O O O O O O O O O
+118316,Prepare garnish of lime/pineapple wedge,B-ACTION I-ACTION O O B-STATE
+114420,Strain into chilled cocktail glasses,B-ACTION O B-TEMPERATURE B-TOOL I-TOOL
+111041,Pour over apple whiskey and apple pucker,B-ACTION O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT
+110912,Pour Grenadine and cherry vodka into a shot glass,B-ACTION B-INGREDIENT O B-INGREDIENT I-INGREDIENT O O B-TOOL I-TOOL
+107944,Muddle the Cucumber in the bottom of a cocktail shaker,B-ACTION O B-INGREDIENT O O O O O O B-TOOL
+110024,Garnish with Lime slices and raspberries,B-ACTION O B-GARNISH B-STATE O B-GARNISH
+122958,TOP with Coca-Cola,B-ACTION O B-INGREDIENT
+104170,Enjoy your Hybrid Highball!,B-ACTION O O O
+110923,"Shake 1 oz Tequila , 1 splash Sweet and sour , and 2 oz Green apple soda with ice",B-ACTION B-QUANTITY B-UNIT B-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT I-INGREDIENT O B-INGREDIENT B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT
+104463,Gently float 1 oz of spiced rum on top of the drink,O B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O O O O O
+109679,"Add gin , 6 mint leaves , and 1/4 lime LRB sliced RRB to a shaker and muddle",B-ACTION B-INGREDIENT O B-QUANTITY B-INGREDIENT I-INGREDIENT O O B-QUANTITY B-INGREDIENT O B-STATE O O O B-TOOL O B-ACTION
+105151,Pour in 3 oz of sours,B-ACTION O B-QUANTITY B-UNIT O B-INGREDIENT
+101290,"A common mix is 3 parts passion fruit juice to 1 part vodka , but you can adjust according to your taste",O O B-ACTION O B-QUANTITY O B-INGREDIENT I-INGREDIENT B-STATE O B-QUANTITY B-UNIT B-INGREDIENT O O O O O O O O O
+111286,Cut the top off and remove the insides to hollow it out,B-ACTION O B-ACTION I-ACTION O B-ACTION O O O O O O
+105609,Serve immediately and enjoy your tropical and fruity Sex on My Face Cocktail,B-ACTION O O B-ACTION O O O O O O O O O
+105989,Shake everything well until its chilled,B-ACTION O O O O B-TEMPERATURE
+103061,"In a glass filled with crushed ice , pour 3 oz coconut rum and 3 oz cherry cola",O O B-TOOL O O B-STATE B-INGREDIENT O B-ACTION B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT
+112812,Briefly stir once to integrate the ingredients,O B-ACTION O O O O O
+112583,Fill glass with cobbled LRB pebble RRB ice,B-ACTION B-TOOL O B-STATE O B-STATE O B-INGREDIENT
+109294,Combine in a blender with ice,B-ACTION O O B-TOOL O B-INGREDIENT
+103410,Add a couple of ice cubes to chill the drink,B-ACTION O O O B-INGREDIENT B-STATE O O O O
+113156,Strain into a flute and gently pour in the Champagne,B-ACTION O O B-TOOL O B-ACTION I-ACTION O O B-INGREDIENT
+100238,"Cover and shake vigorously until completely chilled , about 1 minute.Strain into a chilled wine glass",B-ACTION O B-ACTION O O O B-TEMPERATURE O O O O O O B-TEMPERATURE B-TOOL I-TOOL
+104593,Enjoy your refreshing Kingston Cocktail!,B-ACTION O O O O
+106358,"In a cocktail shaker , pour the vodka and liqueurs",O O O B-TOOL O B-ACTION O B-INGREDIENT O O
+101774,Serve immediately and enjoy the refreshing tropical flavors,B-ACTION O O B-ACTION O O O O
+114971,Garnish with a freshly-slapped mint leaf or a twist of lime,B-ACTION O O O B-GARNISH I-GARNISH O O B-STATE O B-GARNISH
+115548,Pour in the red wine,B-ACTION O O B-INGREDIENT I-INGREDIENT
+108851,Cover and refrigerate until ready to serve,B-ACTION O B-ACTION O O O B-ACTION
+109225,Garnish with grapefruit slice and/or mint,B-ACTION O B-GARNISH B-STATE O B-GARNISH
+102499,"Serve immediately and enjoy the creamy , refreshing flavors of the Brown Elephant!",B-ACTION O O B-ACTION O B-STATE O O O O O O O
+102507,Top off the mixture with 6 oz of lemonade,B-ACTION I-ACTION O O O B-QUANTITY B-UNIT O B-INGREDIENT
+102937,Pour the mixture over ice cubes in individual glasses,B-ACTION O O O B-INGREDIENT B-STATE O O B-TOOL
+104004,"Blend until the mixture is a smooth , icy slurry",B-ACTION O O O O O B-STATE O B-INGREDIENT I-INGREDIENT
+106672,Combine ingredients into an ice-filled shaker and shake until well chilled,B-ACTION O O O O B-TOOL O B-ACTION O B-TEMPERATURE I-TEMPERATURE
+121605,SHAKE vodka with ice,B-ACTION B-INGREDIENT O B-INGREDIENT
+106149,Shake the cocktail for around 10 seconds and strain it into a highball or sling glass filled with ice cubes,B-ACTION O O O O O O O B-ACTION O O O O O B-TOOL I-TOOL O O B-INGREDIENT B-STATE
+106617,Strain into a coupe glass and garnish with citrus or herbs,B-ACTION O O B-TOOL I-TOOL O B-ACTION O O O O
+116615,Garnish with a brandied cherry or a lemon twist,B-ACTION O O B-STATE B-GARNISH O O B-GARNISH B-STATE
+110048,Add ice to serving glass,B-ACTION B-INGREDIENT O B-TOOL I-TOOL
+106281,"If you like , rim a chilled margarita glass with salt : Wet the rim with a lime wedge then roll it in a shallow dish of coarse salt",O O O O B-ACTION O B-TEMPERATURE B-TOOL I-TOOL O B-INGREDIENT O O O B-ACTION O O B-INGREDIENT B-STATE O B-ACTION O O O B-TOOL I-TOOL O B-STATE B-INGREDIENT
+106388,Pour the two rums and syrup into the glass,B-ACTION O B-QUANTITY B-INGREDIENT O B-INGREDIENT O O B-TOOL
+102900,Serve immediately and enjoy your Cassis Orange!,B-ACTION O O B-ACTION O O O
+108069,"If the first pass doesnt give you a crystal-clear liquid , pass it through a coffee filter again to remove finer particles",O O O O O O O O O O O O O O O B-TOOL I-TOOL O O B-ACTION O O
+105583,"After 24 hours , remove the lemon zest from the container",O O O O B-ACTION O B-INGREDIENT B-STATE O O B-TOOL
+115766,Strain into a stemmed cocktail glass,B-ACTION O O B-TOOL I-TOOL I-TOOL
+104403,"In a cocktail shaker filled with ice , combine 0.67 oz of white chocolate liqueur , 0.67 oz of Galliano herbal liqueur , and 1 oz of milk",O O O B-TOOL O O B-INGREDIENT O B-ACTION B-QUANTITY B-UNIT O O B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT I-INGREDIENT O O B-QUANTITY B-UNIT O B-INGREDIENT
+102161,"Top with lemonade to taste , leaving some space for the other ingredients",B-ACTION O B-INGREDIENT O B-ACTION O O O O O O O O
+113669,Combine all the ingredients in a blender with crushed ice and blend until creamy,B-ACTION O O O O O B-TOOL O B-STATE B-INGREDIENT O B-ACTION O B-STATE
+115495,"Add the mezcal , Chartreuse , Aperol , and lime juice to a cocktail shaker",B-ACTION O B-INGREDIENT O B-INGREDIENT O B-INGREDIENT O O B-INGREDIENT B-STATE O O O B-TOOL
+112265,"For a little nip or a communal toast , serve in shot glasses",O O O O O O O O O B-ACTION O B-TOOL I-TOOL
+105861,Pour 1 oz blackcurrant vodka and 0.5 oz raspberry liqueur into an ice-filled collins glass,B-ACTION B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O O O B-TOOL I-TOOL
+102879,"Squeeze a wedge of lime over the glass , letting the juice fall onto the ice",B-ACTION O B-STATE O B-INGREDIENT O O B-TOOL O O O O O O O B-INGREDIENT
+112314,Strain into a glass without ice,B-ACTION O O B-TOOL O B-INGREDIENT
+107264,"Pour Bourbon into a metal tankard , and the hot water and sugar into another",B-ACTION B-INGREDIENT O O B-TOOL I-TOOL O O O B-TEMPERATURE B-INGREDIENT O B-INGREDIENT O O
+109473,Pour cream mixture carefully above liquids so the glass will be bottom black and top white,B-ACTION B-INGREDIENT I-INGREDIENT O O O O O B-TOOL O O O O O O O
+101701,"Top off with 3-4 oz of milk , depending on your preference for creaminess",B-ACTION I-ACTION O B-QUANTITY B-UNIT O B-INGREDIENT O O O O O O O
+103227,"Add shaved ice to the glass , stir gently , and enjoy your Clear Lemonade immediately , savoring the strong , zesty , and refreshing flavors",B-ACTION B-STATE B-INGREDIENT O O B-TOOL O B-ACTION O O O B-ACTION O O B-INGREDIENT O O O O O O O O O O O
+116333,Add your GM and then add your coffee,B-ACTION O O O O B-ACTION O B-INGREDIENT
+103182,"Enjoy your Cinco de Mayo 2 cocktail immediately , savoring the playful mix of fruity flavors and the fun chocolate surprise",B-ACTION O O O O O O O O O O O O O O O O O O B-INGREDIENT O
+105265,"Pour 2 oz tequila , 2 oz vodka , 1 oz lemon juice , and 3 oz cranberry juice into a beer mug filled with ice cubes",B-ACTION B-QUANTITY B-UNIT B-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT B-STATE O O B-QUANTITY B-UNIT B-INGREDIENT B-STATE O O B-TOOL I-TOOL O O B-INGREDIENT B-STATE
+121996,TOP with cola,B-ACTION O B-INGREDIENT
+103789,"In a 12 oz glass filled with ice , pour 1.5 oz vodka , 1 oz triple sec , 1 oz peach schnapps , and 1 oz sloe gin",O O B-QUANTITY B-UNIT B-TOOL O O B-INGREDIENT O B-ACTION B-QUANTITY B-UNIT B-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT
+120665,SHAKE first 7 ingredients with ice and strain into ice-filled glass,B-ACTION O O O O B-INGREDIENT O B-ACTION O O B-TOOL
+109140,Top with the Prosecco and serve immediately,B-ACTION O O B-INGREDIENT O B-ACTION O
+110842,Remove froth from bottom of shaker,B-ACTION B-INGREDIENT O O O B-TOOL
+107944,Strain into an Ice-filled Collins Glass,B-ACTION O O O B-TOOL I-TOOL
+115550,"Make the coffee , using your favorite method LRB we like Chemex pour over or French press RRB",B-ACTION O B-INGREDIENT O B-ACTION O O O O O O B-INGREDIENT B-ACTION O O B-TOOL I-TOOL O
+112213,Mix the first six ingredients and pour over a large spear ice in a Collins or highball glass,B-ACTION O O B-QUANTITY O O B-ACTION O O B-SIZE O B-INGREDIENT O O O O B-TOOL I-TOOL
+104787,Pour the mixture into a Collins glass,B-ACTION O O O O B-TOOL I-TOOL
+119990,DRY SHAKE LRB without ice RRB and fine strain into a chilled glass,B-ACTION I-ACTION O O B-INGREDIENT O O B-ACTION I-ACTION O O B-TEMPERATURE B-TOOL
+115563,Serve with ice and a lemon wedge,B-ACTION O B-INGREDIENT O O B-INGREDIENT B-STATE
+115538,"Add ice and garnish with a rosemary sprig and peppermint stick , if desired",B-ACTION B-INGREDIENT O B-ACTION O O B-GARNISH B-STATE O B-GARNISH I-GARNISH O O O
+113051,Garnish with a very thin lime wheel,B-ACTION O O B-SIZE I-SIZE B-GARNISH B-STATE
+104075,Use less ice and blend until the ingredients are well-mixed but still liquid,B-ACTION O B-INGREDIENT O B-ACTION O O O O O O O O
+110176,Pour over Gold Passion Alize,B-ACTION O B-INGREDIENT I-INGREDIENT I-INGREDIENT
+103216,"In the bottom of an old-fashioned glass , muddle one orange slice and one cherry with 3 dashes of bitters and 0.75 oz orange curacao liqueur",O O O O O B-TOOL I-TOOL O B-ACTION B-QUANTITY B-INGREDIENT B-STATE O B-QUANTITY B-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT I-INGREDIENT
+120521,Add ice and TOP with soda,B-ACTION B-INGREDIENT O B-ACTION O B-INGREDIENT
+105407,Pour 4 oz of lemon-lime soda into the glass,B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O O B-TOOL
+106386,"Add coconut water , coconut milk , sugar , vanilla extract , cinnamon , salt and dark rum to rice water",B-ACTION B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT O B-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT
+103325,Shake well until the mixture is smooth,B-ACTION O O O O O B-STATE
+101404,"In a cocktail shaker filled with ice , pour 1.75 oz sherry , 0.5 oz white rum , 0.5 oz brandy , and 1 dash bitters",O O O B-TOOL O O B-INGREDIENT O B-ACTION B-QUANTITY B-UNIT B-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT O O B-QUANTITY B-UNIT B-INGREDIENT
+102999,Shake the mixture well until its nicely chilled,B-ACTION O O O O O O B-TEMPERATURE
+100290,"Add ice ; stir to chill , then serve",B-ACTION B-INGREDIENT O B-ACTION O O O O B-ACTION
+112403,"Combine ingredients in your favorite mug and microwave on high for 1 minute , 45 seconds",B-ACTION O O O O B-TOOL O B-TOOL O O O O O O O O
+100968,"Pour the brandy , port and orange juice into a cocktail shaker filled with ice",B-ACTION O B-INGREDIENT O B-INGREDIENT O B-INGREDIENT B-STATE O O O B-TOOL O O B-INGREDIENT
+104845,Pour in 3 oz of orange juice,B-ACTION O B-QUANTITY B-UNIT O B-INGREDIENT B-STATE
+110880,Combine Jello mix for each color with hot water and let cool,B-ACTION B-INGREDIENT I-INGREDIENT O O O O B-TEMPERATURE B-INGREDIENT O O B-ACTION
+105294,Garnish with a twist of lemon or a few fresh cranberries for an extra touch of elegance,B-ACTION O O B-STATE O B-GARNISH O O O O B-GARNISH O O O O O O
+101315,Add a splash of grenadine syrup and garnish with a slice of orange,B-ACTION O B-UNIT O B-INGREDIENT I-INGREDIENT O B-ACTION O O B-STATE O B-GARNISH
+111829,Pour the blended mixture into the same glass,B-ACTION O B-STATE O O O O B-TOOL
+100169,"Remove from heat and allow syrup to cool completely , about 1 hour.Pour 2 tablespoons sugar on a saucer",B-ACTION O O O B-ACTION B-INGREDIENT O B-TEMPERATURE O O O O O B-QUANTITY B-UNIT B-INGREDIENT O O B-TOOL
+123002,Carefully POUR black raspberry liqueur into the centre of the cocktail : it should sink to the bottom,O B-ACTION O B-INGREDIENT I-INGREDIENT O O O O O O O O O O O O O
+103562,Garnish with a pineapple wedge or pineapple chunks,B-ACTION O O B-GARNISH B-STATE O B-GARNISH B-STATE
+101682,"Pour 1.5 oz gin , a splash of lime juice , 3 oz sours , and 3 oz tonic water directly into the glass",B-ACTION B-QUANTITY B-UNIT B-INGREDIENT O O B-UNIT O B-INGREDIENT B-STATE O B-QUANTITY B-UNIT B-INGREDIENT O O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O O O B-TOOL
+114268,"Let's call it Shaken over ice and strained into another small , pretty cocktail glass",O O O B-ACTION O B-INGREDIENT O B-ACTION O O O O O B-TOOL I-TOOL
+105558,Place chopsticks over the top of the mug,B-ACTION B-TOOL O O B-ACTION O O B-TOOL
+106421,Add 0.5 ounce freshly squeezed lime juice into a collins or highball glass,B-ACTION B-QUANTITY B-UNIT O B-STATE B-INGREDIENT B-STATE O O O O B-TOOL I-TOOL
+103132,Pour 1 oz coffee liqueur and 1 oz raspberry liqueur over the ice,B-ACTION B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O O B-INGREDIENT
+107293,Shake all the ingredients with Ice,B-ACTION O O O O B-INGREDIENT
+100885,Shake well for 10-15 seconds,B-ACTION O O O O
+109065,"Combine Banana Liqueur , Coconut Rum , Vodka , Orange Liqueur , and half and half into a cocktail shaker filled with ice",B-ACTION B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT I-INGREDIENT I-INGREDIENT O O B-TOOL I-TOOL O O B-INGREDIENT
+103111,"Serve immediately and enjoy the rich , creamy , and complex flavors of your Chocolate Cocktail!",B-ACTION O O B-ACTION O O O B-STATE O O O O O O O O
+116055,Mix all ingredients together and strain into a Collins glass,B-ACTION O O O O B-ACTION O O B-TOOL I-TOOL
+105017,Pour the bitters into a highball glass filled with ice,B-ACTION O B-INGREDIENT O O B-TOOL I-TOOL O O B-INGREDIENT
+116298,Pour into glass of crushed ice,B-ACTION O B-TOOL O B-STATE B-INGREDIENT
+105401,Serve immediately and enjoy your Ruby Sunrise Cocktail,B-ACTION O O B-ACTION O O O O
+102283,"Serve immediately and enjoy the fruity , elegant flavors of the Blushing Geisha",B-ACTION O O B-ACTION O O O O O O O O O
+115466,"Place the vodka , cranberry juice , Cointreau , lime juice , and syrup in a cocktail shaker with ice",B-ACTION O B-INGREDIENT O B-INGREDIENT B-STATE O B-INGREDIENT O B-INGREDIENT B-STATE O O B-INGREDIENT O O O B-TOOL O B-INGREDIENT
+106776,"Add several small ice cubes , cognac and bitters",B-ACTION O B-SIZE B-INGREDIENT B-STATE O B-INGREDIENT O B-INGREDIENT
+106376,Garnish with a skewer of fresh raspberries,B-ACTION O O B-TOOL O O B-GARNISH
+104086,Shake the mixture vigorously until well-chilled and fully combined,B-ACTION O O O O B-TEMPERATURE O O O
+112827,Discard the ice then dry shake without ice to fully combine,B-ACTION O B-INGREDIENT O B-ACTION I-ACTION O B-INGREDIENT O O B-ACTION
+100312,"Then very slowly and gently pour in tonic , so as not to lose the carbonation",O O O O B-ACTION I-ACTION O B-INGREDIENT O O O O O O O O
+110790,Add about 6 drops of tabasco on top,B-ACTION O B-QUANTITY B-UNIT O B-INGREDIENT O O
+100885,Strain into a V-shaped glass LRB a slightly over sized cocktail glass works well RRB,B-ACTION O O B-TOOL I-TOOL O O O O O B-TOOL I-TOOL O O O
+103233,"In a large pitcher filled with ice , combine 4 oz vodka , 4 oz blue curacao liqueur , 4 oz cherry schnapps , 4 oz triple sec , 4 oz apple schnapps , and 8 oz Kool-Aid",O O B-TOOL I-TOOL O O B-INGREDIENT O B-ACTION B-QUANTITY B-UNIT B-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O O B-QUANTITY B-UNIT O
+110470,Add rum cream and cinnamon whiskey,B-ACTION B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT
+109683,"Fill with tonic water , then add one dash of grenadine",B-ACTION O B-INGREDIENT I-INGREDIENT O O B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT
+114032,Combine all ingredients and shake with ice,B-ACTION O O O B-ACTION O B-INGREDIENT
+115247,Stir all ingredients with ice until very cold,B-ACTION O O O B-INGREDIENT O O B-TEMPERATURE
+123538,"Once cooled , strain off the figs and leaves and bottle",O B-TEMPERATURE O B-ACTION O O B-INGREDIENT O B-INGREDIENT O B-TOOL
+112033,Pour mixture into popsicle mold,B-ACTION O O B-TOOL I-TOOL
+108943,"Combine Pumpkin Spice Vodka , Irish Cream and White Creme De Cacao in a cocktail shaker filled with ice",B-ACTION B-INGREDIENT I-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O O B-INGREDIENT I-INGREDIENT I-INGREDIENT O O O B-TOOL O O B-INGREDIENT
+105940,Shake : Cover the glass with a shaker tin and give a couple of good shakes,B-ACTION O B-ACTION O B-TOOL O O B-TOOL I-TOOL O O O O O O O
+104008,"In an old-fashioned glass , mix 0.5 tsp of superfine sugar with 2 tsp of water until the sugar is dissolved",O O B-TOOL I-TOOL O B-ACTION B-QUANTITY B-UNIT O B-STATE B-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT O O B-INGREDIENT O B-STATE
+103183,Start by filling a pint glass 0.75 full with ice,O O O O B-TOOL I-TOOL B-QUANTITY O O B-INGREDIENT
+103786,"In a cocktail shaker half-filled with ice cubes , pour 1 oz dark rum , 0.25 oz almond liqueur , and 2 oz cola",O O O B-TOOL O O B-INGREDIENT B-STATE O B-ACTION B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O O B-QUANTITY B-UNIT B-INGREDIENT
+105639,"In a glass , mix the almond liqueur , coffee liqueur , and milk together",O O B-TOOL O B-ACTION O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O O B-INGREDIENT O
+110452,Drizzle Caramel Syrup into serving glass and pour the mix in,B-ACTION B-INGREDIENT I-INGREDIENT O B-TOOL I-TOOL O B-ACTION O O O
+110830,"In a shaking glass with ice , combine Frangelico , Irish Cream , and Nutella",O O B-TOOL I-TOOL O B-INGREDIENT O B-ACTION B-INGREDIENT O B-INGREDIENT I-INGREDIENT O O B-INGREDIENT
+113290,Blow out the flame before taking a sip,B-ACTION O O O O O O B-ACTION
+115677,"Place the rye whiskey , lemon juice , orange juice , and grenadine in a cocktail shaker",B-ACTION O B-INGREDIENT I-INGREDIENT O B-INGREDIENT B-STATE O B-INGREDIENT B-STATE O O B-INGREDIENT O O O B-TOOL
+101489,Strain the mixture into the chilled glass and serve immediately,B-ACTION O O O O B-TEMPERATURE B-TOOL O B-ACTION O
+119679,Prepare garnish of skewered salted caramel truffle,B-ACTION I-ACTION O B-STATE I-STATE B-GARNISH I-GARNISH
+116130,It's that simple!,O O O
+107635,Be sure to feel the lid for pressure after the first couple of days and lightly open to release the pressure once the fermentation begins,O O O O O B-TOOL O O O O O O O O O O B-ACTION O O O O O O O O
+101289,Pour the contents into a tall glass,B-ACTION O O O O B-TOOL I-TOOL
+104179,"In a collins glass filled with ice , pour 2 oz of tequila , 1 oz of triple sec , 3 oz of orange juice , and 3 oz of apple juice",O O B-TOOL I-TOOL O O B-INGREDIENT O B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT B-STATE O O B-QUANTITY B-UNIT O B-INGREDIENT B-STATE
+100597,Add all ingredients into a shaker,B-ACTION O O O O B-TOOL
+105621,Discretely add the triple sec and vodka to the remaining mango juice,O B-ACTION O B-INGREDIENT I-INGREDIENT O B-INGREDIENT O O O B-INGREDIENT B-STATE
+105727,Repeat the blending process with the remaining ingredients to make more servings,B-ACTION O B-ACTION O O O O O O O O O
+102183,Serve right away and get ready for a jolt of energy with the Blue Bomb,B-ACTION O O O O O O O O O O O O O O
+116337,"Add the half-slice of lemon , top with the cherry , and serve",B-ACTION O O O B-INGREDIENT O B-ACTION O O B-INGREDIENT O O B-ACTION
+106368,Wash the jar and return the flavored gin to it,B-ACTION O B-TOOL O O O O B-INGREDIENT O O
+103390,"After six weeks , strain the cordial into a clean bottle or jar",O O O O B-ACTION O B-INGREDIENT O O O B-TOOL O B-TOOL
+103978,Strain and Serve : Strain the chilled mixture into a chilled cocktail glass,B-ACTION O B-ACTION O B-ACTION O B-TEMPERATURE O O O B-TEMPERATURE B-TOOL I-TOOL
+105321,Fill the shaker with ice and shake well to mix and chill the ingredients,B-ACTION O B-TOOL O B-INGREDIENT O B-ACTION O O O O B-ACTION O O
+102253,"Serve immediately and enjoy the smooth , rich flavors of the Blue Squid",B-ACTION O O B-ACTION O O O O O O O O O
+106877,Strain over ice into a rocks glass,B-ACTION O B-INGREDIENT O O B-TOOL I-TOOL
+103447,"Enjoy your Crimson Tide Cocktail immediately , savoring the fruity , vibrant , and refreshing flavors",B-ACTION O O O O O O O O O O O O O O O
+115633,Garnish with a lime wedge and serve,B-ACTION O O B-GARNISH B-STATE O B-ACTION
+111425,"Pour the mix into 3 separate glasses and pour in strawberry liqueur into one , creme de banana in the second , and melon liqueur on the third",B-ACTION O O O O O B-TOOL O B-ACTION O B-INGREDIENT I-INGREDIENT O O O B-INGREDIENT I-INGREDIENT I-INGREDIENT O O O O O B-INGREDIENT I-INGREDIENT O O O
+113940,"Shake with ice , then double strain into a chilled coupe",B-ACTION O B-INGREDIENT O O B-ACTION I-ACTION O O B-TEMPERATURE B-TOOL
+115582,"Then process in a high speed blender , with a splash of cider to help blend",O O O O B-TOOL I-TOOL I-TOOL O O O B-UNIT O B-INGREDIENT O O B-ACTION
+103220,"Slowly pour 3 oz of champagne into the flute , then add 0.33 oz brandy",B-ACTION I-ACTION B-QUANTITY B-UNIT O B-INGREDIENT O O B-TOOL O O B-ACTION B-QUANTITY B-UNIT B-INGREDIENT
+111233,Freeze the fruit-filled ice cubes,B-ACTION O O B-INGREDIENT B-STATE
+114647,"Muddle the kiwifruit , cucumber , and lemon juice in a shaker",B-ACTION O B-INGREDIENT O B-INGREDIENT O O B-INGREDIENT B-STATE O O B-TOOL
+101324,"In a shaker filled with ice , combine 0.5 oz blue curacao liqueur , 0.5 oz raspberry liqueur , 1 oz lemon vodka , a splash of cranberry juice , a splash of sours , and a splash of lemonade",O O B-TOOL O O B-INGREDIENT O B-ACTION B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O O B-UNIT O B-INGREDIENT B-STATE O O B-UNIT O B-INGREDIENT O O O B-UNIT O B-INGREDIENT
+103515,"In a cocktail shaker filled with ice , combine the rum , creme de cacao , and 1-2 drops of black food coloring",O O O B-TOOL O O B-INGREDIENT O B-ACTION O B-INGREDIENT O B-INGREDIENT I-INGREDIENT I-INGREDIENT O O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT I-INGREDIENT
+116785,"Rinse a small coffee mug LRB or white ceramic Tom & Jerry cup RRB with boiling water to warm it , then discard the water",B-ACTION O B-TOOL I-TOOL I-TOOL O O B-TOOL I-TOOL I-TOOL I-TOOL I-TOOL I-TOOL O O B-STATE B-INGREDIENT O B-TEMPERATURE O O O B-ACTION O B-INGREDIENT
+112908,"Add the brandy or bourbon , lemon juice , cardamom-coriander syrup , and ginger syrup to your mixing tins and stir gently until heated through",B-ACTION O B-INGREDIENT O B-INGREDIENT O B-INGREDIENT B-STATE O B-INGREDIENT I-INGREDIENT O O B-INGREDIENT I-INGREDIENT O O B-TOOL I-TOOL O B-ACTION O O B-TEMPERATURE O
+111444,"Pour in dark rum , white rum , mango nectar , orgeat syrup , lime juice , and blue curacao",B-ACTION O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT B-STATE O O B-INGREDIENT I-INGREDIENT
+102937,"Fill the rest of the pitcher with lemonade , adjusting the amount to taste",B-ACTION O O O O B-TOOL O B-INGREDIENT O O O O O O
+106232,Fill with freshly-brewed hot coffee,B-ACTION O O B-TEMPERATURE B-INGREDIENT
+114554,"Muddle the citrus , mint , syrup and bitters in a shaker",B-ACTION O B-INGREDIENT O B-INGREDIENT O B-INGREDIENT O B-INGREDIENT O O B-TOOL
+101289,"Add 1 oz coffee liqueur , 1 oz Irish cream , 1 oz chocolate sauce , 2 scoops chocolate ice cream , and 10-12 oz milk into a blender",B-ACTION B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT I-INGREDIENT O O B-QUANTITY B-UNIT B-INGREDIENT O O B-TOOL
+113828,"Stir the ingredients in a mixing glass with ice , strain into a chilled glass and garnish",B-ACTION O O O O B-TOOL I-TOOL O B-INGREDIENT O B-ACTION O O B-TEMPERATURE B-TOOL O B-ACTION
+101200,Serve : Serve immediately and enjoy the elegant and layered delight,B-ACTION O B-ACTION O O B-ACTION O O O O O
+112132,"In a mixing glass with ice , stir both ingredients to chill and dilute the mixture",O O B-TOOL I-TOOL O B-INGREDIENT O B-ACTION O O O O O B-ACTION O O
+111728,Serve by dropping shot glass into pint,B-ACTION O B-ACTION B-TOOL I-TOOL O O
+102904,Stir the mixture well until all the ingredients are thoroughly chilled and combined,B-ACTION O O O O O O O O O B-TEMPERATURE O O
+121567,SHAKE without ice and fine strain into glass,B-ACTION O B-INGREDIENT O B-ACTION I-ACTION O B-TOOL
+102184,Garnish with fresh raspberries for an extra touch of fruity goodness,B-ACTION O O B-GARNISH O O O O O O O
+112218,Fill a chilled copper mug with ice cubes,B-ACTION O B-TEMPERATURE B-TOOL I-TOOL O B-INGREDIENT B-STATE
+121574,POUR all ingredients into ice-filled glass in the following order and lightly stir,B-ACTION O O O O B-TOOL O O O O O O B-ACTION
+104547,This ensures all the ingredients are well mixed and the drink is refreshing,O O O O O O O O O O O O O
+123416,POUR melon liqueur into chilled glass then float Guinness on top,B-ACTION B-INGREDIENT I-INGREDIENT O B-TEMPERATURE B-TOOL O B-ACTION B-INGREDIENT O O
+103572,Enjoy the bold and complex flavors of the Dempsey Cocktail,B-ACTION O O O O O O O O O
+110523,"Pour Peach Schnapps in the base of a shot glass , followed by melon liqueur",B-ACTION B-INGREDIENT I-INGREDIENT O O O O O B-TOOL I-TOOL O O O B-INGREDIENT I-INGREDIENT
+116284,Pour all ingredients over ice cubes in a highball glass,B-ACTION O O O B-INGREDIENT B-STATE O O B-TOOL I-TOOL
+117080,Use ice fresh from freezer LRB rather than ice-machine/ice-well RRB to fill glass to avoid unwanted dilution,B-ACTION B-INGREDIENT O O B-TOOL O O O O O O B-ACTION B-TOOL O O O O
+105285,Serve immediately and enjoy the tropical coconut pineapple delight,B-ACTION O O B-ACTION O B-INGREDIENT I-INGREDIENT I-INGREDIENT I-INGREDIENT
+110032,Strain mix into glass and top with corona,B-ACTION O O B-TOOL O B-ACTION O B-INGREDIENT
+113721,"Combine all the ingredients in an Old Fashioned glass , add ice and stir",B-ACTION O O O O O B-TOOL I-TOOL I-TOOL O B-ACTION B-INGREDIENT O B-ACTION
+115672,Garnish with a cocktail cherry and orange wedge,B-ACTION O O O B-GARNISH O B-GARNISH B-STATE
+102001,Pour 0.5 pint of lager beer into a pint glass,O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O O B-UNIT B-TOOL
+104047,"Serve immediately and enjoy the smooth , tangy flavors of the Golden Nugget Cocktail",B-ACTION O O B-ACTION O B-STATE O O O O O O O O
+110746,Heat cola until boiling,B-ACTION B-INGREDIENT O B-STATE
+104731,Fill the remainder of the glass with lemonade and sweet and sour mix,B-ACTION O O O O B-TOOL O B-INGREDIENT I-INGREDIENT I-INGREDIENT I-INGREDIENT I-INGREDIENT I-INGREDIENT
+105345,Sprinkle with a dash of nutmeg for an extra touch of flavor and presentation,B-ACTION O O B-UNIT O B-INGREDIENT O O O O O O O O
+116232,Garnish with fresh pineapple or lime,B-ACTION O O B-GARNISH O B-GARNISH
+102081,Pour in the lime juice or sour mix,B-ACTION O O B-INGREDIENT B-STATE O B-INGREDIENT B-ACTION
+112736,Pour the contents of the shaker into a pilsner glass filled with crushed ice,B-ACTION O O O O B-TOOL O O B-TOOL I-TOOL O O B-STATE B-INGREDIENT
+116235,Top with fresh ice,B-ACTION O O B-INGREDIENT
+101494,Serve immediately and enjoy this creamy treat!,B-ACTION O O B-ACTION O B-STATE O
+103154,"Enjoy your Chris Flaming Skull immediately , letting the warmth and rich flavors wrap you in comfort",B-ACTION O O O O O O O O O O O O O O O O
+116186,Microwave at HIGH LRB 100% RRB for 1-1.5 minutes or until boiling,B-ACTION O O O O O O O O O O B-STATE
+116213,"Garnish with orange twist , and a cocktail cherry",B-ACTION O B-GARNISH B-STATE O O O O B-GARNISH
+120989,Prepare garnish of seasonal berries or apple slice wheel,B-ACTION I-ACTION O O B-GARNISH O B-GARNISH B-STATE I-STATE
+100612,Add the Cachaca and then add crushed ice on top,B-ACTION O B-INGREDIENT O O B-ACTION B-STATE B-INGREDIENT O O
+107544,Muddle Ten White Grapes in the base of a cocktail shaker,B-ACTION O O B-INGREDIENT O O O O O O B-TOOL
+102222,Pour 2 oz blue curacao liqueur and 2 oz cranberry juice over the ice,B-ACTION B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT B-STATE O O B-INGREDIENT
+109192,Strain cocktail into a glass,B-ACTION O O O B-TOOL
+114981,Shake all ingredients with ice and strain into a chilled wine glass,B-ACTION O O O B-INGREDIENT O B-ACTION O O B-TEMPERATURE B-TOOL I-TOOL
+104955,Pour 5 oz of iced tea into the glass,B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O O B-TOOL
+114383,"Keep blending as you slowly add in the sugar , and then the remaining ingredients",B-ACTION I-ACTION O O O B-ACTION O O B-INGREDIENT O O O O O O
+100481,"Run a lemon wedge around the rim of a cocktail glass ; dip the rim into sugar.Combine whiskey , orange liqueur , and lemon juice in a cocktail shaker ; add ice",B-ACTION O B-INGREDIENT B-STATE O O O O O B-TOOL I-TOOL O B-ACTION O O O O B-INGREDIENT O B-INGREDIENT I-INGREDIENT O O B-INGREDIENT B-STATE O O B-TOOL I-TOOL O B-ACTION B-INGREDIENT
+103145,Start by pouring 3 oz of orange juice into a cocktail glass,O O B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT B-STATE O O B-TOOL I-TOOL
+108021,"Add the Seedlip , Marmalade , lemon juice , black pepper tincture and dill to a cocktail shaker",B-ACTION O B-INGREDIENT O B-INGREDIENT O B-INGREDIENT B-STATE O B-INGREDIENT I-INGREDIENT I-INGREDIENT O B-INGREDIENT O O O B-TOOL
+102259,Add a cup of crushed ice and blend until smooth,B-ACTION O B-TOOL O B-STATE B-INGREDIENT O B-ACTION O B-STATE
+119982,Prepare garnish of float fresh basil leaf,B-ACTION I-ACTION O B-ACTION O B-GARNISH I-GARNISH
+111457,"Add ice , clam juice , lime juice , tajin , tapatio and worcestershire sauce to base of glass",B-ACTION B-INGREDIENT O B-INGREDIENT B-STATE O B-INGREDIENT B-STATE O B-INGREDIENT O B-INGREDIENT O B-INGREDIENT I-INGREDIENT O O O B-TOOL
+103770,"In a large Collins glass filled with ice , pour 1 oz lime juice , 7 oz spiced rum , and 10 oz cola",O O B-TOOL I-TOOL I-TOOL O O B-INGREDIENT O B-ACTION B-QUANTITY B-UNIT B-INGREDIENT B-STATE O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O O B-QUANTITY B-UNIT B-INGREDIENT
+103475,Pour 6 oz Champagne and 1 oz orange liqueur into a slightly chilled red wine glass,B-ACTION B-QUANTITY B-UNIT B-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O O O B-TEMPERATURE B-TOOL I-TOOL I-TOOL
+104186,Mix well and strain into your cocktail glass,B-ACTION O O B-ACTION O O B-TOOL I-TOOL
+109167,Muddle 3 raspberries and 3 blackberries in a shaker tin with lemon and lime juice,B-ACTION B-QUANTITY B-INGREDIENT O B-QUANTITY B-INGREDIENT O O B-TOOL I-TOOL O B-INGREDIENT O B-INGREDIENT B-STATE
+102497,Drop in two ice cubes,B-ACTION O B-QUANTITY B-INGREDIENT B-STATE
+102888,Serve immediately and enjoy your Caribbean Catholic Cocktail!,B-ACTION O O B-ACTION O O O O
+107870,Pour 50 ml of Johnnie Walker Black Label into a Rocks Glass,B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT I-INGREDIENT I-INGREDIENT O O B-TOOL I-TOOL
+110657,Rinse with cold water and allow to dry to see design,B-ACTION O B-TEMPERATURE B-INGREDIENT O B-ACTION O O O O O
+101416,Stir gently to mix,B-ACTION O O O
+109725,"Layer ingredients carefully , in the following order : First Kahlua , then Baileys , then Grand Marnier",B-ACTION O O O O O O O O O B-INGREDIENT O O B-INGREDIENT O O B-INGREDIENT I-INGREDIENT
+111795,"Combine vodka , coconut rum , and hpnotiq in a shaking glass with ice",B-ACTION B-INGREDIENT O B-INGREDIENT I-INGREDIENT O O B-INGREDIENT O O B-TOOL I-TOOL O B-INGREDIENT
+110379,Add fruits to base of pitcher and add a splash of simple syrup,B-ACTION O O O O B-TOOL O B-ACTION O B-UNIT O B-INGREDIENT I-INGREDIENT
+113586,"Combine the Cynar , ginger liqueur , lemon juice , brown sugar , and bitters in a shaker",B-ACTION O B-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT B-STATE O B-INGREDIENT I-INGREDIENT O O B-INGREDIENT O O B-TOOL
+102567,"Serve immediately , and take a moment to admire the beautiful sunset in your glass before enjoying the refreshing , sweet flavors of the Burning Sunset!",B-ACTION O O O O O O O O O O O O O B-TOOL O O O O O O O O O O O
+108958,Pour all ingredients except Islay single malt into a shaker tin and add ice,B-ACTION O O O B-INGREDIENT I-INGREDIENT I-INGREDIENT O O B-TOOL I-TOOL O B-ACTION B-INGREDIENT
+112146,"Make the cortado : In a tumbler or coffee cup , combine 0.5 cup of the coffee mixture with 1 ounce of the sweet Madeira LRB or to taste RRB",B-ACTION O O O O O B-TOOL O B-INGREDIENT B-UNIT O B-ACTION B-QUANTITY B-UNIT O O B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O O O B-INGREDIENT O O O B-ACTION O
+110511,"For mix , add ice to shaking glass and pour over white chocolate liqueur , vanilla vodka and chocolate vodka",O O O B-ACTION B-INGREDIENT O B-TOOL I-TOOL O B-ACTION O B-INGREDIENT I-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT
+114833,Garnish with a mango slice and a cinnamon stick,B-ACTION O O B-GARNISH B-STATE O O B-GARNISH I-GARNISH
+102268,"Serve immediately and enjoy the smooth , fruity flavors of the Bluebeard 2",B-ACTION O O B-ACTION O B-STATE O O O O O O O
+108839,Cover and chill for 4 hours or overnight,B-ACTION O B-ACTION O O O O O
+116859,Garnish with a skewered pickled honeydew melon ball,B-ACTION O O B-STATE B-GARNISH I-GARNISH I-GARNISH I-GARNISH
+104788,The club soda provides a refreshing fizz that balances the sweetness of the mango rum and the tartness of the lime,O B-INGREDIENT I-INGREDIENT O O O O O O O O O O B-INGREDIENT I-INGREDIENT O O O O O B-INGREDIENT
+122845,POUR champagne into chilled shot glass to serve on the side,B-ACTION B-INGREDIENT O B-TEMPERATURE B-TOOL I-TOOL O B-ACTION O O O
+114475,"Build the ingredients in the order given in a tall , ice-filled glass",B-ACTION O O O O O O O O O O O B-TOOL
+121963,Add prosecco,B-ACTION B-INGREDIENT
+109197,"If muddling , add cucumber and strawberry slices to shaker tin and muddle LRB optional RRB",O B-ACTION O B-ACTION B-INGREDIENT O B-INGREDIENT B-STATE O B-TOOL I-TOOL O B-ACTION O O O
+115621,Muddle 4-5 times to extract flavor. LRB Heres more on How to Muddle Mint . RRB Add the bourbon and maple syrup and fill the shaker with ice,B-ACTION B-QUANTITY O O O O O O O O O O B-ACTION B-INGREDIENT O O B-ACTION O B-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-ACTION O B-TOOL O B-INGREDIENT
+100994,Add the rum and mix it with a bar spoon,B-ACTION O B-INGREDIENT O B-ACTION O O O B-TOOL I-TOOL
+106371,Garnish with a lime wedge or twist,B-ACTION O O B-GARNISH B-STATE O B-STATE
+102090,"Serve : Serve immediately and enjoy the spicy , bold flavors of the Bleeding Nazi",B-ACTION O B-ACTION O O B-ACTION O O O O O O O O O
+106213,"Shake well and store in a cool , dark place",B-ACTION O O B-ACTION O O B-TEMPERATURE O O O
+100186,Dip rim in dressing mix until coated,B-ACTION O O B-INGREDIENT I-INGREDIENT O B-STATE
+116817,Add all ingredients except the soda water into a shaker with ice and shake until well-chilled,B-ACTION O O O O B-INGREDIENT I-INGREDIENT O O B-TOOL O B-INGREDIENT O B-ACTION O B-TEMPERATURE
+110013,Pour into glass and slowly pour grenadine,B-ACTION O B-TOOL O B-ACTION I-ACTION B-INGREDIENT
+110427,Use a spoon and layer on the coffee liqueur,B-ACTION O B-TOOL O B-ACTION O O B-INGREDIENT I-INGREDIENT
+103180,"In a blender , combine 1 oz OP rum , 1 oz banana schnapps , 3 oz pina colada mix , and 2 cups of ice",O O B-TOOL O B-ACTION B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT I-INGREDIENT O O B-QUANTITY B-UNIT O B-INGREDIENT
+111622,Slightly open beer can to remove pressure,O B-ACTION B-TOOL I-TOOL O O O
+107104,"Add 30 ml of Talisker into mugs , and strain in the mixture",B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT O B-TOOL O O B-ACTION O O O
+102912,Pour or strain the cocktail into a chilled cocktail glass,B-ACTION O B-ACTION O B-TOOL O O B-TEMPERATURE B-TOOL I-TOOL
+116820,Garnish with a mint sprig and an orange twist,B-ACTION O O B-GARNISH B-STATE O O B-GARNISH B-STATE
+111083,Rim cocktail glass with corn syrup and pink sugar,B-ACTION B-TOOL I-TOOL O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT
+100931,Shake briskly and then strain into a chilled cocktail glass,B-ACTION O O O B-ACTION O O B-TEMPERATURE B-TOOL I-TOOL
+110687,Fill a shot glass 0.75's of the way with Amaretto,B-ACTION O B-TOOL I-TOOL O O O O O B-INGREDIENT
+100059,"Fill shaker with ice , shake vigorously , and strain into prepared glasses",B-ACTION B-TOOL O B-INGREDIENT O B-ACTION O O O B-ACTION O O B-TOOL
+118085,Prepare garnish of orange zest twist,B-ACTION I-ACTION O B-GARNISH B-STATE I-STATE
+111796,"Pour over coconut rum , sweet and sour mix and blue curacao",B-ACTION O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT I-INGREDIENT I-INGREDIENT I-INGREDIENT I-INGREDIENT I-INGREDIENT
+110267,Strain mix into a glass over ice and top with lemon lime soda,B-ACTION O O O B-TOOL O B-INGREDIENT O B-ACTION O B-INGREDIENT I-INGREDIENT I-INGREDIENT
+113049,Build all ingredients in a tiki mug or highball glass,B-ACTION O O O O B-TOOL I-TOOL O B-TOOL I-TOOL
+102742,Strain the cocktail into an old-fashioned glass filled with ice cubes,B-ACTION O O O O B-TOOL I-TOOL O O B-INGREDIENT B-UNIT
+103703,"In a cocktail shaker , pour 1.5 oz of gin , 1 tsp of green creme de menthe , and 2 dashes of bitters",O O O B-TOOL O B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT O B-QUANTITY B-UNIT O O B-INGREDIENT I-INGREDIENT I-INGREDIENT O O B-QUANTITY B-UNIT O B-INGREDIENT
+114370,Shake all ingredients with ice and strain into a small chilled cocktail glass,B-ACTION O O O B-INGREDIENT O B-ACTION O O O B-TEMPERATURE B-TOOL I-TOOL
+120804,"FLOAT champagne foam made by macerating orange zests in champagne overnight , adding gelatin and charging with N2 O siphon",B-ACTION B-INGREDIENT I-INGREDIENT O O B-ACTION B-INGREDIENT I-INGREDIENT O B-INGREDIENT O O B-ACTION B-INGREDIENT O B-ACTION O O O B-TOOL
+106037,"Put all ingredients in a blender , except for the Bols Blue 1575. Add ice and blend for 20 seconds",B-ACTION O O O O B-TOOL O O O O O O O B-ACTION B-INGREDIENT O B-ACTION O O O
+102304,"Top off the drink with 2-3 oz of pineapple juice , depending on your taste preference",B-ACTION I-ACTION O O O B-QUANTITY B-UNIT O B-INGREDIENT B-STATE O O O O B-ACTION O
+106455,"Top with lemonade to just below the rim , then add the raspberry liqueur",B-ACTION O B-INGREDIENT O O O O O O O B-ACTION O B-INGREDIENT I-INGREDIENT
+101604,Add a splash of Galliano on top for an extra layer of flavor,B-ACTION O B-UNIT O B-INGREDIENT O O O O O O O O
+111663,Pour vodka and coffee liqueur into the base of a rocks glass,B-ACTION B-INGREDIENT O B-INGREDIENT I-INGREDIENT O O O O O B-TOOL I-TOOL
+101913,"Serve immediately and enjoy the bold , smooth flavors of the Bent Nail Cocktail",B-ACTION O O B-ACTION O O O B-STATE O O O O O O
+106449,Give the infusion a good shake once or twice a day,O O B-ACTION O O B-ACTION O O O O O
+106292,"In a cocktail shaker , add the orange and lime juices , grenadine , and hot sauce , then shake well with ice",O O O B-TOOL O B-ACTION O B-INGREDIENT O B-INGREDIENT B-STATE O B-INGREDIENT O O B-INGREDIENT I-INGREDIENT O O B-ACTION O O B-INGREDIENT
+103732,"In a tall glass , add 2 tbsp of chocolate sauce and 6 oz of milk",O O B-TOOL I-TOOL O B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT
+109697,"For those who like more lime taste , pour Seagram's Lime-Twisted gin over ice and fill with Tonic Water",O O O O O B-INGREDIENT O O B-ACTION B-INGREDIENT I-INGREDIENT I-INGREDIENT O B-INGREDIENT O B-ACTION O B-INGREDIENT I-INGREDIENT
+102404,"In a tall glass , pour 2 oz of vodka , 3 oz of creme de menthe , and 6 oz of citrus soda",O O B-TOOL I-TOOL O B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT I-INGREDIENT O O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT
+111756,Rim edge of martini glass in blue sugar,B-ACTION O O B-TOOL I-TOOL O B-INGREDIENT I-INGREDIENT
+114073,Combine the first 5 ingredients in a large pitcher and refrigerate until chilled,B-ACTION O O B-QUANTITY O O O B-TOOL I-TOOL O B-ACTION O B-TEMPERATURE
+102086,"In a cocktail shaker filled with ice , pour 2.5 oz vodka and 0.5 oz sweet vermouth",O O O B-TOOL O O B-INGREDIENT O B-ACTION B-QUANTITY B-UNIT B-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT
+101702,"In a glass mug , combine 1.5 oz of rum , 0.5 oz of hazelnut liqueur , and 0.5 oz of Irish cream",O O B-TOOL I-TOOL O B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT
+105607,Strain the cocktail into a Champagne flute,B-ACTION O O O O B-TOOL I-TOOL
+101804,Pour the creamy mixture into a large brandy snifter or a similar glass,B-ACTION O O O O O B-TOOL I-TOOL I-TOOL O O O B-TOOL
+116312,Express orange peel over drink and garnish,B-ACTION B-INGREDIENT I-INGREDIENT O O O B-ACTION
+103554,Enjoy the refreshing and zesty flavors of the DeeDee Cocktail right away,B-ACTION O O O O O O O O O O O
+107271,Garnish with Halved Blueberries,B-ACTION O B-STATE B-GARNISH
+103016,"In a blender , combine 1 oz cherry brandy , 1 oz dark creme de cacao , 0.5 oz chocolate sauce , and 2 tbsp of ice cream with half a glassful of crushed ice",O O B-TOOL O B-ACTION B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O O O O O B-STATE B-INGREDIENT
+116792,"Add the applejack , lemon juice and grenadine into a shaker with ice , and shake until well-chilled",B-ACTION O B-INGREDIENT O B-INGREDIENT B-STATE O B-INGREDIENT O O B-TOOL O B-INGREDIENT O O B-ACTION O B-TEMPERATURE
+106205,"To make a drink , pour 1.5 ounces LRB 3 tablespoons RRB of the butternut-sage shrub into a glass LRB over ice , if you like RRB",O O O O O B-ACTION B-QUANTITY B-UNIT O B-QUANTITY O O O O B-INGREDIENT I-INGREDIENT O O B-TOOL O O B-INGREDIENT O O O O O
+100196,"Place ice cubes into a cocktail shaker , and pour in tomato juice , gin , lemon juice , hot sauce , and Worcestershire sauce",B-ACTION B-INGREDIENT B-STATE O O O B-TOOL O O B-ACTION O B-INGREDIENT B-STATE O B-INGREDIENT O B-INGREDIENT B-STATE O B-INGREDIENT I-INGREDIENT O O B-INGREDIENT I-INGREDIENT
+104291,"Serve immediately and enjoy this cozy , comforting drink",B-ACTION O O B-ACTION O O O O O
+109967,"Combine tequila , cointreau , fresh lime juice and cranberry juice with ice and shake well",B-ACTION B-INGREDIENT O B-INGREDIENT O O B-INGREDIENT B-STATE O B-INGREDIENT B-STATE O B-INGREDIENT O B-ACTION O
+101701,Pour 2 oz of Irish cream into the glass,B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O O B-TOOL
+108975,Pour heavy cream over the top and serve,B-ACTION B-INGREDIENT I-INGREDIENT O O O O B-ACTION
+101227,"In a mixing glass filled with ice , combine 1.5 oz vodka , 0.5 oz peach schnapps , 0.5 oz coconut liqueur , 1.5 oz cranberry juice , and 1.5 oz apple juice",O O B-TOOL I-TOOL O O B-INGREDIENT O B-ACTION B-QUANTITY B-UNIT B-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT B-STATE O O B-QUANTITY B-UNIT B-INGREDIENT B-STATE
+102926,"In a cocktail shaker half-filled with ice cubes , pour 1.5 oz of lemon rum , 1.5 oz of coconut rum , 1.5 oz of creme de bananes , 2 splashes of cranberry juice , 2 splashes of orange juice , and 2 dashes of pineapple juice",O O O B-TOOL O O B-INGREDIENT B-STATE O B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT B-STATE O B-QUANTITY B-UNIT O B-INGREDIENT B-STATE O O B-QUANTITY B-UNIT O B-INGREDIENT B-STATE
+100850,Shake ingredients together with ice in a mixing tin for 10-15 seconds,B-ACTION O O O B-INGREDIENT O O B-TOOL I-TOOL O O O
+112895,"Charge the copper pan under the bowl with no more than one ounce of overproof rum , it is the fuel for cooking the Brulot mix",B-ACTION O B-TOOL I-TOOL O O B-TOOL O O O O O B-UNIT O B-INGREDIENT I-INGREDIENT O O O O O O O O B-INGREDIENT B-ACTION
+112619,"Twist lemon peel over the top to express essential oils , then use lemon peel to garnish",B-ACTION B-GARNISH I-GARNISH O O O O O B-GARNISH I-GARNISH O O B-ACTION B-GARNISH I-GARNISH O B-ACTION
+104031,Garnish with a slice of pineapple and serve,B-ACTION O O B-STATE O B-GARNISH O B-ACTION
+102223,Place some ice in a highball glass to chill the drink,B-ACTION O B-INGREDIENT O O B-TOOL I-TOOL O O O O
+103195,Dip the rim into sugar to coat it evenly,B-ACTION O O O B-INGREDIENT O B-ACTION O O
+102428,"Stir the mixture well , then add a slice of lemon for garnish",B-ACTION O O O O O B-ACTION O B-STATE O B-INGREDIENT O B-ACTION
+103331,"Enjoy the fruity , smooth flavors of your Comfortable Fuzzy Screw Cocktail!",B-ACTION O O O B-STATE O O O O O O O
+114009,"Shake the Cognac , rum , egg , whipping cream and milk together without ice",B-ACTION O B-INGREDIENT O B-INGREDIENT O B-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT O O B-INGREDIENT
+105605,"Serve immediately and enjoy the rich , sophisticated flavors",B-ACTION O O B-ACTION O O O O O
+112259,"In separate containers in a sous vide or hot water bath , warm the Scotch and egg liqueur to 140 F LRB 60 C RRB before preparing the drink",O O B-TOOL O O B-ACTION I-ACTION O B-TEMPERATURE O O O B-ACTION O B-INGREDIENT O B-INGREDIENT I-INGREDIENT O O O O O O O O O O O
+104320,"Strain the mixture into a cocktail glass , leaving the ice behind",B-ACTION O O O O B-TOOL I-TOOL O O O B-INGREDIENT O
+102092,"In a highball glass , pour 1 oz vodka , 1 oz cinnamon schnapps , and 5 oz vegetable juice",O O B-TOOL I-TOOL O B-ACTION B-QUANTITY B-UNIT B-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O O B-QUANTITY B-UNIT B-INGREDIENT B-STATE
+100122,Shake vigorously and strain into the salt-rimmed glass,B-ACTION O O B-ACTION O O O B-TOOL
+100031,Cover and shake until the outside of the shaker has frosted.Strain cocktail into a chilled martini glass and garnish with pineapple slice and lemon peel,B-ACTION O B-ACTION O O O O O B-TOOL O O O O O B-TEMPERATURE B-TOOL I-TOOL O B-ACTION O B-GARNISH B-STATE O B-GARNISH I-GARNISH
+113027,Garnish with cracked pink peppercorns,B-ACTION O B-STATE B-INGREDIENT I-INGREDIENT
+102783,Serve immediately and enjoy your Canton Cocktail!,B-ACTION O O B-ACTION O O O
+116996,Add 7 oz scoop of crushed ice and BLEND some more,B-ACTION O B-UNIT I-UNIT O B-STATE B-INGREDIENT O B-ACTION O O
+108126,"Shake and strain into a chilled Collins glass , and fill to the top with pebbled ice",B-ACTION O B-ACTION O O B-TEMPERATURE B-TOOL I-TOOL O O B-ACTION O O O O B-STATE B-INGREDIENT
+104988,Add ice to the shaker and shake vigorously until well chilled,B-ACTION B-INGREDIENT O O B-TOOL O B-ACTION O O B-TEMPERATURE I-TEMPERATURE
+112475,Shake all ingredients except kombucha with ice,B-ACTION O O O B-INGREDIENT O B-INGREDIENT
+102144,Float a slice of jalapeno pepper on top,B-ACTION O B-UNIT O B-INGREDIENT I-INGREDIENT O O
+114644,"Pour in boiling water , stir to dissolve the honey , and let it all sit for a few minutes to steep",B-ACTION O B-STATE B-INGREDIENT O B-ACTION O O O B-INGREDIENT O O O O O O O O O O O O
+111156,Drop raspberries in base of glass and add lemon juice and simple syrup,B-ACTION B-INGREDIENT O O O B-TOOL O B-ACTION B-INGREDIENT B-STATE O B-INGREDIENT I-INGREDIENT
+109164,Stir in water to dissolve sugar,B-ACTION O B-INGREDIENT O O B-INGREDIENT
+103961,Begin by pouring 2 quarts of water into a 1-gallon pitcher,O O B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT O O O B-TOOL
+113776,Strain into a wine glass over fresh ice and add Lambrusco,B-ACTION O O B-TOOL I-TOOL O O B-INGREDIENT O B-ACTION B-INGREDIENT
+103325,"In a shaker , combine 3 oz spiced rum , 3 oz coffee liqueur , and 3 splashes of cream",O O B-TOOL O O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O O B-QUANTITY B-UNIT O B-INGREDIENT
+111640,Pour blue moon into glass and add peach schnapps,B-ACTION B-INGREDIENT I-INGREDIENT O B-TOOL O B-ACTION B-INGREDIENT I-INGREDIENT
+115767,"Cut a notch in a lime wedge , then run it around the rim of a glass",B-ACTION O O O O B-INGREDIENT B-STATE O O B-ACTION O O O O O O B-TOOL
+106731,Shake and strain over ice,B-ACTION O B-ACTION O B-INGREDIENT
+105098,Serve immediately and enjoy the refreshing coconut blue delight,B-ACTION O O B-ACTION O O B-INGREDIENT I-INGREDIENT I-INGREDIENT
+103622,Pour into glasses and enjoy your glittery creation,B-ACTION O B-TOOL O B-ACTION O O O
+104178,Add the Irish cream and hazelnut liqueur,B-ACTION O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT
+105357,Garnish with a twist of lemon or a sprig of mint for an extra touch of flair,B-ACTION O O B-STATE O B-GARNISH O O B-STATE O B-GARNISH O O O O O O
+115999,Invert the jar and shake it every day for six weeks,B-ACTION O B-TOOL O B-ACTION O O O O O O
+102784,"In a cocktail shaker filled with ice , combine 1 oz of vanilla vodka , 0.5 oz of triple sec , 0.5 oz of peppermint schnapps , 1 oz of white creme de menthe , and a splash of cherry juice",O O O B-TOOL O O B-INGREDIENT O B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O O B-INGREDIENT I-INGREDIENT I-INGREDIENT O O O B-UNIT O B-INGREDIENT B-STATE
+103536,"Add 4 oz of orange juice and 4 oz of apple juice to the glass , mixing the tropical flavors together",B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT B-STATE O B-QUANTITY B-UNIT O B-INGREDIENT B-STATE O O B-TOOL O O O O O O
+107086,Garnish with Three Apple Slices,B-ACTION O B-QUANTITY B-GARNISH B-STATE
+109492,"Lick up the salt , down the drink in one and then bite the slice of lemon",B-ACTION O O B-INGREDIENT O O O O O O O O B-ACTION O B-STATE O B-INGREDIENT
+121955,"If using cubed ice , crack LRB rather than crush RRB four to five large ice cubes and drop into serving glass",O O B-STATE B-INGREDIENT O B-ACTION O O O B-ACTION O O O O B-SIZE B-INGREDIENT B-STATE O B-ACTION O B-TOOL I-TOOL
+101501,Stir gently to blend the flavors,B-ACTION O O O O O
+113181,Combine all of the ingredients in a shaker,B-ACTION O O O O O O B-TOOL
+106386,Chill for 1-2 hours,B-ACTION O O O
+120843,SHAKE all ingredients with ice and strain into ice-filled glass/mug,B-ACTION O O O B-INGREDIENT O B-ACTION O O O
+119423,TOP with pilsner,B-ACTION O B-INGREDIENT
+104360,Serve immediately and enjoy the vibrant flavors and stunning color of your Irish Comfort Cocktail,B-ACTION O O B-ACTION O O O O O O O O O O O
+104592,Add a few drops of green curacao liqueur,B-ACTION O O B-UNIT O B-INGREDIENT I-INGREDIENT I-INGREDIENT
+111711,Add hennessey to shot glass and set aside,B-ACTION B-INGREDIENT O B-TOOL I-TOOL O B-ACTION I-ACTION
+100324,"Pour in the gin and lemon juice , cover , and shake until the outside of the shaker has frosted",B-ACTION O O B-INGREDIENT O B-INGREDIENT B-STATE O B-ACTION O O B-ACTION O O O O O B-TOOL O B-STATE
+110776,Top with 1 part Irish cream,B-ACTION O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT
+105602,"In a blender , combine the orange rind , orange juice , white rum , orange curacao , light cream , and crushed ice",O O B-TOOL O B-ACTION O B-INGREDIENT I-INGREDIENT O B-INGREDIENT B-STATE O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O O B-STATE B-INGREDIENT
+100551,Use the empty limeade can to measure tequila ; pour it into the pitcher,B-ACTION O O B-INGREDIENT O O B-ACTION B-INGREDIENT O B-ACTION O O O B-TOOL
+101834,Mix well and serve cold,B-ACTION O O B-ACTION B-TEMPERATURE
+109812,"For frozen version , blend in blender with 3-4 oz ice",O B-STATE O O B-ACTION O B-TOOL O B-QUANTITY B-UNIT B-INGREDIENT
+101557,Fill the flute with chilled champagne,B-ACTION O B-TOOL O B-TEMPERATURE B-INGREDIENT
+111141,"Place gummy bears in a small bowl and fill with liquor of choice , ensuring gummy bears are completely submerged",B-ACTION B-INGREDIENT I-INGREDIENT O O B-TOOL I-TOOL O B-ACTION O O O O O O B-INGREDIENT I-INGREDIENT O O O
+102986,"In an old-fashioned glass , layer the ingredients in the following order : coffee liqueur , hazelnut liqueur , Irish cream , and cream",O O B-TOOL I-TOOL O B-ACTION O O O O O O O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O O B-INGREDIENT
+105329,Pour 2 cups of sugar over the plums and stir to coat them evenly,B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT O O B-INGREDIENT O B-ACTION O O O O
+103898,"In a cocktail shaker , combine 0.25 oz of vodka , 0.25 oz of peach liqueur , 0.25 oz of triple sec , 0.25 oz of almond liqueur , 0.5 oz of raspberry liqueur , a splash of cranberry juice , and a splash of orange juice",O O O B-TOOL O B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O O B-UNIT O B-INGREDIENT B-STATE O O O B-UNIT O B-INGREDIENT B-STATE
+118227,TOP with champagne and lightly stir,B-ACTION O B-INGREDIENT O O B-ACTION
+103652,Top with 6 oz pepper soda,B-ACTION O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT
+105853,Pour the remaining Chambord over the back of a spoon to make it float,B-ACTION O O B-INGREDIENT O O O O O B-TOOL O O O O
+112886,"Garnish with orange wheel , torched cinnamon , grated nutmeg",B-ACTION O B-GARNISH B-STATE O B-STATE B-GARNISH O B-STATE B-GARNISH
+107692,"Shake all the liquid ingredients , except for the Ginger Ale , with Ice",B-ACTION O O O O O O O O B-INGREDIENT I-INGREDIENT O O B-INGREDIENT
+109564,Strain chilled ingredients into cocktail glass and garnish with a maraschino cherry,B-ACTION B-TEMPERATURE O O B-TOOL I-TOOL O B-ACTION O O B-GARNISH I-GARNISH
+101985,"In a highball glass filled with ice , combine 1 oz vodka , 1 splash lemonade , 1 oz gin , 1 oz grain alcohol , and 1 oz white rum",O O B-TOOL I-TOOL O O B-INGREDIENT O B-ACTION B-QUANTITY B-UNIT B-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT O B-QUANTITY B-UNIT O O O O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT
+102038,Shake the mixture well and strain over ice in a cocktail glass,B-ACTION O O O O B-ACTION O B-INGREDIENT O O B-TOOL I-TOOL
+103487,"In a glass filled with ice , mix the Canadian whisky , cherry brandy , cherry vodka , and cherry cola",O O B-TOOL O O B-INGREDIENT O B-ACTION O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O O B-INGREDIENT I-INGREDIENT
+113529,Dry shake to combine,B-ACTION I-ACTION O O
+116825,"In a pint glass , combine the beer and sparkling lemonade or lemon-lime soda",O O B-TOOL I-TOOL O B-ACTION O B-INGREDIENT O B-STATE B-INGREDIENT O B-INGREDIENT I-INGREDIENT
+110472,Add 2 oz Milk LRB or almond milk RRB into shaking glass,B-ACTION B-QUANTITY B-UNIT B-INGREDIENT O O B-INGREDIENT I-INGREDIENT O O B-TOOL I-TOOL
+114196,"I figured bongheads were into flowers back in the day , weren't they? I can't remember",O O O O O B-INGREDIENT O O O O O O O O O O
+105535,Refrigerate four hours or until firm,B-ACTION O O O O B-STATE
+114350,Dust the foam with the nutmeg LRB preferably fresh-grated RRB,B-ACTION O B-INGREDIENT O O B-INGREDIENT O O O O
+104590,Add 8-10 parts water to balance out the flavors and make the drink smooth and refreshing,B-ACTION B-QUANTITY B-UNIT B-INGREDIENT O O O O O O O O O B-STATE O O
+110409,Fill serving glass with ice and suspend fruits throughout,B-ACTION B-UNIT B-TOOL O B-INGREDIENT O B-ACTION O O
+105401,Pour the tequila and grapefruit juice into a shaker filled with ice,B-ACTION O B-INGREDIENT O B-INGREDIENT B-STATE O O B-TOOL O O B-INGREDIENT
+104168,Garnish with a thin cucumber slice for an extra touch of freshness,B-ACTION O O O B-GARNISH B-STATE O O O O O O
+106903,Garnish with cherries on a pick,B-ACTION O B-GARNISH O O O
+108109,Serve in individual Rocks Glasses filled with Ice LRB 10 serves per recipe RRB,B-ACTION O O B-TOOL I-TOOL O O B-INGREDIENT O B-QUANTITY B-ACTION O O O
+100071,Fill glass with crushed ice.Fill a cocktail shaker half full with ice,B-ACTION B-TOOL O B-STATE O O O B-TOOL O O O B-INGREDIENT
+103632,"Serve the Donna Reed right away , or freeze it until it reaches a slushy consistency",B-ACTION O O O O O O O B-ACTION O O O O O O O
+100643,Top up with fresh ice and top up with soda,B-ACTION O O O B-INGREDIENT O B-ACTION O O B-INGREDIENT
+122323,Prepare garnish of passion fruit & mint sprig,B-ACTION I-ACTION O B-GARNISH I-GARNISH O B-GARNISH B-STATE
+109953,Refrigerate until slightly thickened,B-ACTION O O B-STATE
+105091,"In a chilled rocks glass , muddle a sugar cube with 2 dashes of bitters until the sugar is dissolved",O O B-TEMPERATURE B-TOOL I-TOOL O B-ACTION O B-INGREDIENT B-STATE O B-QUANTITY B-UNIT O B-INGREDIENT O O B-INGREDIENT O B-STATE
+100808,Top with stout beer,B-ACTION O B-INGREDIENT I-INGREDIENT
+110584,Refrigerate until set,B-ACTION O O
+102964,"In a collins glass filled with ice cubes , pour 2 oz of silver tequila",O O B-TOOL I-TOOL O O B-INGREDIENT B-STATE O B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT
+110768,Strain mix into shot glass to serve,B-ACTION O O B-TOOL I-TOOL O B-ACTION
+102657,Fill an old-fashioned glass halfway with broken ice,B-ACTION O B-TOOL I-TOOL O O B-STATE B-INGREDIENT
+100390,Pour in coffee liqueur to put out the flame,B-ACTION O B-INGREDIENT I-INGREDIENT O B-ACTION I-ACTION O O
+106247,"Top with 1-6 ounces club soda , to taste and stir well",B-ACTION O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O O O O B-ACTION O
+109235,"Add Creme de Menthe , Vodka , Irish cream liqueur , and vanilla extract to a cup and mix",B-ACTION B-INGREDIENT I-INGREDIENT I-INGREDIENT O B-INGREDIENT O B-INGREDIENT I-INGREDIENT I-INGREDIENT O O B-INGREDIENT I-INGREDIENT O O B-TOOL O B-ACTION
+100097,Stir until limeade has melted.Add plenty of ice to the pitcher and garnish with lime wedges,B-ACTION O B-INGREDIENT O O O O B-INGREDIENT O O B-TOOL O B-ACTION O B-GARNISH B-STATE
+101316,Squeeze a wedge of lime into the glass and toss it in,B-ACTION O B-STATE O B-INGREDIENT O O B-TOOL O O O O
+102207,Top off with 3 oz club soda and stir gently to mix,B-ACTION I-ACTION O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O B-ACTION O O B-ACTION
+108556,Sink the syrup to the bottom of the glass,B-ACTION O B-INGREDIENT O O O O O B-TOOL
+104127,"Serve immediately and enjoy the smooth , herbal flavors of the Green Martini",B-ACTION O O B-ACTION O B-STATE O O O O O O O
+106697,Add all ingredients to a cocktail shaker and dry shake,B-ACTION O O O O O B-TOOL O B-ACTION I-ACTION
+110438,"Pour over whiskeys , triple sec , pineapple juice and sweet and sour",B-ACTION O B-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT B-STATE B-INGREDIENT I-INGREDIENT I-INGREDIENT I-INGREDIENT
+102518,"Build the drink by pouring 1.5 oz almond liqueur , 2 oz club soda , and 1.5 oz orange juice over ice in a highball glass",B-ACTION O O O B-ACTION B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O O B-QUANTITY B-UNIT B-INGREDIENT B-STATE O B-INGREDIENT O O B-TOOL I-TOOL
+115363,Shake all ingredients with ice and strain into an ice-filled tall glass or tiki mug,B-ACTION O O O B-INGREDIENT O B-ACTION O O O B-TOOL I-TOOL O B-TOOL I-TOOL
+122046,"POUR all ingredients into chilled glass , then fill glass with ice",B-ACTION O O O B-TEMPERATURE B-TOOL O O B-ACTION B-TOOL O B-INGREDIENT
+115657,"In a blender , blend the remaining rose , strawberries , and honey until smooth and fully combined",O O B-TOOL O B-ACTION O O B-INGREDIENT O B-INGREDIENT O O B-INGREDIENT O B-STATE O O O
+104759,Express the oil from an orange peel over the top of the drink,B-ACTION O O O O B-INGREDIENT I-INGREDIENT O O B-ACTION O O O
+112681,"Strain over crushed ice into a hurricane glass , top with the soda water , and add the garnish",B-ACTION O B-STATE B-INGREDIENT O O B-TOOL I-TOOL O B-ACTION O O B-INGREDIENT I-INGREDIENT O O B-ACTION O B-ACTION
+102888,"If possible , hold a pinch of chocolate powder over a match or lighter to sprinkle a bit of melted chocolate on top of the drink",O O O O O B-UNIT O B-INGREDIENT I-INGREDIENT O O B-TOOL O B-TOOL O B-ACTION O O O B-STATE B-INGREDIENT O O O O O
+109055,Add Silver Rum and raspberry juice,B-ACTION B-INGREDIENT I-INGREDIENT O B-INGREDIENT B-STATE
+105455,Garnish with a candied cherry,B-ACTION O O B-STATE B-GARNISH
+103633,Pour the blended cocktail into tall glasses,B-ACTION O B-STATE O O B-TOOL I-TOOL
+112741,"Holding the canister upright , de-gas it slowly into an angled cup",B-ACTION O B-TOOL O O O O O O O O B-TOOL
+115793,Top with the cherry and serve,B-ACTION O O B-INGREDIENT O B-ACTION
+112493,"Garnish with fennel fronds or dill , if using",B-ACTION O B-GARNISH I-GARNISH O B-GARNISH O O O
+112685,Prepare Old-Fashioned glass by charring a dime-sized piece of dark chocolate and 0.5 dollar-sized dried orange peel and capturing the smoke in the glass,B-ACTION B-TOOL I-TOOL O B-ACTION O B-SIZE B-UNIT O B-INGREDIENT I-INGREDIENT O B-QUANTITY B-SIZE B-STATE B-INGREDIENT I-INGREDIENT O O O O O O B-TOOL
+113786,Strain into a punch bag with crushed ice,B-ACTION O O B-TOOL I-TOOL O B-STATE B-INGREDIENT
+115225,"Strain into a small chilled cocktail or coupe glass , and top with the sweet herbal liqueur",B-ACTION O O O B-TEMPERATURE O O B-TOOL I-TOOL O O B-ACTION O O O B-INGREDIENT I-INGREDIENT
+104036,Squeeze a slice of lime into the drink for an extra burst of citrus flavor,B-ACTION O B-STATE O B-INGREDIENT O O O O O O O O O O
+110346,"Top with lemon lime soda , and stir",B-ACTION O B-INGREDIENT I-INGREDIENT I-INGREDIENT O O B-ACTION
+119582,TOP with prosecco and briefly stir,B-ACTION O B-INGREDIENT O O B-ACTION
+110644,Pour all ingredients into an ice filed shaker and shake to chill,B-ACTION O O O O B-INGREDIENT O B-TOOL O B-ACTION O O
+107152,Fill a Hitchhiker Glass with Baileys,B-ACTION O B-TOOL I-TOOL O B-INGREDIENT
+123543,"SHAKE all ingredients with ice and fine strain into chilled glass. *Special ingredient #1 : Port wine & sweet vermouth reduction made with 3 parts port wine and 1 part sweet vermouth , cook for 12 minutes on an induction hob or 18 minutes on a conventional hob with 2 cinnamon sticks",B-ACTION O O O O O B-ACTION I-ACTION O B-TEMPERATURE O O O O O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O O O B-QUANTITY B-UNIT O B-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O O O O O O O B-TOOL I-TOOL O O O O O B-UNIT B-TOOL O B-QUANTITY B-INGREDIENT I-INGREDIENT
+103339,"In a blender , combine 2 cups of crushed ice , 8 oz tequila , and 8 oz rum",O O B-TOOL O B-ACTION B-QUANTITY B-UNIT O B-STATE B-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT O O B-QUANTITY B-UNIT B-INGREDIENT
+119759,Place 2 thin orange slices in shaker LRB no need to muddle RRB,B-ACTION B-QUANTITY B-SIZE B-INGREDIENT B-STATE O B-TOOL O O O O B-ACTION O
+109304,Fill collins glass with ice,B-ACTION B-TOOL I-TOOL O B-INGREDIENT
+105833,Pour all ingredients into a stainless steel shaker over ice,B-ACTION O O O O B-TOOL I-TOOL I-TOOL O B-INGREDIENT
+102650,Juice 2 limes,B-ACTION B-QUANTITY B-INGREDIENT
+111108,Garnish with a lime wheel and raspberry skewer,B-ACTION O O B-GARNISH B-STATE O B-GARNISH B-TOOL
+115952,"Shake brandy , juice of lemon , and powdered sugar with ice and strain into a whiskey sour glass",B-ACTION B-INGREDIENT O O O B-INGREDIENT O O O B-INGREDIENT O B-INGREDIENT O B-ACTION O O B-INGREDIENT O B-TOOL
+105467,Fill the glass with 4 oz of ginger ale,B-ACTION O O O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT
+112643,"Strain into a tall glass , one-third full of ice",B-ACTION O O B-TOOL I-TOOL O O O O B-INGREDIENT
+101665,"Place the Nutella mixture , Baileys , and vodka in a cocktail shaker",B-ACTION O B-INGREDIENT I-INGREDIENT O B-INGREDIENT O O B-INGREDIENT O O O B-TOOL
+104248,"For an extra dramatic flair , place a sugar cube on top , ignite it , and serve with a straw",O O O O O O B-ACTION O B-INGREDIENT B-STATE O O O B-ACTION O O O B-ACTION O O B-TOOL
+102549,Stir the mixture until well combined and chilled,B-ACTION O O O O O O B-TEMPERATURE
+111826,Pour blue curacao in the base of your martini glass and carefully layer the mix over,B-ACTION B-INGREDIENT I-INGREDIENT O O O O O B-TOOL I-TOOL O B-ACTION I-ACTION O B-ACTION O
+102351,Fill a collins glass partway with ice,B-ACTION O B-TOOL I-TOOL O O B-INGREDIENT
+106215,Pour into a bitters bottle or small decanter with a tight-sealing lid,B-ACTION O O B-TOOL I-TOOL O B-TOOL I-TOOL O O O B-TOOL
+122983,POUR rum into ice-filled glass,B-ACTION O O O B-TOOL
+112713,"Whip shake first three ingredients with a small handful of crushed ice , until you can no longer hear the ice in the tin",B-ACTION I-ACTION O O O O O O B-UNIT O B-STATE B-INGREDIENT O O O O O O O O B-INGREDIENT O O B-TOOL
+117494,Select and pre-chill a PINEAPPLE SHELL LRB FROZEN RRB GLASS,B-ACTION O O O B-INGREDIENT B-STATE O B-STATE O B-TOOL
+103158,Pour in 2 oz of chocolate liqueur and stir well to combine the flavors,B-ACTION O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O B-ACTION O O B-ACTION O O
+106903,It is important that the cherries are well drained,O O O O O B-INGREDIENT O O B-STATE
+115172,"Typically , the Brooklyn is served without garnish but a brandied cherry or an orange twist wouldnt be out of place",O O O O O O O B-ACTION O O B-STATE B-GARNISH O O B-GARNISH B-STATE O O O O B-ACTION
+106913,Shake and strain into a ice-filled margarita glass,B-ACTION O B-ACTION O O O B-TOOL I-TOOL
+106214,"Once the whiskey has reached the desired flavor , strain out the fruits and spices and then bottle the whiskey",O O B-INGREDIENT O O O O O O B-ACTION O O O O B-INGREDIENT O O B-TOOL O B-INGREDIENT
+102706,"Strain the mixture into a glass over ice for a refreshing cocktail or pour it into a shot glass for a quick , flavorful shot",B-ACTION O O O O B-TOOL O B-INGREDIENT O O O O O B-ACTION O O O B-TOOL I-TOOL O O O O O B-TOOL
+108685,"Add Ciroc Vodka , peach schnapps , watermelon schnapps and lemon-lime soda",B-ACTION B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT
+111618,Rim edge of pint glass with lime juice and salt and red pepper flakes,B-ACTION O O B-TOOL I-TOOL O B-INGREDIENT B-STATE O B-INGREDIENT O B-INGREDIENT I-INGREDIENT B-STATE
+103353,"In a highball glass , add 2 oz of peppermint schnapps",O O B-TOOL I-TOOL O B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT
+102332,Top off the drink with cranberry juice,B-ACTION I-ACTION O O O B-INGREDIENT B-STATE
+113061,Garnish with lime wheel and fermented strawberry,B-ACTION O B-GARNISH B-STATE O B-STATE B-GARNISH
+107358,Garnish with a Slice of Apple,B-ACTION O O B-STATE O B-GARNISH
+105302,Garnish with lime wedges for an extra touch of tropical flair,B-ACTION O B-GARNISH B-STATE O O O O O O O
+101390,"In a shaker filled with ice , add 1.5 oz Canadian whisky , 1 tbsp grenadine syrup , and 1 oz cranberry juice",O O B-TOOL O O B-INGREDIENT O B-ACTION B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O O B-QUANTITY B-UNIT B-INGREDIENT B-STATE
+113782,"Pour all the ingredients over a large cube of ice in a rocks glass , stir to combine , then garnish",B-ACTION O O O O O B-SIZE B-STATE O B-INGREDIENT O O B-TOOL I-TOOL O B-ACTION O B-ACTION O O B-ACTION
+112353,"Combine rum , lemon juice , simple syrup and mint in a shaker with ice",B-ACTION B-INGREDIENT O B-INGREDIENT B-STATE O B-INGREDIENT I-INGREDIENT O B-INGREDIENT O O B-TOOL O B-INGREDIENT
+114374,"Before adding ice , dry-shake the sugar , egg and Port together to help dissolve the sugar",O B-ACTION B-INGREDIENT O O O B-INGREDIENT O B-INGREDIENT O B-INGREDIENT O O O B-ACTION O B-INGREDIENT
+112440,Garnish with a fresh orange peel and serve,B-ACTION O O O B-GARNISH I-GARNISH O B-ACTION
+101267,"In a blender , combine 2 scoops of ice cream , 1 cup of milk , and the frozen bananas",O O B-TOOL O B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT O O O B-STATE B-INGREDIENT
+110081,Fill the rimmed glass with ice and pour over orange juice,B-ACTION O B-STATE B-TOOL O B-INGREDIENT O B-ACTION O B-INGREDIENT B-STATE
+102133,Stir gently and enjoy the mystical blend,B-ACTION O O B-ACTION O O O
+110137,Add 1 oz Gin to the cocktail shaker,B-ACTION B-QUANTITY B-UNIT B-INGREDIENT O O O B-TOOL
+115832,Just mix the three ingredients one to one to one,O B-ACTION O O O O O O O O
+109161,Blend until a puree texture,B-ACTION O O B-STATE O
+100405,Add the ice cubes and blend to desired consistency,B-ACTION O B-INGREDIENT B-STATE O B-ACTION O O O
+110441,Light the 151!,B-ACTION O O
+113442,"Buzz until smooth , then chill in the fridge until very cold , roughly an hour",B-ACTION O B-STATE O O B-ACTION O O B-TOOL O O B-TEMPERATURE O O O O
+116002,Add the remaining ingredients and stir,B-ACTION O O O O B-ACTION
+106842,Squeeze lime LRB or lemon RRB twist over the drink to release its essences but do not drop twist into glass,B-ACTION B-INGREDIENT O O B-INGREDIENT O O O O O O O O O O O O B-ACTION O O B-TOOL
+111802,"In a separate shaking glass , combine vodka and kinky blue",O O B-ACTION B-TOOL I-TOOL O B-ACTION B-INGREDIENT O B-INGREDIENT I-INGREDIENT
+107183,Garnish with Chocolate Powder,B-ACTION O B-GARNISH I-GARNISH
+101413,Stir the ingredients thoroughly to combine,B-ACTION O O O O O
+103364,Squeeze the juice of one lime wedge into the shaker,B-ACTION O B-STATE O B-QUANTITY B-INGREDIENT B-STATE O O B-TOOL
+115876,"Just mix in the shots of rum , vodka , and tequila",O B-ACTION O O O O B-INGREDIENT O B-INGREDIENT O O B-INGREDIENT
+102366,"In a cocktail shaker , pour the dark rum , cranberry juice , and coconut cream over one cup of crushed ice",O O O B-TOOL O B-ACTION O B-INGREDIENT I-INGREDIENT O B-INGREDIENT B-STATE O O B-INGREDIENT I-INGREDIENT O O B-UNIT O B-STATE B-INGREDIENT
+100175,Michelle to each glass,B-INGREDIENT O O B-TOOL
+111881,Add vodka and prosecco to a chilled champagne flute,B-ACTION B-INGREDIENT O B-INGREDIENT O O B-TEMPERATURE B-TOOL I-TOOL
+115523,Do not let the wine come to a full simmer LRB or the liquid will reduce too much RRB,O O O O B-INGREDIENT O O O O B-ACTION O O O O O B-ACTION O O O
+110374,Pour over peach schnapps and pineapple vodka,B-ACTION O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT
+103181,"In a cocktail shaker filled with lots of ice , combine 2.5 oz white tequila , 1 oz grenadine syrup , and 1 oz lime juice",O O O B-TOOL O O O O B-INGREDIENT O B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O O B-QUANTITY B-UNIT B-INGREDIENT B-STATE
+105942,"In a mixing glass half-filled with ice cubes , pour the dry vermouth , gin , anise liqueur , and bitters",O O B-TOOL I-TOOL O O B-INGREDIENT B-STATE O B-ACTION O B-INGREDIENT I-INGREDIENT O B-INGREDIENT O B-INGREDIENT I-INGREDIENT O O B-INGREDIENT
+110462,"Make whipped cream by combining heavy whipping cream and Rum Chata , whisked until firm",B-ACTION B-STATE B-INGREDIENT O B-ACTION B-INGREDIENT I-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-ACTION O O
+102209,"In a highball glass almost filled with ice cubes , pour 2 oz peppermint schnapps , 0.5 oz blue curacao liqueur , and 5 oz lemon-lime soda",O O B-TOOL I-TOOL O O O B-INGREDIENT B-STATE O B-ACTION B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT I-INGREDIENT O O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT
+111055,Rim edge of martini glass with muddled jolly ranchers,B-ACTION O O B-TOOL I-TOOL O B-STATE B-INGREDIENT I-INGREDIENT
+113595,"Add ice , then shake again to chill",B-ACTION B-INGREDIENT O O B-ACTION O O O
+112288,"In a container , combine the mint-washed rum , mint-infused vermouth , malic acid solution and elderflower syrup , then refrigerate until ready to serve",O O B-TOOL O B-ACTION O O B-INGREDIENT O O B-INGREDIENT O B-INGREDIENT I-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O O B-ACTION O O O B-ACTION
+105874,Garnish with a twist of orange peel and a couple of fresh raspberries,B-ACTION O O B-STATE O B-GARNISH I-GARNISH O O O O O B-GARNISH
+108641,Cut prekese and rosemary sprigs into sections,B-ACTION B-INGREDIENT O B-INGREDIENT B-STATE O O
+105509,Pour 1.5 oz of vodka over ice in a Collins glass,B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT O B-INGREDIENT O O B-TOOL I-TOOL
+111875,Blend honeydew melon in a blender then pass through a strainer to catch juice,B-ACTION B-INGREDIENT I-INGREDIENT O O B-TOOL O O O O B-TOOL O O O
+102860,"Pour the liqueur into a clean bottle , seal it , and store it in a cool , dark place",B-ACTION O O O O O B-TOOL O B-ACTION O O O B-ACTION O O O B-TEMPERATURE O O O
+105306,"Pour 2 oz white rum , 2-3 dashes grenadine syrup , 0.75 oz coconut cream , 1.25 oz milk , 0.75 oz cream , and 0.75 oz apple juice into a cocktail shaker filled with ice cubes",B-ACTION B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT O O B-QUANTITY B-UNIT B-INGREDIENT B-STATE O O O B-TOOL O O B-INGREDIENT B-STATE
+102413,Pour the blended cocktail into a specialty glass,B-ACTION O O O O O O B-TOOL
+109987,Strain mix over crushed ice in rimmed glass and garnish with a lime wheel,B-ACTION O O B-STATE B-INGREDIENT O B-STATE B-TOOL O B-ACTION O O B-GARNISH B-STATE
+103409,Top with whipped cream for a creamy finish,B-ACTION O B-STATE B-INGREDIENT O O B-STATE O
+106842,Serve neat,B-ACTION O
+106658,Garnish with umeboshi or a lemon peel,B-ACTION O B-GARNISH O O B-GARNISH I-GARNISH
+111698,Shake off any excess,B-ACTION O O O
+106449,Garnish with a basil leaf and strawberry or your choice of seasonal fruits,B-ACTION O O B-GARNISH I-GARNISH O B-GARNISH O O O O O O
+108841,"To serve , fill glasses of choice with punch and garnish with apple slice",O O O B-ACTION B-TOOL O O O O O B-ACTION O B-GARNISH B-STATE
+104361,Top with a sprinkle of nutmeg if desired for an extra layer of warmth and flavor,B-ACTION O O B-UNIT O B-INGREDIENT O O O O O B-ACTION O O O O
+102005,Garnish with a mint leaf for a fresh touch,B-ACTION O O B-GARNISH I-GARNISH O O O O
+104368,Consume within two weeks,O O O O
+100884,"Pour the rums , Campari and sour mix into a cocktail shaker filled with ice",B-ACTION O B-INGREDIENT O B-INGREDIENT O B-INGREDIENT B-ACTION O O O B-TOOL O O B-INGREDIENT
+100638,"Add the creme de cassis to the bottom of a chilled Champagne flute , then top up with Champagne , using a bar spoon to float the champagne on top",B-ACTION O B-INGREDIENT I-INGREDIENT I-INGREDIENT O O O O O B-TEMPERATURE B-INGREDIENT B-TOOL O O B-ACTION O O B-INGREDIENT O B-ACTION O B-TOOL I-TOOL O B-ACTION O B-INGREDIENT O B-ACTION
+100247,"Combine light rum , lime juice , and simple syrup in a cocktail shaker",B-ACTION B-INGREDIENT I-INGREDIENT O B-INGREDIENT B-STATE O O B-INGREDIENT I-INGREDIENT O O O B-TOOL
+104798,"Add the Midori , sour mix and sprite , Give it a stir and serve",B-ACTION O B-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT O O O O B-ACTION O B-ACTION
+120598,POUR ingredients into pre-warmed glass and stir,B-ACTION O O O B-TOOL O B-ACTION
+122523,"If serving over cubed ice use this recipe : 1Â½ light white rum , Â¾ blue curaÃ§ao , Â¾ lime juice and Â½ sugar syrup",O B-ACTION O B-STATE B-INGREDIENT B-ACTION O O O O B-INGREDIENT I-INGREDIENT I-INGREDIENT O O B-INGREDIENT O O O B-INGREDIENT B-STATE O O O O
+100479,Place 2 large ice cubes in a rocks class,B-ACTION B-QUANTITY B-SIZE B-INGREDIENT B-UNIT O O O O
+102867,"In a martini shaker filled with ice , pour 1.5 oz of citrus vodka , 1 oz of coconut rum , 2 oz of pineapple juice , and 2 oz of orange juice",O O B-TOOL I-TOOL O O B-INGREDIENT O B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT B-STATE O O B-QUANTITY B-UNIT O B-INGREDIENT B-STATE
+121927,POUR the first 4 ingredients into pre-heated glass,B-ACTION O O O O O O B-TOOL
+101664,"Include 1 oz of coconut cream for a rich , creamy texture that balances the tartness of the pineapple juice",O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O O O O B-STATE O O O O O O O B-INGREDIENT B-STATE
+110112,Add vanilla vodka to mixing glass,B-ACTION B-INGREDIENT I-INGREDIENT O B-TOOL I-TOOL
+105023,The Chug : Drop the shot glass into the highball glass and then chug the drink as quickly as you can,O O O B-ACTION O B-TOOL I-TOOL O O B-TOOL I-TOOL O O O O O O O O O O
+114250,Fill with crushed ice - stir again and if any of the ice is above the drink drizzle it pink with a little extra crodial,B-ACTION O B-STATE B-INGREDIENT O B-ACTION O O O O O O B-INGREDIENT O O O O B-ACTION O O O O O O B-INGREDIENT
+113296,Add all of the ingredients to an ice-filled shaker,B-ACTION O O O O O O O B-TOOL
+114087,"Combine all ingredients , stir with ice , and strain into a chilled glass",B-ACTION O O O B-ACTION O B-INGREDIENT O O B-ACTION O O B-TEMPERATURE B-TOOL
+110000,Garnish with Pineapple and lime slices,B-ACTION O B-GARNISH O B-GARNISH B-STATE
+111209,"Using a melon baller , create melon balls and place in a shallow dish",O O B-INGREDIENT B-TOOL O O B-INGREDIENT I-INGREDIENT O B-ACTION O O B-TOOL I-TOOL
+112232,Top with Celery Air and a grating of nutmeg,B-ACTION O B-INGREDIENT I-INGREDIENT O O B-STATE O B-INGREDIENT
+101646,"Stir the mixture vigorously , allowing the glass to frost on the outside",B-ACTION O O O O B-ACTION O B-TOOL O O O O O
+105652,Shake with three-quarters of a glassful of broken ice until well chilled,B-ACTION O O O O O O B-STATE B-INGREDIENT O B-TEMPERATURE I-TEMPERATURE
+107873,Fine strain into a Rocks Glass and serve,B-ACTION I-ACTION O O B-TOOL I-TOOL O B-ACTION
+114293,"Shake ingredients with ice , and strain into the prepared glass",B-ACTION O O B-INGREDIENT O O B-ACTION O O O B-TOOL
+105602,"Peel the orange rind very close to the edge , avoiding the white pulp",B-ACTION O B-INGREDIENT I-INGREDIENT O O O O O O O O O O
+100688,Pour the creme de cassis into a wine glass filled with ice,B-ACTION O B-INGREDIENT I-INGREDIENT I-INGREDIENT O O B-TOOL I-TOOL O O B-INGREDIENT
+116708,"Add agave syrup and lime juice , then fill shaker with ice and shake for 1520 seconds until well-chilled",B-ACTION B-INGREDIENT I-INGREDIENT O B-INGREDIENT B-STATE O O B-ACTION B-TOOL O B-INGREDIENT O B-ACTION O O O O B-TEMPERATURE
+111622,Add a few shakes of beer salt and tabasco over opening,B-ACTION O O O O B-INGREDIENT I-INGREDIENT O B-INGREDIENT O O
+115632,Measure out 1 cup of the juice,B-ACTION O B-QUANTITY B-UNIT O O O
+106406,Add more ice and garnish with gardenias and/or slices of citrus fruit,B-ACTION O B-INGREDIENT O B-ACTION O B-GARNISH O B-STATE O B-GARNISH I-GARNISH
+119145,MIST chilled glass with spray or rinse of absinthe to coat the inside and set aside,B-ACTION B-TEMPERATURE B-TOOL O B-ACTION O B-ACTION O B-INGREDIENT O O O O O B-ACTION I-ACTION
+117145,"Lightly MUDDLE mint leaves with spirit in base of shaker LRB just enough to bruise RRB . LRB At this stage , if time allows , you should refrigerate the shaker , mint and spirit , and the glass in which the drink is to be served , for at least two hours. RRB Add other ingredients to shaker , SHAKE with ice and strain into glass filled with crushed ice",O B-ACTION B-INGREDIENT I-INGREDIENT O O O O O B-TOOL O O O O O O O O O O O O O O O O O O B-ACTION O B-TOOL O B-INGREDIENT O O O O O B-TOOL O O O O O O O O O O O O O O O B-ACTION O O O B-TOOL O B-ACTION O B-INGREDIENT O B-ACTION O B-TOOL O O B-STATE B-INGREDIENT
+103939,Garnish with either an orange wheel or a cherry,B-ACTION O O O B-GARNISH B-STATE O O B-GARNISH
+100398,"In a blender , combine coconut milk , pineapple juice , rum , sugar and ice",O O B-TOOL O B-ACTION B-INGREDIENT I-INGREDIENT O B-INGREDIENT B-STATE O B-INGREDIENT O B-INGREDIENT O B-INGREDIENT
+104651,,
+120815,POUR all ingredients in ice-filled glass and briefly STIR,B-ACTION O O O O B-TOOL O O B-ACTION
+103097,Add 1.25 oz creme de cacao,B-ACTION B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT I-INGREDIENT
+100088,"Add tequila , triple sec , and lime juice",B-ACTION B-INGREDIENT O B-INGREDIENT I-INGREDIENT O O B-INGREDIENT B-STATE
+106786,"Make Ice Blocks : In advance , prepare ice blocks by filling 6 , 4-ounce square plastic containers with water , two apple slices and one cinnamon stick each , and place in the freezer",B-ACTION B-INGREDIENT O O O O O B-ACTION B-INGREDIENT O O O B-QUANTITY O O B-TOOL I-TOOL I-TOOL O B-INGREDIENT O B-QUANTITY B-INGREDIENT B-STATE O B-QUANTITY B-INGREDIENT I-INGREDIENT O O O B-ACTION O O B-TOOL
+103855,"In a glass , combine equal parts whiskey and grapefruit soda",O O B-TOOL O B-ACTION O B-UNIT B-INGREDIENT O B-INGREDIENT I-INGREDIENT
+115859,"If you use the whole all spice and cloves , tie them in cheesecloth",O O B-ACTION O B-STATE B-INGREDIENT I-INGREDIENT O B-INGREDIENT O B-ACTION O O B-TOOL
+105848,Serve immediately and enjoy your fruity and energizing Vegas Bomb Shot,B-ACTION O O B-ACTION O O O O O O O
+100148,Pour orange liqueur in a shallow bowl ; put sugar in a saucer,B-ACTION B-INGREDIENT I-INGREDIENT O O B-TOOL I-TOOL O O B-INGREDIENT O O B-TOOL
+103739,Top off the drink with a splash of grenadine syrup for a sweet finish,B-ACTION I-ACTION O O O O B-UNIT O B-INGREDIENT I-INGREDIENT O O O O
+100653,"Add the grenadine syrup , which will sink to the bottom",B-ACTION O B-INGREDIENT I-INGREDIENT O O O O O O O
+111742,"In a separate blender , combine Island Punch Pucker , Blue Raspberry Vodka , Blue Curacao , and ice",O O B-ACTION B-TOOL O B-ACTION B-INGREDIENT I-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O O B-INGREDIENT
+111876,"Add vodka , raspberry liqueur , apple juice and orange juice to base of champagne flute",B-ACTION B-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT B-STATE O B-INGREDIENT B-STATE O O O B-TOOL I-TOOL
+101964,Place an orange slice on the rim of the glass,B-ACTION O B-INGREDIENT B-STATE O O O O O B-TOOL
+106267,"Using a whisk , stir briskly to ensure that everything is completely mixed together",B-ACTION O B-TOOL O B-ACTION O O O O O O O O O
+113039,Combine all ingredients in a sealed container for a minimum of 12 hours,B-ACTION O O O O B-TOOL I-TOOL O O O O O O
+123402,Prepare garnish of jelly Beans,B-ACTION I-ACTION O B-GARNISH I-GARNISH
+114209,Garnish with a line of citrus rind sails on a short stick. LRB And if that is not grandiloquent enough I will pretend I don't know what the word means RRB,B-ACTION O O O O B-GARNISH B-STATE O O O B-TOOL O O O O O O O O O O O O O O O O O O O O
+116687,Add the whisky and tea to a Collins glass with an ice spear or several large cubes and stir to combine,B-ACTION O B-INGREDIENT O B-INGREDIENT O O B-TOOL I-TOOL O O B-INGREDIENT O O O B-SIZE B-STATE O B-ACTION O O
+101798,Pour the creamy mixture into a glass and serve immediately,B-ACTION O B-STATE O O O B-TOOL O B-ACTION O
+102041,Pour 0.67 oz of gin and 0.33 oz of black sambuca over ice in a cocktail shaker,B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT O B-QUANTITY B-UNIT O O B-INGREDIENT O B-INGREDIENT O O O B-TOOL
+104326,"Combine 60 ml of dark rum , 60 ml of white rum , 120 ml of passion fruit juice , 60 ml of lime juice , and 7.5 ml of grenadine syrup in a cocktail shaker filled with ice",B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT B-STATE O B-QUANTITY B-UNIT O B-INGREDIENT B-STATE O O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O O O B-TOOL O O B-INGREDIENT
+103143,"Enjoy your Chocolate Vice immediately , savoring the warmth and richness",B-ACTION O O O O O O O O O O
+114044,"Combine the whiskey , lemon , bitters , and syrups together in a punch bowl over a large ice cube and stir until ingredients are integrated",B-ACTION O B-INGREDIENT O B-INGREDIENT O O O O B-INGREDIENT O O O B-TOOL I-TOOL O O B-SIZE B-INGREDIENT B-STATE O B-ACTION O O O O
+122071,Prepare garnish of chopped fruit,B-ACTION I-ACTION O B-STATE O
+107591,Stir all ingredients in an Ice-filled Mixing Glass,B-ACTION O O O O O B-TOOL I-TOOL
+112498,Garnish with a fresh elderflower,B-ACTION O O O B-GARNISH
+107803,Garnish with dried roses and a lemon zest LRB discard after use RRB,B-ACTION O B-STATE B-GARNISH O O B-GARNISH B-STATE O B-ACTION O O O
+109653,Serves 2,B-ACTION B-QUANTITY
+113097,"Add all of the ingredients to a mixing glass with ice , stir to chill , then strain into a rocks glass over ice",B-ACTION O O O O O O B-TOOL I-TOOL O B-INGREDIENT O B-ACTION O O O O B-ACTION O O B-TOOL I-TOOL O B-INGREDIENT
+115963,"You can either get drinking at this point or go and try and grab a few butterflies to finish , the choice really is yours",O O O O O O O O O B-ACTION O O O B-ACTION O O B-TOOL O O O O O O O O
+114810,Lightly shake all ingredients with crushed or pebble ice,B-ACTION I-ACTION O O O B-STATE O B-STATE B-INGREDIENT
+106888,Cook for 1 minute,B-ACTION O O O
+107308,Add Bulleit Bourbon to Shot Glass,B-ACTION B-INGREDIENT I-INGREDIENT O B-TOOL I-TOOL
+100728,Mix ingredients with ice in a cocktail shaker for 10 seconds,B-ACTION O O B-INGREDIENT O O O B-TOOL O O O
+112585,Fill the glass three-quarters full with crushed ice,B-ACTION O B-TOOL O O O B-STATE B-INGREDIENT
+106493,"Place peaches in a large , deep heatproof bowl and cover with boiling water",B-ACTION B-INGREDIENT O O O O O B-TOOL I-TOOL O B-ACTION O B-STATE B-INGREDIENT
+106418,"Serve immediately over ice , if you like , in a punch or martini glass",B-ACTION O O B-INGREDIENT O O O O O O O O O B-TOOL I-TOOL
+100093,"Set aside.Combine tequila , orange-flavored brandy , and lime juice in a cocktail shaker",B-ACTION O B-INGREDIENT O B-INGREDIENT I-INGREDIENT O O B-INGREDIENT B-STATE O O O B-TOOL
+101743,Shake well and strain the mixture into a cocktail glass,B-ACTION O O B-ACTION O O O O B-TOOL I-TOOL
+115250,"Stir with ice in a mixing glass until chilled , and strain into an ice-filled short glass",B-ACTION O B-INGREDIENT O O B-TOOL I-TOOL O B-TEMPERATURE O O B-ACTION O O O B-TOOL I-TOOL
+105794,"In a cocktail shaker , combine the citrus vodka , peach schnapps , strawberry daiquiri mix , and citrus soda",O O O B-TOOL O B-ACTION O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT I-INGREDIENT O O B-INGREDIENT I-INGREDIENT
+109660,"Stir ingredients together in a shot glass , and serve",B-ACTION O O O O B-TOOL I-TOOL O O B-ACTION
+103522,"Serve immediately and savor the tropical , nutty flavors",B-ACTION O O O O O O O O
+101668,This will keep your drink cold and refreshing for longer,O O O O O B-TEMPERATURE O O O O
+100145,"In a large punch bowl , combine cranberry juice concentrate , pink lemonade concentrate , limeade concentrate , white wine , club soda , and champagne",O O B-TOOL I-TOOL I-TOOL O B-ACTION B-INGREDIENT I-INGREDIENT I-INGREDIENT O O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O O B-INGREDIENT
+106807,Combine all ingredients in a shaker,B-ACTION O O O O B-TOOL
+110228,Place in refrigerator until set,B-ACTION O B-TOOL O O
+115717,"Place the vodka , Cointreau , lemon juice , and simple syrup in a cocktail shaker , fill it with ice , and shake until cold",B-ACTION O B-INGREDIENT O B-INGREDIENT O B-INGREDIENT B-STATE O O B-INGREDIENT I-INGREDIENT O O O B-TOOL O B-ACTION O O B-INGREDIENT O O B-ACTION O B-TEMPERATURE
+113578,"Stir all of the ingredients with ice to chill , then strain into a glass",B-ACTION O O O O O B-INGREDIENT O O O O B-ACTION O O B-TOOL
+102726,"In a cocktail shaker filled with ice , combine 1 oz Campari bitters , 0.75 oz vodka , and 1 dash of bitters",O O O B-TOOL O O B-INGREDIENT O B-ACTION B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT O O B-QUANTITY B-UNIT O B-INGREDIENT
+106093,Fine strain in a pre-chilled martini or coupe glass,B-ACTION I-ACTION O O O B-INGREDIENT O B-TOOL I-TOOL
+110448,Strain mix into prepared shot glass,B-ACTION O O O B-TOOL I-TOOL
+114024,Top with 4 dashes of Dale DeGroff Pimento Bitters,B-ACTION O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT I-INGREDIENT I-INGREDIENT
+100864,Pour all the ingredients into a cocktail shaker with ice cubes,B-ACTION O O O O O O B-TOOL O B-INGREDIENT B-STATE
+114148,Dry shake for a minute then add ice and shake for another 2 minutes,B-ACTION I-ACTION O O O O B-ACTION B-INGREDIENT O B-ACTION O O O O
+115912,"Pour all ingredients into shaker with ice cubes , shake , strain into chilled cocktail glass",B-ACTION O O O B-TOOL O B-INGREDIENT B-STATE O B-ACTION O B-ACTION O B-TEMPERATURE B-TOOL I-TOOL
+109014,Carefully float a thimble of non-alcoholic wine onto surface of cocktail,O B-ACTION O O O O B-INGREDIENT O O O O
+111461,Layer mix on top of red layer,B-ACTION O O O O O O
+106006,"Serve immediately and enjoy the creamy , fruity , and chocolaty flavors of your 8 th Birthday cocktail",B-ACTION O O B-ACTION O B-STATE O O O O O O O O O O O O
+111123,To a small empty bottle add about 10 pieces of bubble gum and fill with rum,O O O O B-TOOL B-ACTION O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O B-ACTION O B-INGREDIENT
+109241,Add all ingredients to a cocktail shaker except soda water and dry shake LRB no ice RRB,B-ACTION O O O O O B-TOOL O B-INGREDIENT I-INGREDIENT O B-ACTION I-ACTION O O B-INGREDIENT O
+103245,"Enjoy your Club Haus Cocktail immediately , savoring the fruity , fizzy , and refreshing flavors",B-ACTION O O O O O O O O O O O O O O O
+114022,Strain into a glass LRB no ice RRB and garnish,B-ACTION O O B-TOOL O O B-INGREDIENT O O B-ACTION
+105164,"Shake vigorously , until shaker is frosted over",B-ACTION O O O B-TOOL O B-STATE O
+101984,"Serve the drink in wine glasses , as you would with regular sparkling wine",B-ACTION O O O B-INGREDIENT B-TOOL O O O O O O B-STATE B-INGREDIENT
+119104,TOP with sparkling wine LRB or soda if you're cheap RRB,B-ACTION O B-STATE B-INGREDIENT O O B-INGREDIENT O O O O
+102643,Top off the glass with club soda,B-ACTION I-ACTION O B-TOOL O B-INGREDIENT I-INGREDIENT
+109944,Garnish with rim and serve,B-ACTION O O O B-ACTION
+114620,Add the sake and amaretto to a heat-resistant mug or glass,B-ACTION O B-INGREDIENT O B-INGREDIENT O O B-TOOL I-TOOL O B-TOOL
+101307,"Add 0.25 oz of coconut rum , 0.25 oz of blue curacao liqueur , 0.25 oz of coffee liqueur , and 0.25 oz of Irish cream to a cocktail shaker half-filled with ice cubes",B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O O O B-TOOL O O B-INGREDIENT B-STATE
+106760,Garnish with sprig of mint and a black cherry,B-ACTION O B-STATE O B-GARNISH O O B-GARNISH I-GARNISH
+104788,Pour 1.5 oz of mango rum into the glass,B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O O B-TOOL
+101842,Pour the blended mixture into a parfait glass,B-ACTION O B-STATE O O O B-TOOL I-TOOL
+104784,Top with tonic water and stir well,B-ACTION O B-INGREDIENT I-INGREDIENT O B-ACTION O
+103123,"In a cocktail shaker half-filled with ice cubes , combine 0.5 oz coffee liqueur , 0.5 oz Irish cream , 0.5 oz hazelnut liqueur , 0.5 oz dark creme de cacao , and 0.5 oz cream",O O O B-TOOL O O B-INGREDIENT B-STATE O B-ACTION B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT I-INGREDIENT O O B-QUANTITY B-UNIT B-INGREDIENT
+104989,"In a highball glass almost filled with ice cubes , stir together 3 oz of Irish cream , 2 oz of pepsi cola and 2 oz of milk",O O B-TOOL I-TOOL O O O B-INGREDIENT B-STATE O B-ACTION O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT
+115752,Pour in the rum,B-ACTION O O B-INGREDIENT
+110194,Strain mix into glass and garnish with a cherry,B-ACTION O O B-TOOL O B-ACTION O O B-GARNISH
+105217,"Garnish with a slice of peach , a lemon wedge , or a cherry for an extra touch of elegance",B-ACTION O O B-STATE O B-GARNISH O O B-GARNISH B-STATE O O O B-GARNISH O O O O O O
+111105,Add lemon slices and raspberries to base of pitcher,B-ACTION B-INGREDIENT B-STATE O B-INGREDIENT O O O B-TOOL
+103603,"Enjoy the crisp , minty , and refreshing flavors of the Dirty Ice-cap",B-ACTION O O O O O O O O O O O O
+116653,"Add rye whiskey , Dubonnet rouge , Cointreau and Peychauds bitters to a mixing glass with ice and stir until well-chilled",B-ACTION B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT O B-INGREDIENT I-INGREDIENT O O B-TOOL I-TOOL O B-INGREDIENT O B-ACTION O B-TEMPERATURE
+108475,Shake all the liquid ingredients and Mint with Ice,B-ACTION O O O O O B-INGREDIENT O B-INGREDIENT
+103380,"In a blender , combine 1.25 oz dark rum , 1 oz pineapple juice , 1 oz orange juice , 1 oz coconut cream , and half a cup of crushed ice",O O B-TOOL O B-ACTION B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT B-STATE O B-QUANTITY B-UNIT B-INGREDIENT B-STATE O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O O O O B-TOOL O B-STATE B-INGREDIENT
+103688,"Serve the Dubliner cocktail right away and enjoy its rich , smooth flavors",B-ACTION O O O O O O B-ACTION O O O B-STATE O
+106751,Garnish with brandied cherries,B-ACTION O B-STATE B-GARNISH
+116572,"Add the mint leaves , lime juice and simple syrup into a Collins glass and press the leaves gently with a muddler",O O B-INGREDIENT I-INGREDIENT O B-INGREDIENT B-STATE O B-INGREDIENT I-INGREDIENT O O O B-TOOL O B-ACTION O B-INGREDIENT O O O B-TOOL
+105946,This raspberry liqueur introduces a touch of sweetness and helps achieve the signature dark purple coloration,O B-INGREDIENT I-INGREDIENT O O O O O O O O O O O O O
+109889,Garnish with an apple slice and ground cinnamon,B-ACTION O O B-GARNISH B-STATE O B-STATE B-GARNISH
+109751,Set light the concoction in the cocktail glass and start to drink through a straw LRB this drink should be drunk in one RRB,O B-ACTION O O O O B-TOOL I-TOOL O O O O O O B-TOOL O O O O O O O O O
+122193,POUR all ingredients into a preheated glass and briefly stir,B-ACTION O O O O B-TEMPERATURE B-TOOL O O B-ACTION
+101163,Combine Ingredients : Pour 2 oz of white rum and 4 oz of ginger beer into a highball glass almost filled with ice cubes,B-ACTION O O B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O O B-TOOL I-TOOL O O O B-INGREDIENT B-STATE
+102694,Strain into a large glass and top with milk,B-ACTION O O B-TOOL I-TOOL O B-ACTION O B-INGREDIENT
+112143,"Add ice LRB preferably Kold-Draft cubes RRB and stir until chilled , adding more ice as needed",B-ACTION B-INGREDIENT O O B-TOOL B-STATE O O B-ACTION O B-TEMPERATURE O O O B-INGREDIENT O O
+112272,Extinguish flame and serve,B-ACTION O O B-ACTION
+116338,Pour the tequila and orange juice into glass over ice,B-ACTION O B-INGREDIENT O B-INGREDIENT B-STATE O B-TOOL O B-INGREDIENT
+103247,"Add a dash of grenadine syrup for a sweet , colorful finish",B-ACTION O B-UNIT O B-INGREDIENT I-INGREDIENT O O O O O O
+103440,Enjoy your Creme Dream Cocktail immediately,B-ACTION O O O O O
+104543,Pour the mixture over ice in a highball glass,B-ACTION O O O B-INGREDIENT O O B-TOOL I-TOOL
+112531,"Add ice , and shake vigorously",B-ACTION B-INGREDIENT O O B-ACTION O
+108947,Garnish with crushed candy canes LRB optional RRB,B-ACTION O B-STATE B-GARNISH I-GARNISH O O O
+104046,Garnish with grated orange zest for an aromatic touch,B-ACTION O B-STATE B-GARNISH B-STATE O O O O
+123008,Add ingredients and STIR,B-ACTION O O B-ACTION
+103959,"The highball glass is ideal as it provides enough space for the mix of soda and tonic , enhancing the drinks refreshing qualities",O B-TOOL I-TOOL O O O O O O O O O O O B-INGREDIENT O B-INGREDIENT O O O O O O
+101400,Garnish with a sprinkling of chocolate shavings,B-ACTION O O O O B-GARNISH I-GARNISH
+112974,Combine all ingredients and stir to integrate,B-ACTION O O O B-ACTION O O
+101787,"In a cocktail shaker , combine 1.5 oz white rum , 0.5 oz coconut rum , 1 oz lime juice , 2 oz passion fruit juice , and 0.5 oz pineapple syrup",O O O B-TOOL O B-ACTION B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT B-STATE O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT B-STATE O O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT
+102461,Sprinkle with a light dusting of nutmeg,B-ACTION O O O O O B-INGREDIENT
+112057,Pour over vodka and coffee liqueur and top with eggnog,B-ACTION O B-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-ACTION O B-INGREDIENT
+116019,Straight : Pour all ingredients into mixing glass with ice cubes,O O B-ACTION O O O B-TOOL I-TOOL O B-INGREDIENT B-STATE
+110257,Garnish with an orange twist and a cherry,B-ACTION O O B-GARNISH B-STATE O O B-GARNISH
+110258,Stir all ingredients with ice,B-ACTION O O O B-INGREDIENT
+104485,"Serve immediately and enjoy the fruity , refreshing flavors of your Jaqed Up Screwdriver cocktail",B-ACTION O O B-ACTION O O O O O O O O O O O
+100134,"Chill for at least 1 hour and up to 24 hours.Just before serving , add prosecco to the pitcher",B-ACTION O O O O O O O O O O O O O B-ACTION B-INGREDIENT O O B-TOOL
+105155,"In a cocktail shaker , muddle the mint leaves to release their oils",O O O B-TOOL O B-ACTION O B-INGREDIENT I-INGREDIENT O O O O
+120660,FINE STRAIN into third shot glass,B-ACTION I-ACTION O O B-TOOL I-TOOL
+120996,"Prepare garnish of elderflower blossom when in season , mint sprig bouquet & lime slice",B-ACTION I-ACTION O B-GARNISH I-GARNISH O O O O B-GARNISH B-STATE I-STATE O B-GARNISH B-STATE
+112639,"Add soda water to the bottom of a chilled Collins glass , then fine-strain three-quarters of the shaken ingredients over the soda water",B-ACTION B-INGREDIENT I-INGREDIENT O O O O O B-TEMPERATURE B-TOOL I-TOOL O O B-ACTION O O O O O O O B-INGREDIENT I-INGREDIENT
+113173,Double strain into a rocks glass filled with fresh ice,B-ACTION I-ACTION O O B-TOOL I-TOOL O O O B-INGREDIENT
+106750,Gently float the Laphroaig on top of the cocktail,O B-ACTION O B-INGREDIENT O B-ACTION O O O
+111227,Top with hot red wine and drop in slice of blood orange,B-ACTION O B-TEMPERATURE B-INGREDIENT I-INGREDIENT O B-ACTION O B-STATE O B-INGREDIENT I-INGREDIENT
+104532,"Enjoy the light , refreshing taste of your Jose and Ginger cocktail",B-ACTION O O O O O O O O O O O
+112689,Add ice and shake gently until chilled,B-ACTION B-INGREDIENT O B-ACTION O O B-TEMPERATURE
+100337,"Combine frozen lemonade concentrate , gin , ice , ice cream , and strawberries in a blender",B-ACTION B-STATE B-INGREDIENT I-INGREDIENT O B-INGREDIENT O B-INGREDIENT O B-INGREDIENT I-INGREDIENT O O B-INGREDIENT O O B-TOOL
+116235,"Slowly shake in a shaker with ice , strain into a square whiskey glass",O B-ACTION O O B-TOOL O B-INGREDIENT O B-ACTION O O B-TOOL I-TOOL I-TOOL
+118092,"When sure fruit juice is fully extracted and the sugar dissolved , transfer the muddled fruit and sugar into serving glass LRB preferably a 30 cl / 10 oz highball glass RRB",O O O O O O O O O B-INGREDIENT B-STATE O B-ACTION O O O O B-INGREDIENT O B-TOOL I-TOOL O O O B-QUANTITY B-UNIT O B-QUANTITY B-UNIT B-TOOL I-TOOL O
+107530,"Add the Ciroc , Elderflower Cordial and Lemon",B-ACTION O B-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT
+110233,Strain mix into shot glass and top with whipped cream and pumpkin spice,B-ACTION O O B-TOOL I-TOOL O B-ACTION O B-STATE B-INGREDIENT O B-INGREDIENT I-INGREDIENT
+123077,Prepare garnish of split Luxardo Maraschino Cherry on rim,B-ACTION I-ACTION O O B-GARNISH I-GARNISH I-GARNISH O O
+104859,Pour 1 oz of vodka over a few ice cubes in a highball glass,B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT O O O B-INGREDIENT B-STATE O O B-TOOL I-TOOL
+113842,"Fill a Collins glass with crushed ice , then strain the contents of the shaker into the glass",B-ACTION O B-TOOL I-TOOL O B-STATE B-INGREDIENT O O B-ACTION O O O O B-TOOL O O B-TOOL
+102061,Top the mixture with a splash of lemonade,B-ACTION O O O O B-UNIT O B-INGREDIENT
+101529,"Add 1.5 oz bourbon whiskey , 3 oz apricot nectar , and 0.5 oz lime juice to a tall glass filled with ice cubes",B-ACTION B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O O B-QUANTITY B-UNIT B-INGREDIENT B-STATE O O B-TOOL I-TOOL O O B-INGREDIENT B-STATE
+104463,"Serve immediately and enjoy the creamy , tropical flavors of your Jamaican Bahama Mama cocktail",B-ACTION O O B-ACTION O B-STATE O O O O O O O O O
+103193,"Serve your Citron and Sprite Cocktail immediately , enjoying the crisp and zesty flavors",B-ACTION O O O O O O O O O O O O O
+114082,Shake until chilled and foamy ; strain into chilled glass and garnish,B-ACTION O B-TEMPERATURE O O O B-ACTION O B-TEMPERATURE B-TOOL O B-ACTION
+103864,"Serve immediately and enjoy the unique , frothy texture and balanced flavors of the Froth Blower",B-ACTION O O B-ACTION O O O B-STATE O O O O O O O O
+102214,"Serve immediately and enjoy the tropical , fruity flavors of the Blue Heaven",B-ACTION O O B-ACTION O O O O O O O O O
+102709,Add 46 oz of apple juice and 32 oz of orange juice to the mix,B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT B-STATE O B-QUANTITY B-UNIT O B-INGREDIENT B-STATE O O O
+111384,Pour mix into glass and garnish with cherry,B-ACTION O O B-TOOL O B-ACTION O B-GARNISH
+103722,"The drink should have a frothy layer on top , adding a touch of elegance and texture",O O O O O B-STATE O O O O O O O O O O O
+106344,Pour the gin and lime juice into an ice-filled old-fashioned glass,B-ACTION O B-INGREDIENT O B-INGREDIENT B-STATE O O O O B-TOOL
+115886,Pour all ingredients into a glass over ice and stir with a bar spoon,B-ACTION O O O O B-TOOL O B-INGREDIENT O B-ACTION O O B-TOOL I-TOOL
+105648,Add one part citrus soda to the glass,B-ACTION B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O O B-TOOL
+105147,Serve immediately and enjoy the tropical layered delight,B-ACTION O O B-ACTION O O O O
+100108,Salt the rims of 2 large margarita glasses,B-INGREDIENT O O O O B-TOOL I-TOOL I-TOOL
+115676,Stir gently for the sunset gradient effect,B-ACTION O O O O O O
+101549,Serve immediately and enjoy this creamy and refreshing delight!,B-ACTION O O B-ACTION O B-STATE O O O
+107713,Add all ingredients to an Ice-filled Rocks Glass,B-ACTION O O O O O B-TOOL I-TOOL
+116667,"Add the whiskey and sugar to the heated glass , fill with the coffee , and stir",B-ACTION O B-INGREDIENT O B-INGREDIENT O O B-TEMPERATURE B-TOOL O B-ACTION O O B-INGREDIENT O O B-ACTION
+100559,Blend until thick and smooth.Salt the rims of 2 large margarita glasses,B-ACTION O O O O O O O B-QUANTITY B-TOOL I-TOOL I-TOOL
+100372,Beat eggs and lime zest in a large bowl using an electric mixer until light and fluffy,B-ACTION B-INGREDIENT O B-INGREDIENT B-STATE O O B-TOOL I-TOOL O O B-TOOL I-TOOL O O O B-STATE
+120547,SHAKE first 7 ingredients with ice and fine strain into chilled glass,B-ACTION O B-QUANTITY O O B-INGREDIENT O B-ACTION I-ACTION O B-TEMPERATURE B-TOOL
+117981,Prepare garnish of dehydrated lemon slice wheel with 1 drop of sesame oil on top for aromatics,B-ACTION I-ACTION O B-STATE B-GARNISH B-STATE I-STATE O B-QUANTITY B-ACTION O B-GARNISH I-GARNISH O B-ACTION O O
+111581,Label with unicorn sticker if desired,B-ACTION O O O O O
+104310,"Serve warm , garnished with a lemon slice if desired",B-ACTION B-TEMPERATURE O B-ACTION O O B-GARNISH B-STATE O O
+109840,Add two ounces of Smirnoff,B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT
+100927,Strain into Collins glass and fill with ginger beer,B-ACTION O B-TOOL I-TOOL O B-ACTION O B-INGREDIENT I-INGREDIENT
+100734,Then fill with orange juice,O B-ACTION O B-INGREDIENT B-STATE
+103810,Ignite the Flame : Carefully ignite the rum and swirl the glass to lightly melt the sugar with the flame,B-ACTION O O O O B-ACTION O B-INGREDIENT O B-ACTION O B-TOOL O O B-STATE O B-INGREDIENT O O O
+110466,Cover with cling wrap,B-ACTION O B-TOOL I-TOOL
+103214,Shake the Clamato juice to mix well,B-ACTION O B-INGREDIENT B-STATE O O O
+115755,"Pitcher variation LRB 8 servings RRB : In a pitcher , combine 2.5 cups whole milk , 2 cups bourbon whiskey , 0.5 cup simple syrup , and 1.5 tablespoons vanilla extract",B-TOOL O O B-QUANTITY B-UNIT O O O O B-TOOL O B-ACTION B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT O O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT
+101829,"Serve immediately and enjoy the creamy , frosty flavors",B-ACTION O O B-ACTION O B-STATE O O O
+102357,Carefully layer 1.5 oz of gin on top of the blue curacao,O B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT O B-ACTION O O B-INGREDIENT I-INGREDIENT
+100414,"Place thumb over top of bottle , and gently turn upside-down and back up to combine.Serve with a lime wedge in the opening of the bottle , if desired",B-ACTION O O O O B-TOOL O O O O O O O O O O O O B-INGREDIENT B-STATE O O O O O B-TOOL O O O
+109154,Top with Prosecco and garnish with a slice of lime,B-ACTION O B-INGREDIENT O B-ACTION O O B-STATE O B-GARNISH
+108380,Add the first two ingredients into an Ice-filled Highball Glass,B-ACTION O O O O O O O B-TOOL I-TOOL
+100416,"Fill a chilled 12-ounce glass with ice cubes ; pour in orange juice mixture.Slowly pour in the grenadine , and allow it to settle to the bottom of the glass LRB be patient RRB",B-ACTION O B-TEMPERATURE O B-TOOL O B-INGREDIENT B-STATE O B-ACTION O B-INGREDIENT I-INGREDIENT O B-ACTION O O B-INGREDIENT O O B-ACTION O O O O O O O O B-TOOL O O O O
+104170,"Add 60 ml of gin , 15 ml of elderflower liqueur , 30 ml of fresh lemon juice , and 15 ml of honey syrup to the glass",O B-QUANTITY B-UNIT O B-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O O B-INGREDIENT B-STATE O O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O O B-TOOL
+102433,"In a cocktail shaker half-filled with cracked ice , combine 2 oz of brandy , 0.5 oz of peach brandy , 0.5 oz of raspberry liqueur , 0.5 oz of lemon juice , and 4 dashes of orange bitters",O O O B-TOOL O O B-STATE B-INGREDIENT O B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT B-STATE O O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT
+113302,"Shake until chilled , about 15 seconds",B-ACTION O B-TEMPERATURE O O O O
+101282,Fill the glass with 2 oz cranberry juice,B-ACTION O B-TOOL O B-QUANTITY B-UNIT B-INGREDIENT B-STATE
+120826,"POUR all ingredients into chilled glass , briefly stir and fill glass with ice",B-ACTION O O O B-TEMPERATURE B-TOOL O O B-ACTION O B-ACTION B-TOOL O B-INGREDIENT
+101874,Pour in 0.67 oz vodka and 0.67 oz banana liqueur,B-ACTION O B-QUANTITY B-UNIT B-INGREDIENT O B-QUANTITY B-UNIT B-INGREDIENT I-INGREDIENT
+113362,Combine all of the ingredients in a shaker and dry shake,B-ACTION O O O O O O B-TOOL O B-ACTION I-ACTION
+111456,Add a dash or two of tobacco,B-ACTION O B-UNIT O B-QUANTITY O B-INGREDIENT
+105017,Stir once to combine the ingredients,B-ACTION O O O O O
+101222,Fill the rest of the glass with orange juice,B-ACTION O O O O B-TOOL O B-INGREDIENT B-STATE
+104171,The Fizz Factor : Top off your cocktail with a dose of prosecco for that effervescent touch,O O O O B-ACTION I-ACTION O O O O O O B-INGREDIENT O O O O
+107896,Stir gently to combine and serve,B-ACTION O O B-ACTION O B-ACTION
+113440,"Muddle the lemon wedge with the Demerara syrup , expressing the lemon juice and oils into the syrup",B-ACTION O B-INGREDIENT B-STATE O O B-INGREDIENT I-INGREDIENT O O O B-INGREDIENT B-STATE O O O O B-INGREDIENT
+100363,"Cover and let steep for 5 minutes.Remove tea bags and stir in apple cider , rum , brown sugar , and 2 cinnamon sticks",B-ACTION O B-ACTION I-ACTION O O O B-INGREDIENT I-INGREDIENT O B-ACTION O B-INGREDIENT I-INGREDIENT O B-INGREDIENT O B-INGREDIENT I-INGREDIENT O O B-QUANTITY B-INGREDIENT I-INGREDIENT
+114642,"If youre serving it cold , shake all the ingredients with ice and strain into an ice-filled tall glass",O O O O B-TEMPERATURE O B-ACTION O O O O B-INGREDIENT O B-ACTION O O O B-TOOL I-TOOL
+113281,"Add all of the ingredients to a shaker with ice , shake to chill , and strain into glass",B-ACTION O O O O O O B-TOOL O B-INGREDIENT O B-ACTION O B-TEMPERATURE O O B-ACTION O B-TOOL
+112954,"Combine all ingredients , except for the soda , in a tin with ice and shake for 7 seconds",B-ACTION O O O O O O B-INGREDIENT O O O B-TOOL O B-INGREDIENT O B-ACTION O O O
+112662,"Add the tequila , lime juice and a pinch of salt into a Collins glass over ice",B-ACTION O B-INGREDIENT O B-INGREDIENT B-STATE O O B-UNIT O B-INGREDIENT O O B-TOOL I-TOOL O B-INGREDIENT
+104246,"Serve immediately and enjoy the rich , smooth taste of the Hells Kitchen Cocktail",B-ACTION O O B-ACTION O O O B-STATE B-ACTION O O O O O
+106275,"Add the tequila and pineapple juice , then fill the shaker with ice",B-ACTION O B-INGREDIENT O B-INGREDIENT B-STATE O O B-ACTION O B-TOOL O B-INGREDIENT
+116506,Gently remove the ears from the chocolate bunny and set aside,O B-ACTION O O O O B-INGREDIENT I-INGREDIENT O B-ACTION I-ACTION
+103525,"Serve the layered drink immediately , and enjoy the rich , bold flavors as they blend together with each sip",B-ACTION O O O O O O B-ACTION O O O O O O O O O O O O
+103840,"Enjoy the French Connection right away , savoring its smooth and rich taste",B-ACTION O O O O O O O O B-STATE O O O
+101120,"Use a fine-mesh strainer to filter out the spices and orange , pouring the liquid into a pitcher",B-ACTION O B-TOOL I-TOOL O B-ACTION O O O O B-INGREDIENT O O O O O O B-TOOL
+102523,"Add 1 tsp of grenadine syrup , letting it sink to the bottom for a beautiful layered effect",B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O O O O O O O O O O O O
+107049,Place lime and orange wedges in a thick-walled cocktail glass and gently muddle,B-ACTION B-INGREDIENT O B-INGREDIENT B-STATE O O O B-TOOL I-TOOL O O B-ACTION
+103249,Garnish with a slice of starfruit for a tropical touch,B-ACTION O O B-STATE O B-GARNISH O O O O
+115990,"Dry shake ingredients to emulsify , add ice , shake and served straight up",B-ACTION I-ACTION O O O O B-ACTION B-INGREDIENT O B-ACTION O B-ACTION O O
+113346,"Double strain the cocktail into a coupe , top with the sparkling wine , and garnish the frothy top with a spritz of Angostura bitters LRB the bar uses a blend of cassis and bitters to spritz RRB",B-ACTION I-ACTION O O O O B-TOOL O B-ACTION O O B-STATE B-INGREDIENT O O B-ACTION O B-STATE B-ACTION O O O O B-GARNISH I-GARNISH O O O O O B-ACTION O O O B-GARNISH O O O
+110665,Layer Irish cream on top of the coffee liqueur,B-ACTION B-INGREDIENT I-INGREDIENT O O O O B-INGREDIENT I-INGREDIENT
+109108,"Combine the Whiskey , Schnapps , and juice in a Collins glass filled with ice",B-ACTION O B-INGREDIENT O B-INGREDIENT O O O O O B-TOOL I-TOOL O O B-INGREDIENT
+105758,Top off the glass with lemonade,B-ACTION I-ACTION O B-TOOL O B-INGREDIENT
+102978,Add a pinch of salt directly into the drink if you prefer a saltier taste,B-ACTION O B-UNIT O B-INGREDIENT O O O O O O O O O O
+102951,Pour 2 oz of bourbon whiskey into the glass and stir well to mix with the mint and sugar,B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O O B-TOOL O B-ACTION O O B-ACTION O O B-INGREDIENT O B-INGREDIENT
+101205,Serve immediately and enjoy the bold and balanced flavors,B-ACTION O O B-ACTION O O O O O
+102507,Mix well and pour the cocktail into a glass filled with ice,B-ACTION O O B-ACTION O O O O B-TOOL O O B-INGREDIENT
+100035,Garnish with a sprinkle of pumpkin pie spice,B-ACTION O O B-UNIT O B-GARNISH I-GARNISH I-GARNISH
+100565,Remove from heat and let syrup steep for 30 minutes.Pour syrup into a sterilized glass jar through a mesh strainer to remove rosemary leaves ; let cool,B-ACTION O O O B-ACTION O B-ACTION O O O O O O O B-TOOL I-TOOL O O B-TOOL I-TOOL O O B-INGREDIENT I-INGREDIENT O B-ACTION I-ACTION
+111696,Strain the mix over and add lemon lime soda,B-ACTION O O O O B-ACTION B-INGREDIENT I-INGREDIENT I-INGREDIENT
+106190,"Gently squeeze an orange twist or slice over the glass , then add it as a garnish",O B-ACTION O B-INGREDIENT B-STATE O B-STATE O O B-TOOL O O B-ACTION O O O B-ACTION
+105805,Pour a 2-count of grenadine syrup into the glass,B-ACTION O O O B-INGREDIENT I-INGREDIENT O O B-TOOL
+115535,"Make the homemade whipped cream , making sure to whip to soft peaks",B-ACTION O O B-STATE B-INGREDIENT O O O O B-ACTION O O O
+105007,Stir thoroughly until the mixture is well chilled and combined,B-ACTION O O O O O B-TEMPERATURE I-TEMPERATURE O O
+112452,"Pour the coconut milk into a separate large container , then add the cocktail mixture",B-ACTION O B-INGREDIENT I-INGREDIENT O O O B-TOOL I-TOOL O O B-ACTION O O O
+108013,Add all ingredients into a mixing glass full of cubed ice,B-ACTION O O O O B-TOOL I-TOOL O O B-STATE B-INGREDIENT
+112586,Top up with grapefruit soda,B-ACTION O O B-INGREDIENT I-INGREDIENT
+104640,Add 2 cups of grain alcohol to the mixture,B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O O O
+105165,Serve with a sparkling wine sidecar,B-ACTION O O B-STATE B-INGREDIENT I-INGREDIENT
+107299,Garnish with a Grapefruit Wedge,B-ACTION O O B-GARNISH B-STATE
+103125,Place a cocktail glass in the freezer to chill while you prepare the drink,B-ACTION O B-TOOL I-TOOL O O B-TOOL O O O O B-ACTION O O
+102742,Moisten the rim of the glass with a bit of cherry brandy for an extra burst of flavor,B-ACTION O O O O B-TOOL O O O O B-INGREDIENT I-INGREDIENT O O O O O O
+110022,Blend watermelon until smooth,B-ACTION B-INGREDIENT O B-STATE
+102931,Fill the shaker with a handful of ice,B-ACTION O B-TOOL O O B-UNIT O B-INGREDIENT
+105305,Serve immediately and enjoy the creamy vanilla delight,B-ACTION O O B-ACTION O B-STATE B-INGREDIENT I-INGREDIENT
+108352,Garnish with two Lime Wedges,B-ACTION O B-QUANTITY B-GARNISH B-STATE
+116019,Strain in chilled martini cocktail glass,B-ACTION O B-TEMPERATURE B-INGREDIENT B-TOOL I-TOOL
+121065,POUR grenadine into centre of cocktail which should sink to form a red layer in base of glass,B-ACTION B-INGREDIENT O O O O O O O O O O O B-ACTION O O O B-TOOL
+103960,Place a large ice cube in the glass,B-ACTION O B-SIZE B-INGREDIENT B-STATE O O B-TOOL
+107917,Add crushed ice and churn,B-ACTION B-STATE B-INGREDIENT O B-ACTION
+111911,Pour over vanilla pudding mix,B-ACTION O B-INGREDIENT I-INGREDIENT I-INGREDIENT
+106184,Simmer for 5 minutes,B-ACTION O O O
+115995,"Add the lime , falernum , and bitters to a rocks glass",B-ACTION O B-INGREDIENT O B-INGREDIENT O O B-INGREDIENT O O B-TOOL I-TOOL
+103884,Add a handful of shaved ice,B-ACTION O B-UNIT O B-STATE B-INGREDIENT
+112001,"In an ice filled glass combine vodka , grand marnier and orange juice",O O B-INGREDIENT O B-TOOL B-ACTION B-INGREDIENT O B-INGREDIENT I-INGREDIENT O B-INGREDIENT B-STATE
+102384,Discard the lemon,B-ACTION O B-INGREDIENT
+101541,Serve immediately and enjoy this smooth and citrusy delight!,B-ACTION O O B-ACTION O B-STATE O O O
+104710,Then add 1.5 oz Jagermeister,O B-ACTION B-QUANTITY B-UNIT B-INGREDIENT
+102776,"Add a dash of grenadine syrup to the glass , allowing it to settle",B-ACTION O B-UNIT O B-INGREDIENT I-INGREDIENT O O B-TOOL O B-ACTION O O O
+100164,Dip into sanding sugar to coat the rims.Divide Champagne among the flutes,B-ACTION O B-STATE B-INGREDIENT O B-ACTION O O B-INGREDIENT O O B-TOOL
+113100,"Shake all of the ingredients with ice , then strain into a Collins glass filled with crushed ice",B-ACTION O O O O O B-INGREDIENT O O B-ACTION O O B-TOOL I-TOOL O O B-STATE B-INGREDIENT
+106443,Lightly drizzle ounce caramel syrup webbing inside the glass,O B-ACTION B-UNIT B-INGREDIENT I-INGREDIENT O O O B-TOOL
+110786,Layer melon liqueur over the back of a spoon,B-ACTION B-INGREDIENT I-INGREDIENT O O O O O B-TOOL
+103076,Pour the blended mixture into a cocktail glass,B-ACTION O B-STATE O O O B-TOOL I-TOOL
+107506,Add all the ingredients to a mixing glass full with Ice,B-ACTION O O O O O B-TOOL I-TOOL O O B-INGREDIENT
+110235,Follow package instructions to make white hot chocolate,O O O O O O B-TEMPERATURE B-INGREDIENT
+103708,Slowly layer the vodka on top of the coffee liqueur,O B-ACTION O B-INGREDIENT O O O O B-INGREDIENT I-INGREDIENT
+108743,Shake the rest of the ingredients except the Tonic Water in an ice-filled shaker,B-ACTION O B-ACTION O O O O O B-INGREDIENT O O O O B-TOOL
+116354,Discard orange twist,B-ACTION B-INGREDIENT B-STATE
+106880,Juice the oranges and lemons,B-ACTION O B-INGREDIENT O B-INGREDIENT
+103972,"Pour 0.75 oz of vodka , rum , gin , triple sec , and raspberry liqueur over the ice",B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT O B-INGREDIENT O B-INGREDIENT O B-INGREDIENT I-INGREDIENT O O B-INGREDIENT I-INGREDIENT O O B-INGREDIENT
+106421,Fill with 4 ounces cola and gently stir,B-ACTION O B-QUANTITY B-UNIT B-INGREDIENT O B-ACTION I-ACTION
+106533,"If you used a match to light the fire , blow the match out",O O O O B-TOOL O B-ACTION O O O B-ACTION O B-TOOL O
+103503,"Enjoy the creamy , rich flavors of the Dirty Russian",B-ACTION O B-STATE O O O O O O O
+110136,Drizzle in strawberry liqueur,B-ACTION O B-INGREDIENT I-INGREDIENT
+113673,"Using cheesecloth , suspend the five whole lemons LRB not the zested ones RRB in the jar above the alcohol , taking care not to let them touch the liquid",B-ACTION B-TOOL O B-ACTION O O B-STATE B-INGREDIENT O O O O O O O O B-TOOL O O O O O O O O O O O O O
+120825,Prepare garnish of mint sprigs bouquet and Luxardo Maraschino Cherries,B-ACTION I-ACTION O B-GARNISH B-STATE I-STATE O B-GARNISH I-GARNISH I-GARNISH
+102160,Add 8 oz of cranberry juice to the glass and stir well,B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT B-STATE O O B-TOOL O B-ACTION O
+105009,Drizzle 1-2 tsp of chocolate sauce over the top to taste,B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT O O B-ACTION O B-ACTION
+102540,"Serve immediately and enjoy the crisp , refreshing taste of the Bulls Eye!",B-ACTION O O B-ACTION O O O O O O O O O
+108728,Stir all ingredients in mixing glass to dilute,B-ACTION O O O B-TOOL I-TOOL O O
+101079,Add all ingredients in mixing tin and top-up with ice,B-ACTION O O O B-TOOL I-TOOL O O O B-INGREDIENT
+116463,"Add the chocolate liqueur , creme de cacao , vodka and half-and-half into a shaker with ice and shake until well-chilled",B-ACTION O B-INGREDIENT I-INGREDIENT O B-INGREDIENT I-INGREDIENT I-INGREDIENT O B-INGREDIENT O B-INGREDIENT O O B-TOOL O B-INGREDIENT O B-ACTION O B-TEMPERATURE
+112499,"Add more ice as needed , then top with tonic water and garnish",B-ACTION O B-INGREDIENT O O O O B-ACTION O B-INGREDIENT I-INGREDIENT O B-ACTION
+106265,Top it off with cola,B-ACTION O O O B-INGREDIENT
+111940,Garnish with a mini chocolate bar and a cherry,B-ACTION O O B-SIZE B-GARNISH I-GARNISH O O B-GARNISH
+102763,Stir the drink gently to mix the flavors,B-ACTION O O O O O O O
+106947,Top with soda water and garnish with an orange slice,B-ACTION O B-INGREDIENT I-INGREDIENT O B-ACTION O O B-GARNISH B-STATE
+100718,Add the bitters,B-ACTION O B-INGREDIENT
+106215,"Seal the jar , shake , and let the mixture stand in a cool , dark place for 14 days",B-ACTION O B-TOOL O B-ACTION O O O O O O O O B-TEMPERATURE O O O O O O
+100284,Shake all ingredients with ice and strain into a chilled cocktail glass.Garnish with a dusting of fresh ground nutmeg,B-ACTION O O O B-INGREDIENT O B-ACTION O O B-TEMPERATURE B-TOOL O O O O O O B-STATE B-GARNISH
+112682,Garnish with citrus slices and grated nutmeg,B-ACTION O B-GARNISH B-STATE O B-STATE B-GARNISH
+105854,"In a cocktail shaker , add 3 oz of vodka and 1 oz of white vermouth",O O O B-TOOL O B-ACTION B-QUANTITY B-UNIT O B-INGREDIENT O B-QUANTITY B-UNIT O B-INGREDIENT I-INGREDIENT
+109053,Run a lime wedge around the rim of a double old fashioned glass and dip in cinnamon sugar,B-ACTION O B-INGREDIENT B-STATE O O O O O O B-TOOL I-TOOL I-TOOL O B-ACTION O B-INGREDIENT I-INGREDIENT
